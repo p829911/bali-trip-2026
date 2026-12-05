@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#173d38" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1615" media="(prefers-color-scheme: dark)">
+<title>발리 2026.12.24–28 · 호텔 인디고</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{--ink:#173d38;--text:#26312e;--muted:#66756f;--bg:#f5f1e8;--paper:#fffdf8;--line:#e6dfd2;--terra:#b9603c;--terra-bg:#fff2e8;--sage:#dce8dd;--chip:#edf2eb;--chipt:#36594d;--warn:#a5522b;--ok:#2f7a5d;--shadow:0 4px 16px #26312e0d}
+@media (prefers-color-scheme:dark){:root{--ink:#bfe0d4;--text:#dfe7e3;--muted:#93a39d;--bg:#0e1615;--paper:#16211f;--line:#27342f;--terra:#e08a62;--terra-bg:#2a1d16;--sage:#1f2e2a;--chip:#1f2e2a;--chipt:#a9d0c1;--warn:#f0a27c;--ok:#7fd1ae;--shadow:none}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Segoe UI",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--ink)}img{max-width:100%}
+header.hero{position:relative;min-height:340px;display:flex;align-items:flex-end;color:#fff;padding:28px 18px 22px;background:#173d38 center 60%/cover}
+header.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 20%,#0c2522cc 85%)}
+header.hero>div{position:relative;max-width:960px;margin:0 auto;width:100%}
+.hero h1{font-size:2.15rem;line-height:1.1;letter-spacing:-.03em;margin:6px 0 10px}
+.eyebrow{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:.9}
+.pill{display:inline-block;border:1px solid #ffffff8c;border-radius:99px;padding:3px 10px;font-size:.8rem;margin:3px 4px 0 0;background:#0003}
+.credit{position:absolute;right:8px;bottom:4px;font-size:.62rem;opacity:.75;color:#fff}
+nav.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 94%,transparent);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:6px 8px;scrollbar-width:none}
+nav.top::-webkit-scrollbar{display:none}
+nav.top a{flex:none;text-decoration:none;font-size:.85rem;font-weight:700;color:var(--muted);padding:8px 10px;border-radius:99px;min-height:36px}
+nav.top a.on{background:var(--ink);color:var(--paper)}
+main{max-width:960px;margin:0 auto;padding:18px 14px 80px}
+section{scroll-margin-top:56px;margin:0 0 40px}
+h2{font-size:1.45rem;color:var(--ink);letter-spacing:-.02em;margin:0 0 4px;line-height:1.25}
+.kick{color:var(--terra);font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.lead{color:var(--muted);margin:2px 0 14px;font-size:.92rem}
+h3{color:var(--ink);font-size:1.05rem;margin:0 0 4px;line-height:1.35}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:var(--shadow);margin:0 0 12px}
+.callout{background:var(--terra-bg);border-radius:12px;padding:12px 14px;margin:10px 0;font-size:.92rem}
+.callout b{color:var(--warn)}
+.chip{display:inline-block;font-size:.72rem;border-radius:99px;padding:1px 8px;margin:2px 4px 2px 0;background:var(--chip);color:var(--chipt);font-weight:600}
+.chip.w{background:var(--terra-bg);color:var(--warn)}.chip.x{background:#c8553d;color:#fff}.chip.one{background:var(--ink);color:var(--paper)}
+.small{font-size:.82rem;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:4px;text-decoration:none;background:var(--ink);color:var(--paper)!important;border-radius:99px;padding:7px 13px;font-size:.8rem;font-weight:700;margin:6px 6px 0 0;min-height:36px;border:0;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--ink)!important;border:1px solid var(--line)}
+.btn.book{background:var(--terra);color:#fff!important}
+/* checklist */
+.check{list-style:none;padding:0;margin:0}
+.check li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line)}
+.check li:first-child{border-top:0}
+.check input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--ink)}
+.check label{flex:1;font-size:.92rem;line-height:1.45}
+.check li.done label{color:var(--muted);text-decoration:line-through}
+.when{font-size:.7rem;font-weight:800;border-radius:6px;padding:1px 6px;background:var(--chip);color:var(--chipt);margin-right:4px;white-space:nowrap}
+.when.u{background:#c8553d;color:#fff}
+.prog{font-size:.8rem;color:var(--muted);float:right}
+/* day tabs */
+.daytabs{position:sticky;top:49px;z-index:15;display:flex;gap:6px;overflow-x:auto;padding:8px 0;background:var(--bg);scrollbar-width:none}
+.daytabs::-webkit-scrollbar{display:none}
+.daytabs button,.seg button{flex:none;font:inherit;font-size:.86rem;font-weight:700;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:99px;padding:8px 14px;min-height:40px;cursor:pointer}
+.daytabs button[aria-selected=true],.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.dayhead{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;margin:6px 0 10px}
+.sun{font-size:.78rem;font-weight:700;color:var(--warn);background:var(--terra-bg);border-radius:8px;padding:3px 8px;white-space:nowrap}
+.tl{list-style:none;padding:0;margin:0;position:relative}
+.tl>li{display:grid;grid-template-columns:50px 1fr;gap:10px}
+.tl time{font-weight:800;color:var(--ink);font-size:.9rem;padding-top:12px;font-variant-numeric:tabular-nums}
+.stop{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0 0;display:grid;grid-template-columns:1fr auto;gap:10px}
+.stop b{color:var(--ink)}
+.stop .t{font-size:.88rem;margin:2px 0}
+.stop .thumb{width:64px;height:64px;border-radius:9px;object-fit:cover;background:var(--sage)}
+.move{grid-column:2;font-size:.75rem;color:var(--muted);padding:4px 0 2px 12px;border-left:2px dashed var(--line);margin-left:6px}
+.rain{background:var(--sage);border-radius:12px;padding:10px 14px;margin:12px 0;font-size:.88rem}
+.rain ul{margin:4px 0 0;padding-left:18px}
+.seg{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px}
+.optcard{border:1px solid var(--line);border-radius:12px;padding:12px;margin:8px 0;background:var(--paper)}
+.optcard.pick{border:2px solid var(--ink)}
+.optcard ul{margin:4px 0;padding-left:18px;font-size:.86rem}
+/* places */
+.filters{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px}
+.filters button{flex:none;font:inherit;font-size:.8rem;font-weight:700;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:99px;padding:6px 12px;min-height:36px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.gal{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;margin:-2px -2px 8px}
+.gal figure{margin:0;flex:0 0 86%;scroll-snap-align:start;position:relative}
+.gal figure:only-child{flex-basis:100%}
+.gal img{width:100%;height:190px;object-fit:cover;border-radius:10px;display:block;background:var(--sage)}
+.gal figcaption{font-size:.66rem;color:var(--muted);margin-top:2px}
+.gal figcaption a{color:inherit}
+.facts{font-size:.86rem;margin:6px 0;display:grid;gap:3px}
+.facts div{display:grid;grid-template-columns:52px 1fr;gap:6px}
+.facts dt,.facts span.k{color:var(--muted);font-size:.76rem;font-weight:700;padding-top:1px}
+.xm{background:var(--terra-bg);border-radius:9px;padding:7px 10px;font-size:.84rem;margin:6px 0}
+.xm b{color:var(--warn)}
+details.menu{font-size:.85rem;margin:6px 0}
+details summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:32px;padding:4px 0}
+.mtab{width:100%;border-collapse:collapse;font-size:.84rem;margin-top:4px}
+.mtab td{border-top:1px solid var(--line);padding:5px 4px;vertical-align:top}
+.mtab td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.src{font-size:.7rem;color:var(--muted);margin-top:4px}
+.src a{color:inherit}
+.place{scroll-margin-top:60px}
+.place.hl{outline:3px solid var(--terra);outline-offset:2px}
+#map{height:420px;border-radius:12px;border:1px solid var(--line);background:var(--sage);z-index:0}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:.75rem;color:var(--muted);margin-top:8px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.xmas>div{border-top:1px solid var(--line);padding:10px 0}.xmas>div:first-child{border-top:0}
+.xmas i{font-style:normal;font-size:.74rem;color:var(--muted);margin-left:4px}
+.xmas p{margin:2px 0 0;font-size:.86rem}
+.btab{width:100%;border-collapse:collapse;font-size:.86rem}
+.btab td{border-top:1px solid var(--line);padding:7px 4px;vertical-align:top}
+.btab td:last-child{text-align:right;white-space:nowrap;font-weight:700;color:var(--ink)}
+.fix li{padding:8px 0;border-top:1px solid var(--line);font-size:.88rem;list-style:none}
+.fix ol,.fix ul{padding:0;margin:0}
+.fix s{color:var(--muted)}
+.fix .arrow{color:var(--terra);font-weight:800}
+details.fold{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:6px 14px;margin:0 0 10px}
+details.fold>summary{font-size:1rem;padding:8px 0;list-style:none}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary:after{content:"＋";float:right;color:var(--muted)}
+details.fold[open]>summary:after{content:"－"}
+.md h1{font-size:1.15rem}.md h2{font-size:1.08rem;margin-top:14px}.md h3{font-size:.98rem;margin-top:12px}
+.md table{border-collapse:collapse;width:100%;font-size:.82rem;display:block;overflow-x:auto}
+.md td,.md th{border:1px solid var(--line);padding:4px 6px;text-align:left}
+.md blockquote{margin:8px 0;padding:6px 12px;background:var(--sage);border-radius:8px}
+.md ul,.md ol{padding-left:20px}.md li{margin:2px 0}
+.orca .grid{display:block}.orca .card{box-shadow:none}.orca .kicker{display:none}
+.orca .buy{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding:8px 0}
+.orca .buy span{font-size:.8rem;color:var(--muted)}
+.orca .check li:before{content:"✓ ";color:var(--ok);font-weight:800}
+footer{background:var(--ink);color:var(--paper);padding:22px 18px 40px;font-size:.82rem}
+footer a{color:inherit}
+@media (min-width:760px){.hero h1{font-size:3rem}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gal figure{flex-basis:48%}#map{height:520px}}
+@media print{nav.top,.daytabs,.btn,.seg,.filters,#map{display:none!important}.tab-panel{display:block!important}body{background:#fff}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero" id="top"><div>
+<div class="eyebrow">Bali · Seminyak · 2026</div>
+<h1>발리 3박 5일<br>호텔 인디고 기준</h1>
+<span class="pill">12.24 목 KE431 · 22:25 도착</span><span class="pill">12.28 월 KE434 · 01:20 출발</span><span class="pill">Hotel Indigo 3박 확정 · 2인 조식</span>
+<p class="small" style="color:#e9f0ec;margin:8px 0 0">사실 확인 2026-12-05 · 가격은 IDR, 원화는 1 IDR ≈ 0.0716원 어림값</p>
+</div><span class="credit" id="herocredit"></span></header>
+<nav class="top" id="topnav">
+<a href="#now">지금 할 일</a><a href="#plan">일정</a><a href="#d27sec">12/27 대안</a><a href="#xmas">크리스마스</a><a href="#map-sec">지도</a><a href="#stay">숙소</a><a href="#places">장소</a><a href="#option">옵션</a><a href="#budget">예산</a><a href="#prep">준비·팁</a><a href="#fix">정정</a>
+</nav>
+<main>
+
+<section id="now"><div class="kick">D-19 · 12/5 기준</div><h2>지금 당장 할 일 <span class="prog" id="prog-now"></span></h2>
+<p class="lead">급한 순서. 체크하면 이 폰에 저장돼요.</p>
+<div class="card"><ul class="check" id="nowlist"></ul></div>
+<div class="callout"><b>크리스마스 주간 + 주말</b> · 12/25(금)은 성탄절, 12/26·27은 주말. 인기 식당·스파는 당일 즉흥 예약이 거의 안 됩니다. 12/27은 레이트 체크아웃이 안 되니 아래 대안 중 하나를 꼭 정하세요.</div>
+</section>
+
+<section id="plan"><div class="kick">itinerary</div><h2>날짜별 동선</h2>
+<p class="lead">이동시간은 OSRM 도로 거리 기준 '안 막힐 때' 값에 성수기 정체 여유(2~3배)를 붙인 어림값이에요.</p>
+<div class="daytabs" role="tablist" id="daytabs"></div>
+<div id="daypanels"></div>
+</section>
+
+<section id="d27sec"><div class="kick">checkout 12:00 → flight 01:20</div><h2>12/27 체크아웃 후 대안 비교</h2>
+<p class="lead">레이트 체크아웃 불가. 12:00~20:30 사이 쉴 곳·샤워·짐을 해결하는 방법이에요. 일정 탭의 12/27에서 안별 타임라인을 볼 수 있어요.</p>
+<div id="optcards"></div>
+<h3 style="margin-top:16px">보조 선택지</h3><div id="extra27"></div>
+</section>
+
+<section id="xmas"><div class="kick">12/25 dinner</div><h2>크리스마스 저녁 후보</h2>
+<p class="lead">원본(11/21 2인 기준 확인) 내용을 유지하고 12/5 공식 정보로 보강했어요. '자리 있음'은 그때 예약 화면 기준이라 확정은 예약 완료해야 해요.</p>
+<div class="card xmas" id="xmaslist"></div>
+</section>
+
+<section id="map-sec"><div class="kick">route map</div><h2>동선 지도</h2>
+<p class="lead">날짜를 누르면 그날 동선만 번호 순서로. 핀을 누르면 구글 지도 링크.</p>
+<div class="seg" id="mapbar"></div><div id="map"></div>
+<div class="legend"><span><i class="dot" style="background:#173d38"></i>호텔</span><span><i class="dot" style="background:#e0a02a"></i>브런치</span><span><i class="dot" style="background:#3f8f6b"></i>점심</span><span><i class="dot" style="background:#c8553d"></i>저녁</span><span><i class="dot" style="background:#7a5a3a"></i>카페</span><span><i class="dot" style="background:#1f9bb5"></i>해변 해산물</span><span><i class="dot" style="background:#9b59b6"></i>스파·데이패스</span><span><i class="dot" style="background:#3b6fb5"></i>쇼핑·해변·기타</span></div>
+<p class="small">선은 순서대로 이은 직선이에요. 일부 핀(호텔 안 식당, MAURI, Bodyworks, Peppers, Krisna Sunset Road)은 대략 위치라 구글 지도 링크로 확인하세요.</p>
+</section>
+
+<section id="stay"><div class="kick">confirmed stay</div><h2>확정 숙소</h2><div id="hotel"></div></section>
+
+<section id="places"><div class="kick">eat · spa · shop</div><h2>장소별 정보</h2>
+<p class="lead">원본 장소 43곳 + 새로 넣은 4곳. 거리는 호텔에서의 직선거리. 가격은 찾은 값만, 출처·기준일과 함께. 못 찾으면 비워 뒀어요.</p>
+<div class="filters" id="filters"></div><div id="placelist"></div>
+</section>
+
+<section id="option"><div class="kick">optional</div><h2 id="opttitle"></h2><div id="optbody"></div></section>
+
+<section id="budget"><div class="kick">budget</div><h2>1인 예산 어림</h2><div id="budgetbody"></div></section>
+
+<section id="prep"><div class="kick">prep & tips</div><h2>준비·팁</h2>
+<p class="lead">입국 서류(공식 재확인), 원본 페이지의 팁·쇼핑, 실전 총정리 노트 전체를 접어 뒀어요.</p>
+<div id="entry"></div>
+<details class="fold"><summary><b>짐 체크리스트</b> <span class="prog" id="prog-pack"></span></summary><div id="packlist"></div></details>
+<details class="fold orca"><summary><b>원본 페이지: 꼭 해볼 것 · 쇼핑 · 팁</b></summary>__ORCA__</details>
+<details class="fold md"><summary><b>노트: 발리 여행 실전 총정리 (전체)</b></summary>__PREP__</details>
+<details class="fold md"><summary><b>노트: 발리 여행 계획 (원본 전체 · 숙소 후보 포함)</b></summary><div class="callout">이 노트의 숙소 후보 비교는 인디고 확정으로 끝났고, 일정은 위 Orca 기반 동선을 따릅니다. 다른 점은 '정정' 목록에 있어요.</div>__PLAN__</details>
+</section>
+
+<section id="fix"><div class="kick">원본 → 정정</div><h2>원본과 달라진 사실</h2><div class="card fix"><ul id="fixlist"></ul></div></section>
+
+</main>
+<footer><b>BALI / 2026.12</b> · 개인 여행 계획 · 검색 차단(noindex)<br>원본: Orca 아티팩트 '발리 여행 · 호텔 인디고 기준' + 노트 2개 · 사실 확인 2026-12-05<br>항공·입국·관광세·영업시간·가격은 바뀔 수 있어요. 출발 직전 공식 링크로 다시 확인하세요.</footer>
+
+<script id="data" type="application/json">__DATA__</script>
+<script id="imgs" type="application/json">__IMGS__</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),IM=JSON.parse(document.getElementById('imgs').textContent);
+const FX=D.meta.fx,$=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const by=Object.fromEntries(D.places.map(p=>[p.id,p])),H=by.indigo;
+const gm=p=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.q||p.name);
+const won=idr=>{const w=idr*FX;return w>=10000?'약 '+(w/10000).toFixed(1).replace(/\.0$/,'')+'만 원':'약 '+(Math.round(w/100)*100).toLocaleString()+'원'};
+const km=p=>{const r=Math.PI/180,x=(p.lon-H.lon)*r*Math.cos(H.lat*r),y=(p.lat-H.lat)*r;return Math.hypot(x,y)*6371};
+const dist=p=>{const k=km(p);return k<0.15?'호텔 안·바로 앞':k<1?Math.round(k*100)*10+'m':k.toFixed(1)+'km'};
+const host=u=>{try{return new URL(u).hostname.replace('www.','')}catch(e){return u}};
+const srcs=a=>a&&a.length?`<div class="src">출처: ${a.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))}</a>`).join(' · ')}</div>`:'';
+const img=(k,cls='')=>IM[k]?`<img ${cls?`class="${cls}"`:''} src="${IM[k]}" alt="${esc((D.photos[k]||{}).cap||k)}" loading="lazy">`:'';
+const fig=k=>{const m=D.photos[k]||{};return IM[k]?`<figure>${img(k)}<figcaption>${m.cap?esc(m.cap)+' · ':''}<a href="${esc(m.src)}" target="_blank" rel="noopener">${esc(m.credit||'출처')}</a></figcaption></figure>`:''};
+const store={get:k=>{try{return JSON.parse(localStorage.getItem('bali26:'+k))}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem('bali26:'+k,JSON.stringify(v))}catch(e){}}};
+// hero
+if(IM['beach-1']){document.querySelector('header.hero').style.backgroundImage=`url(${IM['beach-1']})`;$('#herocredit').innerHTML=`사진: ${esc(D.photos['beach-1'].credit)}`}
+// checklist helper
+function checklist(el,items,key,progEl){const st=store.get(key)||{};
+ el.innerHTML=items.map(it=>`<li class="${st[it.id]?'done':''}"><input type="checkbox" id="${key}-${it.id}" data-id="${it.id}" ${st[it.id]?'checked':''}><label for="${key}-${it.id}">${it.html}</label></li>`).join('');
+ const prog=()=>{const n=items.filter(i=>st[i.id]).length;if(progEl)progEl.textContent=`${n}/${items.length}`};prog();
+ el.addEventListener('change',e=>{const c=e.target;if(!c.dataset.id)return;st[c.dataset.id]=c.checked;c.closest('li').classList.toggle('done',c.checked);store.set(key,st);prog()})}
+checklist($('#nowlist'),D.now.map(([id,t,w,l,u])=>({id,html:`<span class="when ${u?'u':''}">${esc(w)}</span>${esc(t)}${l?` <a href="${esc(l)}" ${l[0]=='#'?'':'target="_blank" rel="noopener"'}>↗</a>`:''}`})),'now',$('#prog-now'));
+// timeline
+function stopsHTML(stops){return '<ol class="tl">'+stops.map(([t,id,txt,mvt])=>{const p=by[id]||{};const ph=(p.photos||[])[0];
+ return `<li><time>${esc(t)}</time><div><div class="stop"><div><a href="#p-${id}" class="jump"><b>${esc(p.name)}</b></a><div class="t">${esc(txt)}</div>${p.hours?`<div class="small">🕑 ${esc(p.hours)}</div>`:''}${p.wait?`<span class="chip w">${esc(p.wait)}</span>`:''}<div><a class="btn ghost" href="${gm(p)}" target="_blank" rel="noopener">구글 지도</a>${p.book?`<a class="btn book" href="${esc(p.book)}" target="_blank" rel="noopener">예약</a>`:''}</div></div>${ph&&IM[ph]?img(ph,'thumb'):''}</div></div></li>${mvt?`<li><span></span><div class="move">→ ${esc(mvt)}</div></li>`:''}`}).join('')+'</ol>'}
+function optStops(o){return stopsHTML(o.stops)}
+const tabs=$('#daytabs'),panels=$('#daypanels');
+tabs.innerHTML=D.days.map(d=>`<button role="tab" data-tab="${d.id}" aria-selected="false">${esc(d.label)}</button>`).join('');
+panels.innerHTML=D.days.map(d=>{let body;
+ if(d.options){body=`<div class="seg" id="optseg">${d.options.map(o=>`<button data-opt="${o.id}" aria-pressed="${o.rank==1}">${o.id}안${o.rank==1?' · 1순위':''}</button>`).join('')}</div><div id="optname" class="small"></div><div id="opttl"></div>`}
+ else body=stopsHTML(d.stops);
+ return `<div class="tab-panel" data-panel="${d.id}" hidden><div class="dayhead"><div><h3>${esc(d.label)} · ${esc(d.title)}</h3><div class="small">${esc(d.sub)}</div></div>${d.sunset?`<span class="sun">일몰 ${d.sunset}</span>`:''}</div>${body}<div class="rain"><b>비 오면 (플랜 B)</b><ul>${d.rain.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></div><p class="small">${esc(d.note)}</p></div>`}).join('');
+function showTab(id){tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===id));panels.querySelectorAll('.tab-panel').forEach(p=>p.hidden=p.dataset.panel!==id);store.set('tab',id)}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b){showTab(b.dataset.tab);if(window.showMap)showMap(b.dataset.tab)}});
+const D27=D.days.find(d=>d.options);
+function showOpt(id){const o=D27.options.find(x=>x.id===id);document.querySelectorAll('#optseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.opt===id));$('#optname').innerHTML=`<b>${esc(o.id)}안 · ${esc(o.name)}</b> — ${esc(o.cost_txt)}`;$('#opttl').innerHTML=optStops(o);store.set('opt',id)}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-opt]');if(b){showTab('d27');showOpt(b.dataset.opt);if(b.closest('#optcards'))document.getElementById('plan').scrollIntoView();if(window.showMap)showMap('d27')}});
+showOpt(store.get('opt')||'A');showTab(store.get('tab')||'d25');
+// option cards
+$('#optcards').innerHTML=D27.options.map(o=>`<div class="optcard ${o.rank==1?'pick':''}"><div><span class="chip ${o.rank==1?'one':''}">${o.rank==1?'1순위 추천':o.rank+'순위'}</span><span class="chip">${esc(o.id)}안</span></div><h3>${esc(o.name)}</h3><div class="small"><b>비용</b> ${esc(o.cost_txt)}</div><div class="small"><b>포함</b> ${esc(o.inc)}</div><ul>${o.pros.map(x=>`<li>👍 ${esc(x)}</li>`).join('')}${o.cons.map(x=>`<li>⚠️ ${esc(x)}</li>`).join('')}</ul>${srcs(o.src)}<button class="btn" data-opt="${o.id}">${esc(o.id)}안 타임라인 보기</button></div>`).join('')+
+`<div class="callout"><b>왜 A안이 1순위?</b> 2인 약 8.7만 원으로 샤워·식사·수영장·공항 드롭까지 해결돼 가장 싸고, Merah Putih·La Lucciola·Bodyworks가 걸어서 닿아 '스미냑 석양으로 마무리'라는 원래 계획을 지킬 수 있어요. 방에서 쉬는 게 중요하면 C안(1박 추가), 원래 Orca 동선(호텔 스파+짐바란)을 원하면 B안.</div>`;
+$('#extra27').innerHTML=D27.extra.map(x=>`<div class="card"><b>${esc(x.name)}</b><div class="small" style="color:var(--text)">${esc(x.txt)}</div>${srcs(x.src)}</div>`).join('');
+// xmas
+$('#xmaslist').innerHTML=D.xmas.map(x=>`<div><b>${esc(x.name)}</b> <i>${esc(x.kind)}</i><p><strong>${esc(x.status)}</strong> · ${esc(x.txt)}</p><a class="btn book" href="${esc(x.book)}" target="_blank" rel="noopener">예약·안내</a><a class="btn ghost" href="#p-${x.pid}">장소 정보</a></div>`).join('');
+// hotel
+{const h=D.hotel;$('#hotel').innerHTML=`<div class="card"><div class="gal">${h.photos.map(fig).join('')}</div><span class="chip one">확정 · 3박 · 2인 조식</span><h3>${esc(h.name)}</h3><div class="small">${esc(h.addr)}</div><ul class="check" style="margin-top:6px">${h.booking.map(b=>`<li><label>${esc(b)}</label></li>`).join('')}</ul><div class="xm"><b>호텔 크리스마스</b> ${esc(by.indigo.xmas)}</div><div class="facts">${by.indigo.facts.map(f=>`<div><span class="k">정보</span><span>${esc(f)}</span></div>`).join('')}</div><a class="btn ghost" href="${gm(by.indigo)}" target="_blank" rel="noopener">구글 지도</a><a class="btn ghost" href="https://seminyak.hotelindigo.com/" target="_blank" rel="noopener">공식 사이트</a><a class="btn ghost" href="https://seminyak.hotelindigo.com/en/dining" target="_blank" rel="noopener">호텔 다이닝</a>${srcs(h.src)}</div>
+<div class="card"><h3>호텔에 미리 물어볼 것</h3><ul>${h.ask.map(a=>`<li>${esc(a)}</li>`).join('')}</ul><h3 style="margin-top:10px">호텔 안 시설</h3><p class="small" style="color:var(--text)">${esc(h.inhouse)}</p><h3>호텔 기준 거리 감각</h3><p class="small" style="color:var(--text)">${esc(h.dist)}</p></div>
+<details class="fold"><summary>예전 숙소 후보 (접어 둠)</summary><ul class="small">${h.others.map(o=>`<li>${esc(o)}</li>`).join('')}</ul></details>`}
+// places
+const CAT={am:'브런치',cafe:'카페·디저트',lunch:'점심',dinner:'저녁',sea:'해변 해산물·석양',spa:'스파·데이패스',spot:'쇼핑·해변·기타',hotel:'숙소'};
+const order=['hotel','dinner','sea','lunch','am','cafe','spa','spot'];
+$('#filters').innerHTML=[['all','전체']].concat(order.filter(c=>c!=='hotel').map(c=>[c,CAT[c]])).map(([c,n])=>`<button data-f="${c}" aria-pressed="${c==='all'}">${n}</button>`).join('');
+function placeCard(p){const photos=(p.photos||[]).map(fig).join('');
+ const menu=p.menu?`<details class="menu" open><summary>대표 메뉴·가격</summary><table class="mtab">${p.menu.map(([n,v])=>`<tr><td>${esc(n)}</td><td class="n">IDR ${v.toLocaleString()}<br><span class="small">${won(v)}</span></td></tr>`).join('')}</table><div class="src">${esc(p.price_note||'')} · 현장과 다를 수 있음</div></details>`:(p.menu_none?`<div class="small">💬 ${esc(p.menu_none)}</div>`:'');
+ return `<article class="card place" id="p-${p.id}" data-cat="${p.cat}">${photos?`<div class="gal">${photos}</div>`:''}<div><span class="chip">${CAT[p.cat]}</span>${p.feat?`<span class="chip">${esc(p.feat)}</span>`:''}${p.wait?`<span class="chip w">${esc(p.wait)}</span>`:''}</div><h3>${esc(p.name)}</h3><p style="margin:2px 0 4px;font-size:.88rem">${esc(p.desc)}</p>
+ <div class="facts">${p.addr?`<div><span class="k">주소</span><span>${esc(p.addr)}</span></div>`:''}${p.hours?`<div><span class="k">영업</span><span>${esc(p.hours)}</span></div>`:''}${p.reserve?`<div><span class="k">예약</span><span>${esc(p.reserve)}</span></div>`:''}<div><span class="k">거리</span><span>호텔에서 ${dist(p)}${p.approx?' · 핀 대략':''}</span></div>${(p.facts||[]).map(f=>`<div><span class="k">참고</span><span>${esc(f)}</span></div>`).join('')}</div>
+ ${p.xmas?`<div class="xm"><b>12/24~27 운영</b> ${esc(p.xmas)}</div>`:''}${menu}
+ <div><a class="btn ghost" href="${gm(p)}" target="_blank" rel="noopener">구글 지도</a>${p.book?`<a class="btn book" href="${esc(p.book)}" target="_blank" rel="noopener">예약</a>`:''}${p.site?`<a class="btn ghost" href="${esc(p.site)}" target="_blank" rel="noopener">공식</a>`:''}</div>${srcs(p.src)}</article>`}
+const plist=D.places.filter(p=>p.id!=='dps').sort((a,b)=>order.indexOf(a.cat)-order.indexOf(b.cat)||km(a)-km(b));
+$('#placelist').innerHTML=plist.map(placeCard).join('');
+$('#filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=b.dataset.f;$('#filters').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('#placelist .place').forEach(a=>a.hidden=!(f==='all'||a.dataset.cat===f))});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#p-"]');if(!a)return;const t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();document.querySelectorAll('#placelist .place').forEach(x=>x.hidden=false);$('#filters').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.f==='all'));t.scrollIntoView({behavior:'smooth'});t.classList.add('hl');setTimeout(()=>t.classList.remove('hl'),1800)});
+// option
+{const o=D.option;$('#opttitle').textContent=o.name;$('#optbody').innerHTML=`<div class="card"><div class="gal">${o.photos.map(fig).join('')}</div><ul>${o.txt.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Pura+Luhur+Uluwatu" target="_blank" rel="noopener">구글 지도</a>${srcs(o.src)}</div><details class="fold"><summary>우붓 반나절은? (대안에서 뺀 이유)</summary><div class="gal">${o.photos2.map(fig).join('')}</div><p class="small" style="color:var(--text)">${esc(o.why_not)}</p></details>`}
+// budget
+{const b=D.budget;$('#budgetbody').innerHTML=`<div class="card"><table class="btab">${b.rows.map(r=>`<tr><td>${esc(r[0])}<br><span class="small">${esc(r[1])}</span></td><td>${esc(r[2])}</td></tr>`).join('')}</table><div class="callout"><b>합계</b> ${esc(b.total)}</div><div class="small"><b>가정</b><ul>${b.assume.map(a=>`<li>${esc(a)}</li>`).join('')}</ul></div></div>`}
+// entry
+$('#entry').innerHTML=D.entry.map(([t,x,s])=>`<details class="fold"><summary><b>${esc(t)}</b></summary><p style="font-size:.9rem">${esc(x)}</p>${srcs(s)}</details>`).join('');
+// packing (parsed from note)
+checklist($('#packlist').appendChild(document.createElement('ul')),D.pack.map((t,i)=>({id:'k'+i,html:esc(t)})),'pack',$('#prog-pack'));$('#packlist ul').className='check';
+// corrections
+$('#fixlist').innerHTML=D.corrections.map(([a,b,s])=>`<li><s>${esc(a)}</s><br><span class="arrow">→</span> ${esc(b)}${s?` <a class="small" href="${esc(s)}" target="_blank" rel="noopener">출처</a>`:''}</li>`).join('');
+// top nav highlight
+{const links=[...document.querySelectorAll('nav.top a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+ const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+en.target.id));const on=links.find(l=>l.classList.contains('on'));on&&on.scrollIntoView({inline:'center',block:'nearest'})}})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(s=>s&&io.observe(s))}
+// map
+const C={hotel:'#173d38',am:'#e0a02a',lunch:'#3f8f6b',dinner:'#c8553d',sea:'#1f9bb5',cafe:'#7a5a3a',spa:'#9b59b6',spot:'#3b6fb5'};
+const FAR=new Set(['dps','menega','krisna2','baruna']);
+if(window.L){const map=L.map('map',{scrollWheelZoom:false,tap:true}).setView([H.lat,H.lon],14);
+ L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:18,attribution:'Tiles &copy; Esri'}).addTo(map);
+ const pins=L.layerGroup().addTo(map),route=L.layerGroup().addTo(map);
+ const pop=p=>`<b>${esc(p.name)}</b><br>${esc(p.desc)}<br>호텔에서 ${dist(p)}${p.approx?' · 핀 대략':''}<br><a href="${gm(p)}" target="_blank" rel="noopener">구글 지도 ↗</a>`;
+ const num=n=>L.divIcon({className:'',iconSize:[26,26],html:`<div style="width:26px;height:26px;border-radius:50%;background:#173d38;color:#fff;font:700 13px/26px sans-serif;text-align:center;border:2px solid #fff;box-shadow:0 1px 4px #0006">${n}</div>`});
+ const stopsOf=id=>{const d=D.days.find(x=>x.id===id);if(!d)return null;if(d.options){const o=d.options.find(x=>x.id===(store.get('opt')||'A'));return o.stops}return d.stops};
+ window.showMap=function(day){pins.clearLayers();route.clearLayers();document.querySelectorAll('#mapbar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.day===day));
+  const st=stopsOf(day),ids=st?st.map(s=>s[1]):[],on=st?new Set(ids):null;
+  for(const p of D.places){if(FAR.has(p.id)&&!(on&&on.has(p.id)))continue;const hot=p.cat==='hotel';
+   L.circleMarker([p.lat,p.lon],{radius:hot?10:6,color:'#fff',weight:2,fillColor:C[p.cat],fillOpacity:on&&!on.has(p.id)?.2:1,opacity:on&&!on.has(p.id)?.3:1}).bindPopup(pop(p)).bindTooltip(p.name).addTo(pins)}
+  if(st){const pts=ids.map(i=>[by[i].lat,by[i].lon]);L.polyline(pts,{color:'#c86f4a',weight:3,dashArray:'6 7'}).addTo(route);const seen=new Set();ids.forEach((i,n)=>{if(seen.has(i))return;seen.add(i);L.marker(pts[n],{icon:num(n+1)}).bindPopup(pop(by[i])).addTo(route)});map.fitBounds(pts,{padding:[30,30],maxZoom:16})}
+  else map.fitBounds(D.places.filter(p=>!FAR.has(p.id)).map(p=>[p.lat,p.lon]),{padding:[20,20]})};
+ $('#mapbar').innerHTML=[['all','전체']].concat(D.days.map(d=>[d.id,d.label])).map(b=>`<button data-day="${b[0]}" aria-pressed="false">${b[1]}</button>`).join('');
+ $('#mapbar').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showMap(b.dataset.day)});showMap('all');
+}else $('#map').outerHTML='<div class="callout">지도를 불러오지 못했어요(인터넷 필요). 각 장소의 구글 지도 버튼을 이용하세요.</div>';
+</script>
+</body></html>

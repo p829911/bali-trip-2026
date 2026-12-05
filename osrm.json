@@ -1,0 +1,266 @@
+{
+ "pts": {
+  "dps": [
+   -8.74652,
+   115.16737
+  ],
+  "indigo": [
+   -8.6954,
+   115.162
+  ],
+  "lucciola": [
+   -8.68286,
+   115.15202
+  ],
+  "merah": [
+   -8.67689,
+   115.15452
+  ],
+  "potato": [
+   -8.67941,
+   115.14996
+  ],
+  "village": [
+   -8.68325,
+   115.15687
+  ],
+  "bodyworks": [
+   -8.6847,
+   115.156
+  ],
+  "nia": [
+   -8.68611,
+   115.1566
+  ],
+  "spring": [
+   -8.68328,
+   115.15712
+  ],
+  "sister": [
+   -8.68295,
+   115.15756
+  ],
+  "seasalt": [
+   -8.68083,
+   115.15159
+  ],
+  "menega": [
+   -8.78072,
+   115.16438
+  ],
+  "mades": [
+   -8.68965,
+   115.16777
+  ],
+  "bintang": [
+   -8.6945,
+   115.16819
+  ],
+  "peppers": [
+   -8.6805,
+   115.1553
+  ],
+  "ubud": [
+   -8.5067232,
+   115.262707
+  ],
+  "uluwatu": [
+   -8.8293693,
+   115.0843428
+  ],
+  "baruna": [
+   -8.736748,
+   115.1634693
+  ],
+  "kimsoo": [
+   -8.6831,
+   115.1534
+  ],
+  "revolver": [
+   -8.68445,
+   115.15797
+  ],
+  "square": [
+   -8.68359,
+   115.15652
+  ],
+  "seacircus": [
+   -8.68272,
+   115.15346
+  ],
+  "kudeta": [
+   -8.68715,
+   115.15451
+  ],
+  "krisna": [
+   -8.7027,
+   115.1795
+  ],
+  "krisna_tuban": [
+   -8.7421,
+   115.1784
+  ]
+ },
+ "osrm": {
+  "dps-indigo": [
+   10.7,
+   16
+  ],
+  "indigo-lucciola": [
+   4.2,
+   7
+  ],
+  "indigo-merah": [
+   4.8,
+   7
+  ],
+  "indigo-potato": [
+   4.9,
+   9
+  ],
+  "indigo-village": [
+   3.5,
+   7
+  ],
+  "indigo-bodyworks": [
+   3.4,
+   6
+  ],
+  "indigo-sister": [
+   3.4,
+   6
+  ],
+  "indigo-seasalt": [
+   4.5,
+   7
+  ],
+  "indigo-menega": [
+   15.0,
+   16
+  ],
+  "menega-dps": [
+   8.4,
+   14
+  ],
+  "indigo-dps": [
+   10.7,
+   16
+  ],
+  "peppers-dps": [
+   13.7,
+   18
+  ],
+  "indigo-peppers": [
+   4.6,
+   8
+  ],
+  "potato-dps": [
+   13.5,
+   19
+  ],
+  "indigo-ubud": [
+   31.6,
+   32
+  ],
+  "ubud-indigo": [
+   36.1,
+   33
+  ],
+  "indigo-uluwatu": [
+   27.2,
+   31
+  ],
+  "uluwatu-dps": [
+   20.7,
+   29
+  ],
+  "indigo-krisna": [
+   3.4,
+   7
+  ],
+  "krisna_tuban-dps": [
+   1.9,
+   7
+  ],
+  "indigo-krisna_tuban": [
+   9.4,
+   11
+  ],
+  "indigo-kudeta": [
+   3.7,
+   6
+  ],
+  "lucciola-merah": [
+   0.8,
+   1
+  ],
+  "nia-spring": [
+   1.3,
+   2
+  ],
+  "village-nia": [
+   0.5,
+   1
+  ],
+  "spring-lucciola": [
+   1.2,
+   2
+  ],
+  "merah-indigo": [
+   5.7,
+   9
+  ],
+  "revolver-square": [
+   1.7,
+   3
+  ],
+  "bodyworks-seacircus": [
+   0.9,
+   1
+  ],
+  "seacircus-potato": [
+   0.9,
+   3
+  ],
+  "potato-seasalt": [
+   0.7,
+   3
+  ],
+  "seasalt-indigo": [
+   6.3,
+   10
+  ],
+  "indigo-mades": [
+   1.3,
+   3
+  ],
+  "mades-bintang": [
+   0.5,
+   1
+  ],
+  "bintang-indigo": [
+   1.5,
+   4
+  ],
+  "peppers-lucciola": [
+   0.5,
+   1
+  ],
+  "peppers-bodyworks": [
+   1.3,
+   2
+  ],
+  "indigo-baruna": [
+   8.8,
+   12
+  ],
+  "baruna-dps": [
+   3.7,
+   10
+  ],
+  "village-indigo": [
+   7.5,
+   11
+  ]
+ }
+}

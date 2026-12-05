@@ -1,0 +1,1976 @@
+{
+ "meta": {
+  "title": "발리 2026.12.24–28 · 호텔 인디고",
+  "updated": "2026-12-05",
+  "fx": 0.0716,
+  "fx_src": "https://www.valutafx.com/history/idr-krw-2026-12-04",
+  "flights": [
+   [
+    "출국",
+    "KE431",
+    "12/24(목) 16:20 인천 T2 → 22:25 발리 DPS"
+   ],
+   [
+    "귀국",
+    "KE434",
+    "12/28(월) 01:20 발리 DPS → 09:20 인천 T2"
+   ]
+  ]
+ },
+ "hotel": {
+  "name": "Hotel Indigo Bali Seminyak Beach (IHG)",
+  "addr": "Jl. Camplung Tanduk No.10, Seminyak 80361",
+  "booking": [
+   "12/24(목) 체크인 15:00 ~ 12/27(일) 체크아웃 12:00 · 3박 · 객실 1 · 성인 2",
+   "1 King Bed Standard Garden View · 2인 조식 포함 · 무료 Wi-Fi · 요청: 금연·큰 침대",
+   "Agoda '나중에 결제' 약 USD 1,079.64(5% 조정 포함), 결제일 환율로 청구",
+   "취소: 11/24까지 무료였음 → 지금은 체크인 30일 이내라 취소 시 첫 1박 요금, 노쇼 100%",
+   "체크인 때 대표 투숙객 사진 신분증 필요",
+   "레이트 체크아웃 불가 → 12/27 대안 참고"
+  ],
+  "ask": [
+   "12/24 23시 이후 늦은 체크인, 유료 공항 픽업 요금",
+   "12/27 체크아웃 후 짐 보관(무료 여부)·수영장·샤워 이용 가능 여부",
+   "12/25 SugarSand 크리스마스 디너 잔여석",
+   "Sava Spa 예약(12/27 B안이면)"
+  ],
+  "inhouse": "호텔 안 조식당 Breakfast Club(07~15시), Pottery Café, KIOSK(젤라토), Makase, 해변 레스토랑 SugarSand, Sava Spa. 수영장 여러 개, 헬스장 24시간.",
+  "dist": "더블식스 해변 걸어서 5분 안팎 · Seminyak Kitchen·Bintang Supermarket·Made's Warung 걸어서 10~15분 · Seminyak Village·Kayu Aya 걸어서 25~30분 또는 차로 10분 안팎 · 페티텐겟(La Lucciola, Potato Head, Merah Putih) 차로 10~20분 · 공항 차로 25~50분. (원본 Orca 문구, 평소 기준 어림값)",
+  "photos": [
+   "indigo-1",
+   "indigo-2"
+  ],
+  "src": [
+   "https://seminyak.hotelindigo.com/en/contact",
+   "https://seminyak.hotelindigo.com/en/seminyak-festive"
+  ],
+  "others": [
+   "Courtyard by Marriott Bali Seminyak Resort — 원본 노트 1순위였음. 공항 셔틀 유료, 호텔 스파 Zanti",
+   "Desa Potato Head Bali — 분위기·경험 우선 후보. 체크인 15시·체크아웃 12시",
+   "The Seminyak Beach Resort & Spa — 조용한 리조트 후보. 공항 사설 트랜스퍼 이노바 편도 IDR 700,000(공식)"
+  ]
+ },
+ "now": [
+  [
+   "c27",
+   "12/27 체크아웃 후 대안 고르고 예약 (1순위 A: Peppers Departure Pass — 이메일로 공항 드롭 20:30·짐 보관·샤워 확인)",
+   "지금",
+   "https://www.peppersseminyak.com/special-offers/departure-pass",
+   1
+  ],
+  [
+   "cxmas",
+   "12/25 크리스마스 저녁 예약 (Merah Putih / MAURI / SugarSand 중)",
+   "지금",
+   "#xmas",
+   1
+  ],
+  [
+   "cpick",
+   "12/24 심야 공항 픽업 예약 + 23시 이후 늦은 체크인 알리기 (인디고 유료 트랜스퍼 또는 사설 기사)",
+   "지금",
+   "https://seminyak.hotelindigo.com/en/contact",
+   1
+  ],
+  [
+   "cspa",
+   "12/25 Spring Spa · 12/26 Bodyworks 예약 (Bodyworks는 WhatsApp 문자)",
+   "이번 주",
+   "https://www.bodyworksbali.com/massages",
+   1
+  ],
+  [
+   "cmerah",
+   "Merah Putih 예약 (12/25 저녁 또는 12/27 점심, 좌석 2시간)",
+   "이번 주",
+   "https://merahputihbali.com/booking/",
+   1
+  ],
+  [
+   "c26",
+   "12/26 저녁 Seasalt 예약 · Potato Head 좌석(원하면) 예약",
+   "이번 주",
+   "https://bali-bc-rsv.potatohead.co/",
+   0
+  ],
+  [
+   "cins",
+   "여행자 보험 (의료·응급 이송·지연·수하물, 스쿠터·서핑 제외 조건 확인)",
+   "이번 주",
+   null,
+   0
+  ],
+  [
+   "cesim",
+   "eSIM 구매 (공항에서 SIM 사느라 머물지 않기)",
+   "이번 주",
+   null,
+   0
+  ],
+  [
+   "cpay",
+   "Agoda '나중에 결제' 카드 한도·해외결제 확인 (약 USD 1,079.64, 결제일 환율). 지금 취소하면 첫 1박 요금 부과",
+   "결제일 전",
+   null,
+   0
+  ],
+  [
+   "cvoa",
+   "e-VoA 온라인 신청·결제 IDR 500,000/인 (공식 evisa.imigrasi.go.id, 여권 6개월 이상·귀국 항공권 필요)",
+   "출발 전",
+   "https://evisa.imigrasi.go.id/",
+   0
+  ],
+  [
+   "clove",
+   "Love Bali 관광세 IDR 150,000/인 결제, QR 저장",
+   "출발 전",
+   "https://lovebali.baliprov.go.id/",
+   0
+  ],
+  [
+   "call",
+   "All Indonesia 도착 신고 (무료, 도착 3일 전부터 = 12/21(월)부터) QR 저장 — 유료 대행 사이트 주의",
+   "12/21~23",
+   "https://allindonesia.imigrasi.go.id/",
+   0
+  ],
+  [
+   "cid",
+   "체크인용 대표자 사진 신분증(여권) · 카드 2장 · 소액 IDR",
+   "출발 전",
+   null,
+   0
+  ],
+  [
+   "cflt",
+   "출발 1~2일 전 KE431/KE434 시간·터미널 재확인",
+   "12/22~23",
+   null,
+   0
+  ]
+ ],
+ "days": [
+  {
+   "id": "d24",
+   "label": "12/24 목",
+   "title": "심야 도착 → 호텔",
+   "sub": "KE431 · ICN T2 16:20 → DPS 22:25",
+   "sunset": null,
+   "stops": [
+    [
+     "22:25",
+     "dps",
+     "도착, 입국(VoA)·수하물·세관. All Indonesia QR 제시",
+     "공항↔스미냑 12km: 아침·21시 이후 25~40분, 낮 30~50분, 15~19시 45~90분(Simply Indonesia 2026-11 확인 기사). 앱 차량 IDR 115~136k(2026-05 조회, 성수기·비 오면 오름)"
+    ],
+    [
+     "23:30",
+     "indigo",
+     "미리 예약한 픽업 차량으로 이동, 체크인(대표자 사진 신분증) 후 휴식",
+     null
+    ]
+   ],
+   "rain": [
+    "비가 와도 동선 변화 없음. 픽업 기사 연락처를 오프라인 저장"
+   ],
+   "note": "호텔 픽업(유료)을 미리 예약하고 23시 이후 늦은 체크인을 호텔에 알려두세요. 공항에서 앱 차량을 부를 땐 GrabCar Airport/GoCar를 고르고 앱 안내대로 픽업 라운지로."
+  },
+  {
+   "id": "d25",
+   "label": "12/25 금",
+   "title": "크리스마스 · 해변, 마사지, 석양, 저녁",
+   "sub": "북쪽으로 걸어 올라가고 밤에 차량으로 복귀",
+   "sunset": "18:37",
+   "stops": [
+    [
+     "08:30",
+     "bfclub",
+     "호텔 조식(포함)",
+     null
+    ],
+    [
+     "10:00",
+     "d6",
+     "해변을 따라 북쪽으로 산책",
+     "해변길로 걸어서 북쪽(약 1.5km)"
+    ],
+    [
+     "11:00",
+     "kimsoo",
+     "카페에서 쉬기",
+     null
+    ],
+    [
+     "12:00",
+     "village",
+     "쇼핑(비 오면 여기서 오래)",
+     "걸어서 약 5분 (0.5km)"
+    ],
+    [
+     "13:30",
+     "nia",
+     "점심 · 폭립과 사테",
+     "걸어서 약 15분 (1.3km)"
+    ],
+    [
+     "15:00",
+     "spring",
+     "마사지 90분(예약)",
+     "걸어서 약 15분 (1.2km)"
+    ],
+    [
+     "17:00",
+     "lucciola",
+     "해변 자리에서 음료와 석양 (일몰 18:37)",
+     "걸어서 약 10분 (0.8km)"
+    ],
+    [
+     "18:45",
+     "merah",
+     "크리스마스 저녁(예약)",
+     "차로 약 5.7km · 안 막히면 9분, 성수기·저녁엔 18~28분 잡기"
+    ],
+    [
+     "21:00",
+     "indigo",
+     "차량으로 복귀",
+     null
+    ]
+   ],
+   "rain": [
+    "오전: 인디고 무료 셔틀(11:00)로 Seminyak Village 직행, 몰 안 Spring Spa로 마사지 시간을 당기기",
+    "점심 대안: Makase 크리스마스 브런치(12:30~, 호텔 안)",
+    "저녁: 예약한 식당은 그대로. La Lucciola 석양 대신 Merah Putih 바로 이동"
+   ],
+   "note": "크리스마스 저녁은 아래 후보 중 예약되는 곳으로 바꾸면 됩니다. 호텔 안 SugarSand로 정하면 17시에 호텔로 돌아오세요. La Lucciola는 17시 선셋 좌석이 대기가 짧은 시간대(공식)."
+  },
+  {
+   "id": "d26",
+   "label": "12/26 토",
+   "title": "브런치 데이 · 마사지 · 비치클럽 · 해산물",
+   "sub": "차량으로 올라가 페티텐겟에서 하루",
+   "sunset": "18:38",
+   "stops": [
+    [
+     "09:00",
+     "sister",
+     "브런치(호텔 조식은 건너뛰거나 가볍게)",
+     "걸어서 약 5분"
+    ],
+    [
+     "10:30",
+     "revolver",
+     "커피",
+     "차로 약 1.7km · 안 막히면 3분, 성수기·저녁엔 10~20분 잡기"
+    ],
+    [
+     "11:15",
+     "square",
+     "Kayu Aya 거리 쇼핑",
+     "차로 약 5~10분(1.3km 안팎)"
+    ],
+    [
+     "12:30",
+     "bodyworks",
+     "마사지(예약) — 공식 메뉴는 70분+샤워 또는 110분 코스",
+     "걸어서 약 10분 (0.9km)"
+    ],
+    [
+     "14:30",
+     "seacircus",
+     "가벼운 점심 또는 음료",
+     "걸어서 약 10분 (0.9km)"
+    ],
+    [
+     "15:30",
+     "potato",
+     "비치클럽에서 석양까지 — 16시 전에 들어가면 커버차지 없음 (일몰 18:38)",
+     "걸어서 약 10분 (0.7km)"
+    ],
+    [
+     "19:00",
+     "seasalt",
+     "해변 앞 해산물 저녁(예약)",
+     "차로 약 6.3km · 안 막히면 10분, 성수기·저녁엔 20~30분 잡기"
+    ],
+    [
+     "21:00",
+     "indigo",
+     "차량으로 복귀",
+     null
+    ]
+   ],
+   "rain": [
+    "Potato Head 대신 같은 단지 안 실내 식당 Kaum(로컬 요리)으로",
+    "Bodyworks 시간을 늘리고 Seminyak Village·Kayu Aya 실내 쇼핑",
+    "선택 옵션 '울루와뚜 선셋'은 비 오면 취소(절벽 야외 공연)"
+   ],
+   "note": "Sisterfields는 9시 30분 전에 도착하면 대기가 짧습니다. Potato Head 대신 Kaum(로컬 요리)에서 저녁을 먹어도 동선이 같습니다."
+  },
+  {
+   "id": "d27",
+   "label": "12/27 일",
+   "title": "체크아웃 12:00 → 공항 (레이트 체크아웃 불가)",
+   "sub": "1순위 A안 기준 · 아래 버튼으로 다른 안 보기",
+   "sunset": "18:38",
+   "options": [
+    {
+     "id": "A",
+     "rank": 1,
+     "name": "Peppers 'Departure Pass' — 페티텐겟에서 끝까지",
+     "cost_idr": 500000,
+     "cost_txt": "1인 IDR 500,000++ (2인 약 IDR 1.21M = 약 8.7만 원, ++ 약 21% 가정)",
+     "inc": "2코스 식사·수영장·사우나·샤워룸·수건·공항 드롭 포함",
+     "pros": [
+      "가장 싸게 샤워+식사+공항 이동까지 한 번에(공항 차량 따로 예약 불필요)",
+      "Merah Putih·La Lucciola·Bodyworks가 걸어서 10~20분 — 원래 하려던 페티텐겟 동선 유지"
+     ],
+     "cons": [
+      "객실이 아니라 공용 시설(누워 쉴 방 없음)",
+      "최소 2인·하루 전 예약, 공항 드롭 시각·짐 보관을 이메일로 확인해야 함"
+     ],
+     "src": [
+      "https://www.peppersseminyak.com/special-offers/departure-pass"
+     ],
+     "stops": [
+      [
+       "08:30",
+       "bfclub",
+       "호텔 조식(포함), 마지막 수영",
+       null
+      ],
+      [
+       "12:00",
+       "indigo",
+       "체크아웃 → 짐 들고 Grab",
+       "차로 약 4.6km · 안 막히면 8분, 성수기·저녁엔 16~26분 잡기"
+      ],
+      [
+       "12:30",
+       "peppers",
+       "짐 맡기기(사전 확인), 수영장",
+       "걸어서 약 10분(0.5km 안팎, 핀 대략)"
+      ],
+      [
+       "13:00",
+       "merah",
+       "점심 · 나시 짬뿌르(점심 한정, 예약)",
+       "걸어서 약 15분(약 1km)"
+      ],
+      [
+       "14:45",
+       "bodyworks",
+       "마사지 70분+샤워 (또는 Peppers 스파 20% 할인)",
+       "걸어서 약 10분(약 0.6km)"
+      ],
+      [
+       "17:15",
+       "lucciola",
+       "해변 바에서 선셋 음료 (일몰 18:38)",
+       "걸어서 약 5분"
+      ],
+      [
+       "19:00",
+       "peppers",
+       "Laneway 2코스 저녁(패스 포함) → 샤워·환복",
+       "차로 약 13.7km · 안 막히면 18분, 성수기·저녁엔 36~54분 잡기"
+      ],
+      [
+       "20:30",
+       "dps",
+       "Peppers 공항 드롭(포함) → 21:15~21:45 도착 · KE434 01:20",
+       null
+      ]
+     ]
+    },
+    {
+     "id": "B",
+     "rank": 2,
+     "name": "원본안 보강: 인디고 짐 보관 + Sava Spa 샤워 + 짐바란 해산물",
+     "cost_idr": 1250000,
+     "cost_txt": "Sava 90분 1인 IDR 1,250,000 + 봉사료·세금 26.5% ≈ IDR 1.58M(약 11.3만 원) · 기사 차량 16:30~21:00 별도",
+     "inc": "스파 트리트먼트룸마다 샤워(공식) · 호텔 안에서 해결",
+     "pros": [
+      "원래 Orca 계획 그대로, 호텔 안이라 짐 이동이 적음",
+      "짐바란 모래사장 해산물+석양, 공항까지 15~20분"
+     ],
+     "cons": [
+      "스파 비용이 A보다 2인 약 20만 원 비쌈",
+      "짐 보관은 호텔에 확인 필요, 16:30부터 차량 대절 필요"
+     ],
+     "src": [
+      "https://seminyak.hotelindigo.com/en/wellness/sava-spa",
+      "https://digital.ihg.com/is/content/ihg/hotel-indigo-bali-10833488052-original?fmt=pdf",
+      "https://accessiapass.com/en/blog/menega-cafe-jimbaran-seafood-bakar-tepi-pantai-dengan-sunset-tak-terlupakan"
+     ],
+     "stops": [
+      [
+       "08:30",
+       "bfclub",
+       "호텔 조식(포함), 수영",
+       null
+      ],
+      [
+       "12:00",
+       "indigo",
+       "체크아웃, 짐 보관(호텔 확인)",
+       "걸어서 약 15분 (1.3km)"
+      ],
+      [
+       "12:30",
+       "mades",
+       "점심 · 인도네시아 가정식",
+       "걸어서 약 5분 (0.5km)"
+      ],
+      [
+       "13:45",
+       "bintang",
+       "기념품·간식 장보기",
+       "차로 약 1.5km · 안 막히면 4분, 성수기·저녁엔 10~20분 잡기"
+      ],
+      [
+       "14:30",
+       "sava",
+       "호텔 스파 90분 + 샤워(예약)",
+       null
+      ],
+      [
+       "16:30",
+       "indigo",
+       "짐 싣고 기사 차량 출발",
+       "차로 약 15.0km · 안 막히면 16분, 성수기·저녁엔 32~48분 잡기"
+      ],
+      [
+       "17:30",
+       "menega",
+       "모래사장 해산물 구이와 석양 (일몰 18:38, 예약)",
+       "차로 약 8.4km · 안 막히면 14분, 성수기·저녁엔 28~42분 잡기"
+      ],
+      [
+       "20:45",
+       "dps",
+       "공항 도착 · KE434 01:20",
+       null
+      ]
+     ]
+    },
+    {
+     "id": "C",
+     "rank": 3,
+     "name": "인디고 12/27 1박 추가 — 방에서 21시까지",
+     "cost_idr": null,
+     "cost_txt": "참고: 지금 예약 단가 USD 1,079.64 ÷ 3박 ≈ 1박 USD 360(약 47만 원, 조식 포함). 12/27 실제 요금은 IHG 앱·Agoda에서 확인(12/5 Trip.com 조회 때 객실 목록이 안 떴음)",
+     "inc": "객실·샤워·수영장 그대로",
+     "pros": [
+      "가장 편함: 낮잠·짐 정리·샤워를 방에서",
+      "SugarSand 선셋 저녁 후 바로 출발"
+     ],
+     "cons": [
+      "가장 비쌈, 매진 가능성",
+      "기존 예약과 따로 결제·취소 조건"
+     ],
+     "src": [
+      "https://seminyak.hotelindigo.com/en/contact"
+     ],
+     "stops": [
+      [
+       "08:30",
+       "bfclub",
+       "호텔 조식(포함)",
+       null
+      ],
+      [
+       "10:00",
+       "d6",
+       "해변 산책·수영",
+       null
+      ],
+      [
+       "13:00",
+       "mades",
+       "점심",
+       "걸어서 약 5분 (0.5km)"
+      ],
+      [
+       "14:00",
+       "bintang",
+       "장보기",
+       null
+      ],
+      [
+       "15:30",
+       "indigo",
+       "방에서 휴식·짐 정리",
+       null
+      ],
+      [
+       "17:30",
+       "sugarsand",
+       "호텔 해변 레스토랑 선셋 저녁 (일몰 18:38)",
+       null
+      ],
+      [
+       "20:30",
+       "indigo",
+       "샤워 후 호텔 차량 출발",
+       "차로 약 10.7km · 안 막히면 16분, 성수기·저녁엔 32~48분 잡기"
+      ],
+      [
+       "21:15",
+       "dps",
+       "공항 도착",
+       null
+      ]
+     ]
+    },
+    {
+     "id": "D",
+     "rank": 4,
+     "name": "저예산: Potato Head 짐 보관·샤워 + 선셋",
+     "cost_idr": 0,
+     "cost_txt": "입장 무료(16:00~18:30 입장 시 IDR 200,000 커버, 음료로 차감) · 식음료비만",
+     "inc": "짐 보관·샤워·락커룸(공식 FAQ)",
+     "pros": [
+      "추가 비용 거의 없음",
+      "비치클럽 선셋으로 마무리"
+     ],
+     "cons": [
+      "일요일 성수기라 붐빔, 좌석·샤워 대기 가능",
+      "공항 차량은 따로(Grab)"
+     ],
+     "src": [
+      "https://seminyak.potatohead.co/faq"
+     ],
+     "stops": [
+      [
+       "08:30",
+       "bfclub",
+       "호텔 조식(포함)",
+       null
+      ],
+      [
+       "12:00",
+       "indigo",
+       "체크아웃 → 짐 들고 Grab",
+       "차로 약 4.9km · 안 막히면 9분, 성수기·저녁엔 18~28분 잡기"
+      ],
+      [
+       "12:30",
+       "potato",
+       "짐 맡기고 Kaum 또는 비치클럽 점심 — 16시 전 입장",
+       null
+      ],
+      [
+       "18:38",
+       "potato",
+       "선셋",
+       null
+      ],
+      [
+       "19:45",
+       "potato",
+       "샤워·환복",
+       "차로 약 13.5km · 안 막히면 19분, 성수기·저녁엔 38~57분 잡기"
+      ],
+      [
+       "20:30",
+       "dps",
+       "Grab으로 공항 → 21:15~21:45 도착",
+       null
+      ]
+     ]
+    }
+   ],
+   "extra": [
+    {
+     "name": "공항 라운지 (체크인·출국심사 뒤에만)",
+     "txt": "Concordia Lounge(국제선 3층) IDR 680,000부터, 05:00~01:00, 샤워(유료·가능할 때). Premier Lounge도 샤워 있음. 체크인 전엔 못 들어가므로 낮 공백 해결책은 아님 — 공항 도착 후 22~01시용 보조.",
+     "src": [
+      "https://plazapremiumlounge.com/en-uk/find/asia/indonesia/denpasar-dps-1/denpasar-dps/concordia-lounge-international-terminal",
+      "https://balifasttracks.com/guide/bali-airport-lounge-access"
+     ]
+    },
+    {
+     "name": "Holiday Inn Resort Baruna 출국 전 데이패스 (공항 5분)",
+     "txt": "1인 IDR 800,000~950,000 nett(스파 패스는 60분 발리 마사지 포함), 공항 드롭 포함. 스미냑에서 멀어 오후 일정이 공항 근처로 바뀜.",
+     "src": [
+      "https://barunabali.holidayinnresorts.com/en/offers/bali-pre-flight-day-pass"
+     ]
+    },
+    {
+     "name": "데이유즈 객실",
+     "txt": "dayuse.com 등에서 6시간 객실(예: Holiday Inn Express Baruna 6시간 데이유즈, 가격 미공개) — 공항 근처 위주. 스미냑 리조트 풀 데이패스는 Peppers IDR 302,500부터(DayPass 앱, 2026-11-17 기준 가이드).",
+     "src": [
+      "https://barunabali.holidayinnexpress.com/offers/dayuse",
+      "https://lastcallbali.com/blog/bali-hotel-day-pass-prices"
+     ]
+    }
+   ],
+   "rain": [
+    "A안: 비 오면 수영장 대신 Peppers 실내·Bodyworks 시간을 늘리고, La Lucciola 대신 Laneway 저녁을 당김",
+    "B안: 짐바란은 해변 야외라 비 오면 SugarSand(호텔)로 바꾸고 21:00 전후 출발",
+    "D안: 비 오면 Kaum(실내)에서 대기"
+   ],
+   "note": "원본(Orca) 12/27 동선은 B안으로 보존. 원본의 '21:00 공항 도착 목표'는 유지하되, 일요일 밤 성수기 정체를 감안해 20:30 전후 출발을 권장."
+  }
+ ],
+ "places": [
+  {
+   "id": "indigo",
+   "name": "Hotel Indigo Bali Seminyak Beach",
+   "cat": "hotel",
+   "lat": -8.6954,
+   "lon": 115.162,
+   "desc": "우리 숙소 · Jl. Camplung Tanduk No. 10 · 매일 조식 포함",
+   "approx": 0,
+   "feat": "숙소",
+   "wait": "",
+   "q": "Hotel Indigo Bali Seminyak Beach",
+   "addr": "Jl. Camplung Tanduk No.10, Seminyak 80361",
+   "hours": "체크인 15:00 · 체크아웃 12:00",
+   "reserve": "확정(Agoda) · 공항 트랜스퍼는 유료, 미리 요청",
+   "facts": [
+    "체크인·아웃 15:00/12:00, 얼리·레이트는 가능 여부에 따라 유료(공식 FAQ). 이번 예약은 레이트 체크아웃 불가로 확인됨",
+    "공항 무료 셔틀 없음. 유료 트랜스퍼를 미리 요청(공식 FAQ)",
+    "Seminyak Village행 무료 셔틀 매일 11:00·16:00(공식 FAQ) — 비 오는 날 유용",
+    "주차 무료, 헬스장 24시간"
+   ],
+   "xmas": "12/24 Makase 뷔페 디너 18:00~ IDR 1,199,000++ · 12/25 Makase 브런치 12:30~ 1,199,000++ · 12/25 SugarSand 디너 18:00~ 1,350,000++ (호텔 공식 페스티브 페이지)",
+   "src": [
+    "https://seminyak.hotelindigo.com/en/contact",
+    "https://seminyak.hotelindigo.com/en/seminyak-festive"
+   ],
+   "site": "https://seminyak.hotelindigo.com/",
+   "photos": [
+    "indigo-1",
+    "indigo-2"
+   ]
+  },
+  {
+   "id": "bfclub",
+   "name": "Breakfast Club (호텔 조식)",
+   "cat": "am",
+   "lat": -8.6956,
+   "lon": 115.1612,
+   "desc": "해변 쪽 조식당. 07:00~15:00 운영 안내, 숙박에 포함",
+   "approx": 1,
+   "feat": "호텔 조식",
+   "wait": "",
+   "q": "Breakfast Club Hotel Indigo Seminyak",
+   "hours": "매일 07:00~15:00(공식 다이닝 FAQ)",
+   "reserve": "숙박에 2인 조식 포함",
+   "src": [
+    "https://seminyak.hotelindigo.com/en/dining"
+   ]
+  },
+  {
+   "id": "sister",
+   "name": "Sisterfields",
+   "cat": "am",
+   "lat": -8.68295,
+   "lon": 115.15756,
+   "desc": "스미냑 브런치의 대표 격. 밝고 모던한 호주식 카페",
+   "approx": 0,
+   "feat": "호주식 브런치",
+   "wait": "10~13시엔 거의 항상 줄. 9시 30분 전 도착 추천",
+   "q": "Sisterfields Seminyak",
+   "addr": "Jl. Kayu Cendana No.7 (Seminyak Village 맞은편)",
+   "hours": "매일 07:00~21:00",
+   "reserve": "워크인만(6인 이상은 2주 전 예약)",
+   "menu": [
+    [
+     "스매시드 아보카도",
+     100000
+    ],
+    [
+     "트러플 스크램블드 에그",
+     140000
+    ],
+    [
+     "풀 브레키",
+     140000
+    ]
+   ],
+   "price_note": "Daniel Food Diary 2025-09 기준 · 세금 10% + 봉사료 7% 별도(공식)",
+   "src": [
+    "https://sisterfieldsbali.com",
+    "https://danielfooddiary.com/2025/09/16/sisterfields/"
+   ],
+   "site": "https://sisterfieldsbali.com",
+   "photos": [
+    "sister-1"
+   ]
+  },
+  {
+   "id": "seacircus",
+   "name": "Sea Circus",
+   "cat": "am",
+   "lat": -8.68272,
+   "lon": 115.15346,
+   "desc": "알록달록한 외관으로 유명. 타코·브런치·주스",
+   "approx": 0,
+   "feat": "브런치·타코",
+   "wait": "주말 낮 대기 가능",
+   "q": "Sea Circus Seminyak"
+  },
+  {
+   "id": "biku",
+   "name": "Biku",
+   "cat": "am",
+   "lat": -8.68014,
+   "lon": 115.15223,
+   "desc": "앤티크한 티하우스 분위기. 인도네시아·서양식, 애프터눈 티",
+   "approx": 0,
+   "feat": "티하우스·브런치",
+   "wait": "애프터눈 티는 예약 권장",
+   "q": "Biku Seminyak"
+  },
+  {
+   "id": "kynd",
+   "name": "KYND Community",
+   "cat": "am",
+   "lat": -8.67509,
+   "lon": 115.15672,
+   "desc": "핑크 톤 인테리어, 비건·스무디볼",
+   "approx": 0,
+   "feat": "비건 브런치",
+   "wait": "주말 낮 대기 가능",
+   "q": "KYND Community Seminyak",
+   "addr": "Jl. Petitenget No.12x",
+   "hours": "매일 07:30~22:00",
+   "menu": [
+    [
+     "아사이 볼",
+     120000
+    ],
+    [
+     "브렉퍼스트 부리또",
+     100000
+    ],
+    [
+     "파워 포리지",
+     80000
+    ]
+   ],
+   "price_note": "공식 메뉴 PDF 2026-05 · 세금 10% + 봉사료 6% 별도",
+   "src": [
+    "https://www.kyndcommunity.com/pages/kyndcafe",
+    "https://cdn.shopify.com/s/files/1/0051/1685/4321/files/KYND_MENU___WEBSITE_MAY_2026.pdf?v=1778470614"
+   ],
+   "site": "https://www.kyndcommunity.com/",
+   "photos": [
+    "kynd-1"
+   ]
+  },
+  {
+   "id": "organic",
+   "name": "Cafe Organic",
+   "cat": "am",
+   "lat": -8.6705,
+   "lon": 115.16104,
+   "desc": "식물 가득한 정원풍 인테리어, 건강식 브런치",
+   "approx": 0,
+   "feat": "건강식 브런치",
+   "wait": "피크 시간 대기 가능",
+   "q": "Cafe Organic Seminyak"
+  },
+  {
+   "id": "corner",
+   "name": "The Corner House",
+   "cat": "am",
+   "lat": -8.68339,
+   "lon": 115.16431,
+   "desc": "넓고 편한 카페식 브런치",
+   "approx": 0,
+   "feat": "브런치",
+   "wait": "",
+   "q": "The Corner House Seminyak"
+  },
+  {
+   "id": "revolver",
+   "name": "Revolver Espresso",
+   "cat": "cafe",
+   "lat": -8.68445,
+   "lon": 115.15797,
+   "desc": "골목 안 빈티지 분위기의 커피 명소",
+   "approx": 0,
+   "feat": "스페셜티 커피",
+   "wait": "좌석이 적어 피크 시간 대기",
+   "q": "Revolver Espresso Seminyak"
+  },
+  {
+   "id": "kimsoo",
+   "name": "Kim Soo",
+   "cat": "cafe",
+   "lat": -8.6831,
+   "lon": 115.1534,
+   "desc": "리빙숍 안 화이트 톤 카페. 사진 찍기 좋은 공간",
+   "approx": 0,
+   "feat": "카페·리빙숍",
+   "wait": "",
+   "q": "Kim Soo Seminyak"
+  },
+  {
+   "id": "cartel",
+   "name": "Coffee Cartel",
+   "cat": "cafe",
+   "lat": -8.67631,
+   "lon": 115.15813,
+   "desc": "핑크 인테리어, 라테아트 프린팅 커피",
+   "approx": 0,
+   "feat": "커피·디저트",
+   "wait": "",
+   "q": "Coffee Cartel Seminyak"
+  },
+  {
+   "id": "pottery",
+   "name": "Pottery Café (호텔 안)",
+   "cat": "cafe",
+   "lat": -8.6952,
+   "lon": 115.1624,
+   "desc": "커피·빵·샌드위치로 가볍게",
+   "approx": 1,
+   "feat": "호텔 카페",
+   "wait": "",
+   "q": "Pottery Cafe Hotel Indigo Seminyak"
+  },
+  {
+   "id": "kiosk",
+   "name": "KIOSK (호텔 안)",
+   "cat": "cafe",
+   "lat": -8.6955,
+   "lon": 115.1616,
+   "desc": "젤라토·커피·간식",
+   "approx": 1,
+   "feat": "젤라토",
+   "wait": "",
+   "q": "KIOSK Hotel Indigo Seminyak"
+  },
+  {
+   "id": "nia",
+   "name": "Warung Nia",
+   "cat": "lunch",
+   "lat": -8.68611,
+   "lon": 115.1566,
+   "desc": "발리식 폭립·사테. 편한 분위기의 현지 식당",
+   "approx": 0,
+   "feat": "로컬 · 폭립·사테",
+   "wait": "저녁 피크엔 대기 가능",
+   "q": "Warung Nia Seminyak",
+   "addr": "Jl. Kayu Aya, 스미냑 플리마켓 안",
+   "menu": [
+    [
+     "베이비백 폭립 500g",
+     235000
+    ],
+    [
+     "베이비백 폭립 풀랙",
+     365000
+    ]
+   ],
+   "price_note": "공식 메뉴 PDF(날짜 표기 없음)",
+   "facts": [
+    "발리 쿠킹 클래스도 운영(공식 메뉴)"
+   ],
+   "src": [
+    "https://warungnia.com/Warung-Nia-Menu-New.pdf"
+   ],
+   "site": "https://warungnia.com/",
+   "photos": [
+    "nia-1"
+   ]
+  },
+  {
+   "id": "mades",
+   "name": "Made's Warung",
+   "cat": "lunch",
+   "lat": -8.68965,
+   "lon": 115.16777,
+   "desc": "나시 참푸르 등 오래된 인도네시아 식당",
+   "approx": 0,
+   "feat": "로컬 · 인도네시아 가정식",
+   "wait": "",
+   "q": "Made's Warung Seminyak"
+  },
+  {
+   "id": "kilo",
+   "name": "Kilo Kitchen",
+   "cat": "lunch",
+   "lat": -8.68599,
+   "lon": 115.16472,
+   "desc": "모던한 공간의 아시아·라틴 퓨전",
+   "approx": 0,
+   "feat": "퓨전",
+   "wait": "",
+   "q": "Kilo Kitchen Seminyak"
+  },
+  {
+   "id": "skitchen",
+   "name": "Seminyak Kitchen (Courtyard 호텔)",
+   "cat": "lunch",
+   "lat": -8.69145,
+   "lon": 115.16306,
+   "desc": "인도네시아식·서양식. 호텔에서 가까움",
+   "approx": 1,
+   "feat": "호텔 레스토랑",
+   "wait": "",
+   "q": "Seminyak Kitchen Courtyard Bali Seminyak"
+  },
+  {
+   "id": "makase",
+   "name": "Makase (호텔 안)",
+   "cat": "lunch",
+   "lat": -8.6953,
+   "lon": 115.1618,
+   "desc": "인도네시아와 세계 음식. 12/25 크리스마스 브런치 뷔페",
+   "approx": 1,
+   "feat": "호텔 레스토랑",
+   "wait": "",
+   "q": "Makase Hotel Indigo Seminyak",
+   "xmas": "12/24 디너 뷔페 18:00~, 12/25 브런치 뷔페 12:30~ 각 IDR 1,199,000++(약 8.6만 원, 세금·봉사료 별도)",
+   "src": [
+    "https://seminyak.hotelindigo.com/en/seminyak-festive"
+   ],
+   "reserve": "호텔에 예약"
+  },
+  {
+   "id": "merah",
+   "name": "Merah Putih",
+   "cat": "dinner",
+   "lat": -8.67689,
+   "lon": 115.15452,
+   "desc": "높은 천장의 멋진 공간에서 먹는 인도네시아 요리. 메인 약 IDR 180,000(약 13,000원대)부터",
+   "approx": 0,
+   "feat": "업스케일 로컬",
+   "wait": "예약 권장(온라인). 2시간 이용 제한",
+   "q": "Merah Putih Seminyak",
+   "addr": "Jl. Petitenget No.100X, Kerobokan Kelod",
+   "hours": "매일 12:00~15:00, 17:30~22:30",
+   "reserve": "온라인 예약. 좌석 2시간, 6세 미만은 18:30 전 식사 요청, 9명 이상은 이메일",
+   "menu": [
+    [
+     "메인 요리(시작가)",
+     180000
+    ],
+    [
+     "테이스팅 메뉴 1인",
+     690000
+    ]
+   ],
+   "price_note": "++ = 세금 10% + 봉사료 7.5% 별도 · Honeycombers 2026-10-20 기사 기준. 나시 짬뿌르는 점심에만",
+   "xmas": "2026년 크리스마스 특별 메뉴 공지는 못 찾음(12/5) — 예약 화면에서 날짜별 확인",
+   "src": [
+    "https://merahputihbali.com/restaurant/",
+    "https://merahputihbali.com/booking.html",
+    "https://thehoneycombers.com/bali/merah-putih-restaurant-seminyak/"
+   ],
+   "book": "https://merahputihbali.com/booking/",
+   "site": "https://merahputihbali.com/",
+   "photos": [
+    "merah-1",
+    "merah-2"
+   ]
+  },
+  {
+   "id": "sangsaka",
+   "name": "Sangsaka",
+   "cat": "dinner",
+   "lat": -8.67859,
+   "lon": 115.16061,
+   "desc": "장작불·향신료를 살린 모던 인도네시아. 17:30~23:00",
+   "approx": 0,
+   "feat": "모던 로컬",
+   "wait": "작은 공간이라 예약 권장(WhatsApp)",
+   "q": "Sangsaka Seminyak",
+   "addr": "Jl. Pangkung Sari No.100, Kerobokan",
+   "hours": "매일 17:30~23:00",
+   "src": [
+    "https://timeout.com/bali/restaurants/sangsaka"
+   ]
+  },
+  {
+   "id": "kaum",
+   "name": "Kaum",
+   "cat": "dinner",
+   "lat": -8.67922,
+   "lon": 115.14987,
+   "desc": "인도네시아 여러 지역 요리. Potato Head 안",
+   "approx": 0,
+   "feat": "로컬 · 지역 요리",
+   "wait": "온라인 예약(TableCheck). 2시간 이용 제한",
+   "q": "Kaum Bali Potato Head"
+  },
+  {
+   "id": "bambu",
+   "name": "Bambu",
+   "cat": "dinner",
+   "lat": -8.68028,
+   "lon": 115.15321,
+   "desc": "연못·정원 분위기의 인도네시아 요리",
+   "approx": 0,
+   "feat": "로컬 · 분위기",
+   "wait": "예약 권장(WhatsApp)",
+   "q": "Bambu Seminyak",
+   "addr": "Jl. Petitenget No.198",
+   "hours": "저녁만, 매일 18:00~",
+   "reserve": "온라인(resOS)·전화 +62 361 846 9797·WhatsApp +62 819 0105 1999",
+   "menu_none": "단품 가격은 공식 사이트에 없음(단체 4코스 IDR 600,000++부터)",
+   "src": [
+    "https://bambubali.com/"
+   ],
+   "book": "https://bambu.resos.com/booking",
+   "site": "https://bambubali.com/",
+   "photos": [
+    "bambu-1"
+   ]
+  },
+  {
+   "id": "mamasan",
+   "name": "Mama San",
+   "cat": "dinner",
+   "lat": -8.68214,
+   "lon": 115.16465,
+   "desc": "아시아풍 요리를 나눠 먹는 활기찬 곳",
+   "approx": 0,
+   "feat": "아시안 퓨전",
+   "wait": "저녁은 예약 권장",
+   "q": "Mama San Seminyak"
+  },
+  {
+   "id": "mauri",
+   "name": "MAURI",
+   "cat": "dinner",
+   "lat": -8.6775,
+   "lon": 115.1552,
+   "desc": "이탈리안 파인다이닝·테이스팅 메뉴. 저녁 18:30~",
+   "approx": 1,
+   "feat": "이탈리안 파인다이닝",
+   "wait": "예약 필수(온라인)",
+   "q": "MAURI Seminyak",
+   "addr": "Jl. Petitenget No.100",
+   "hours": "월~목 저녁 18:30~23:00(공식, 다른 요일은 예약 페이지 확인)",
+   "reserve": "Chope 온라인·WhatsApp +62 817 776 177",
+   "xmas": "12/25 점심·저녁 크리스마스 5코스 IDR 1,580K++(약 11.3만 원) / 6코스 1,880K++, 와인 페어링 880K++부터(공식)",
+   "src": [
+    "https://mauri-restaurant.com/offers/festive-season",
+    "https://mauri-restaurant.com/product/reservation-form"
+   ],
+   "book": "https://mauri-restaurant.com/offers/festive-season",
+   "photos": [
+    "mauri-1"
+   ]
+  },
+  {
+   "id": "lucciola",
+   "name": "La Lucciola",
+   "cat": "dinner",
+   "lat": -8.68286,
+   "lon": 115.15202,
+   "desc": "해변 바로 앞 이탈리안. 석양 자리로 유명",
+   "approx": 0,
+   "feat": "해변 이탈리안",
+   "wait": "워크인 중심. 석양 시간엔 대기, 17시쯤 도착",
+   "q": "La Lucciola Bali",
+   "addr": "Jl. Kayu Aya, Petitenget Beach (Pura Petitenget 옆)",
+   "hours": "조식 09:00~ · 점심 12:00~ · 저녁 17:00~ 매일",
+   "reserve": "대부분 워크인. 17:00 선셋 좌석이나 20시 이후가 대기 적음, 평균 대기 30분, 좌석 2시간. 문의 WhatsApp +62 819 0102 5999(09~18시)",
+   "xmas": "공식 사이트에 크리스마스 특별 운영 공지 없음(12/5 확인) — 당일 대기 길 수 있음",
+   "menu_none": "메뉴 가격은 공식 사이트에서 찾지 못함",
+   "src": [
+    "https://lalucciolabali.com/"
+   ],
+   "site": "https://lalucciolabali.com/",
+   "photos": [
+    "lucciola-1",
+    "lucciola-2"
+   ]
+  },
+  {
+   "id": "mexicola",
+   "name": "Motel Mexicola",
+   "cat": "dinner",
+   "lat": -8.68216,
+   "lon": 115.15384,
+   "desc": "멕시코 음식·칵테일, 밤에는 파티 분위기",
+   "approx": 0,
+   "feat": "멕시칸·파티",
+   "wait": "예약 없으면 저녁 대기",
+   "q": "Motel Mexicola Seminyak",
+   "addr": "Jl. Kayu Jati, Seminyak",
+   "hours": "매일 11:00~늦게",
+   "menu": [
+    [
+     "타코 1개",
+     60000
+    ],
+    [
+     "과카몰리",
+     90000
+    ],
+    [
+     "클래식 마르가리타",
+     170000
+    ]
+   ],
+   "price_note": "+세금 10% + 봉사료 7%, 22:30 이후 세금 15% (공식 메뉴 페이지)",
+   "src": [
+    "https://motelmexicola.info/seminyak/"
+   ],
+   "site": "https://motelmexicola.info/seminyak/",
+   "photos": [
+    "mexicola-1"
+   ]
+  },
+  {
+   "id": "sugarsand",
+   "name": "SugarSand (호텔 안 해변)",
+   "cat": "sea",
+   "lat": -8.6958,
+   "lon": 115.1608,
+   "desc": "호텔 앞 해변 레스토랑. 그릴·칵테일, 석양. 12/25 크리스마스 디너",
+   "approx": 0,
+   "feat": "해변 그릴·칵테일",
+   "wait": "석양 시간·크리스마스는 예약",
+   "q": "SugarSand Seminyak",
+   "xmas": "12/25 18:00~ 멀티코스 셰어링 디너 IDR 1,350,000++(약 9.7만 원)",
+   "src": [
+    "https://seminyak.hotelindigo.com/en/seminyak-festive"
+   ],
+   "reserve": "호텔에 예약",
+   "photos": [
+    "sugarsand-1"
+   ]
+  },
+  {
+   "id": "gado",
+   "name": "Chez Gado Gado",
+   "cat": "sea",
+   "lat": -8.69295,
+   "lon": 115.15906,
+   "desc": "호텔에서 가장 가까운 해변 앞 레스토랑(걸어서 5~10분). 메뉴는 방문 전 확인",
+   "approx": 0,
+   "feat": "해변 앞 레스토랑",
+   "wait": "석양 시간은 예약 권장",
+   "q": "Chez Gado Gado Seminyak"
+  },
+  {
+   "id": "seasalt",
+   "name": "Seasalt (Alila Seminyak)",
+   "cat": "sea",
+   "lat": -8.68083,
+   "lon": 115.15159,
+   "desc": "해변 앞 해산물 레스토랑. 일식풍 해산물 요리와 바다 전망",
+   "approx": 0,
+   "feat": "해산물 · 해변 전망",
+   "wait": "저녁·석양 자리는 예약 권장",
+   "q": "Seasalt Seminyak",
+   "addr": "Alila Seminyak, Jl. Taman Ganesha No.9",
+   "hours": "매일 12:00~23:00(Chope), 일요일 12~15시 해산물 브런치",
+   "src": [
+    "https://chope.co/bali-restaurants/restaurant/sea-salt-seminyak?lang=en_US"
+   ]
+  },
+  {
+   "id": "menega",
+   "name": "Menega Cafe (짐바란)",
+   "cat": "sea",
+   "lat": -8.78072,
+   "lon": 115.16438,
+   "desc": "모래사장 테이블에서 먹는 숯불 해산물 구이. 조개구이가 유명. 공항에서 가까움",
+   "approx": 0,
+   "feat": "해산물 그릴 · 모래사장",
+   "wait": "석양 시간 매우 붐빔. 예약 권장, 음식이 늦게 나올 수 있고 연기가 많음",
+   "q": "Menega Cafe Jimbaran",
+   "addr": "Muaya Beach, Jimbaran",
+   "hours": "매일 11:00~21:30(구글 정보, 2026-10-31 확인 기사)",
+   "menu_none": "해산물은 무게로 계산 · 1인 대략 IDR 150,000~350,000(여행 가이드)",
+   "src": [
+    "https://accessiapass.com/en/blog/menega-cafe-jimbaran-seafood-bakar-tepi-pantai-dengan-sunset-tak-terlupakan"
+   ],
+   "photos": [
+    "jimbaran-1"
+   ]
+  },
+  {
+   "id": "kudeta",
+   "name": "KU DE TA",
+   "cat": "sea",
+   "lat": -8.68715,
+   "lon": 115.15451,
+   "desc": "해변 앞 라운지·다이닝. 석양 명소",
+   "approx": 0,
+   "feat": "해변 라운지·다이닝",
+   "wait": "석양 자리는 예약",
+   "q": "KU DE TA Seminyak",
+   "xmas": "12/25 크리스마스 점심 12:00~16:00 성인 IDR 1,200,000++, 아동 300,000++(공식). 디너 18~22시는 가이드 기사(The Bali Pulse) 기준",
+   "reserve": "megatix 온라인·reservations@kudeta.com",
+   "src": [
+    "https://kudeta.com/event/christmas-day",
+    "https://thebalipulse.com/guides/christmas-in-bali-2026"
+   ],
+   "book": "https://megatix.co.id/white-label/KUDETA-Christmas2026-Lunch",
+   "photos": [
+    "kudeta-1"
+   ]
+  },
+  {
+   "id": "sava",
+   "name": "Sava Spa (호텔 안)",
+   "cat": "spa",
+   "lat": -8.6951,
+   "lon": 115.1622,
+   "desc": "호텔 스파. 마지막 날 마사지 뒤 샤워까지 해결하기 좋음",
+   "approx": 1,
+   "feat": "호텔 스파",
+   "wait": "예약",
+   "q": "Sava Spa Hotel Indigo Seminyak",
+   "hours": "매일 09:00~21:00, 60분 시술 마지막 예약 20:00",
+   "menu": [
+    [
+     "Sava Balinese Signature 60분",
+     840000
+    ],
+    [
+     "같은 마사지 75분",
+     1050000
+    ],
+    [
+     "같은 마사지 90분",
+     1250000
+    ]
+   ],
+   "price_note": "+봉사료 10% + 세금 16.5% (메뉴 PDF, 2025-10판)",
+   "facts": [
+    "커플룸 5개 모두 샤워 시설, 사우나·아이스배스 있음(공식)",
+    "외부 손님도 예약 가능",
+    "취소는 4시간 전까지, 아니면 50% 부과"
+   ],
+   "reserve": "하루 전 예약 권장(호텔 스파 예약 시스템/프런트)",
+   "src": [
+    "https://seminyak.hotelindigo.com/en/wellness/sava-spa",
+    "https://digital.ihg.com/is/content/ihg/hotel-indigo-bali-10833488052-original?fmt=pdf"
+   ]
+  },
+  {
+   "id": "bodyworks",
+   "name": "Bodyworks Spa",
+   "cat": "spa",
+   "lat": -8.6847,
+   "lon": 115.156,
+   "desc": "스미냑의 오래된 유명 스파. 09~22시, 60분 IDR 650,000++(약 4만 원대 후반)부터",
+   "approx": 1,
+   "feat": "발리니즈 마사지",
+   "wait": "일주일 전 예약 권장(WhatsApp)",
+   "q": "Bodyworks Spa Seminyak",
+   "addr": "Jl. Lebak Sari No.3, Petitenget",
+   "hours": "매일 09:00~22:00",
+   "reserve": "WhatsApp +62 878 1529 9000(문자만)·bookings@bodyworksbali.com",
+   "menu": [
+    [
+     "오일 마사지 70분 + 샤워",
+     650000
+    ],
+    [
+     "발리 룰루르 코스 110분(플라워 배스)",
+     800000
+    ],
+    [
+     "허벌 볼 마사지 110분",
+     950000
+    ]
+   ],
+   "price_note": "+세금 15% + 봉사료 5% (공식 마사지 메뉴, 12/5 확인)",
+   "src": [
+    "https://www.bodyworksbali.com/massages"
+   ],
+   "site": "https://www.bodyworksbali.com/",
+   "photos": [
+    "bodyworks-1",
+    "bodyworks-2"
+   ]
+  },
+  {
+   "id": "spring",
+   "name": "Spring Spa (Seminyak Village)",
+   "cat": "spa",
+   "lat": -8.68328,
+   "lon": 115.15712,
+   "desc": "쇼핑몰 안 모던한 데이 스파. 10~19시",
+   "approx": 0,
+   "feat": "데이 스파",
+   "wait": "성수기엔 예약",
+   "q": "Spring Spa Seminyak Village",
+   "addr": "Seminyak Village 루프톱층, Jl. Kayu Jati",
+   "hours": "지도 정보 09:00~21:00 (원본 10~19시 — 방문 전 확인)",
+   "menu": [
+    [
+     "마사지 60분(시작가)",
+     310000
+    ]
+   ],
+   "price_note": "Honeycombers 2025-04 기준",
+   "src": [
+    "https://www.springspa.com/locations/bali/seminyak-village",
+    "https://thehoneycombers.com/bali/best-seminyak-spas-bali/"
+   ]
+  },
+  {
+   "id": "jari",
+   "name": "Jari Menari",
+   "cat": "spa",
+   "lat": -8.68493,
+   "lon": 115.16682,
+   "desc": "마사지 전문으로 평이 좋은 곳. 테라피스트가 모두 남성. 90분 IDR 634,000++",
+   "approx": 0,
+   "feat": "마사지 전문",
+   "wait": "예약 권장",
+   "q": "Jari Menari Seminyak"
+  },
+  {
+   "id": "sundari",
+   "name": "Sundari Day Spa",
+   "cat": "spa",
+   "lat": -8.67176,
+   "lon": 115.16339,
+   "desc": "조용한 부티크 스파",
+   "approx": 0,
+   "feat": "데이 스파",
+   "wait": "하루 인원이 적어 예약 필요",
+   "q": "Sundari Day Spa Seminyak"
+  },
+  {
+   "id": "potato",
+   "name": "Potato Head Beach Club",
+   "cat": "spot",
+   "lat": -8.67941,
+   "lon": 115.14996,
+   "desc": "선셋 비치클럽",
+   "approx": 0,
+   "feat": "비치클럽",
+   "wait": "석양 전 자리 대기 가능. 좌석·최소 주문 조건 확인",
+   "q": "Potato Head Beach Club Bali",
+   "addr": "Jl. Petitenget No.51B, Seminyak",
+   "hours": "비치클럽 일~목 10:00~24:00, 금·토 10:00~02:00(가이드 기준, 행사일 변동)",
+   "reserve": "좌석 온라인 예약 가능, 매일 일부 워크인. 16:00~18:30 입장은 IDR 200,000 커버차지(지정 음료로 차감), 그 외 무료(공식 FAQ)",
+   "facts": [
+    "캐리어 보관 가능, 출국 전 씻을 샤워·락커룸 있음(공식 FAQ) — 12/27 대안 D",
+    "선데이베드(3인) IDR 1,500,000, 전액 음식·음료 크레딧(가이드 baligasm)",
+    "일회용 플라스틱 병 반입 금지, 가방 검사"
+   ],
+   "xmas": "12/24 Dome 'Cosmic Table' 디너 18~23시(공식 이벤트 페이지). 12/25 특별 행사 공지는 못 찾음 — 행사일엔 커버차지가 달라질 수 있음",
+   "src": [
+    "https://seminyak.potatohead.co/faq",
+    "https://baligasm.com/beach-clubs/potato-head-beach-club",
+    "https://seminyak.potatohead.co/experience/cosmic-table-at-dome-dec-2026"
+   ],
+   "book": "https://bali-bc-rsv.potatohead.co/",
+   "site": "https://seminyak.potatohead.co/",
+   "photos": [
+    "potato-1"
+   ]
+  },
+  {
+   "id": "village",
+   "name": "Seminyak Village",
+   "cat": "spot",
+   "lat": -8.68325,
+   "lon": 115.15687,
+   "desc": "에어컨 쇼핑몰. 비 올 때 대안",
+   "approx": 0,
+   "feat": "쇼핑",
+   "wait": "",
+   "q": "Seminyak Village",
+   "addr": "Jl. Kayu Jati No.8",
+   "hours": "매일 10:00~22:00",
+   "facts": [
+    "인디고 무료 셔틀 11:00·16:00(호텔→몰 편도)"
+   ],
+   "src": [
+    "https://tripadvisor.com/Attraction_Review-g469404-d8803736-Reviews-Seminyak_Village-Seminyak_Kuta_District_Bali.html",
+    "https://seminyak.hotelindigo.com/en/contact"
+   ],
+   "site": "https://seminyakvillage.com/",
+   "photos": [
+    "village-1"
+   ]
+  },
+  {
+   "id": "square",
+   "name": "Seminyak Square",
+   "cat": "spot",
+   "lat": -8.68359,
+   "lon": 115.15652,
+   "desc": "상점가·기념품",
+   "approx": 0,
+   "feat": "쇼핑",
+   "wait": "",
+   "q": "Seminyak Square"
+  },
+  {
+   "id": "d6",
+   "name": "Double Six Beach",
+   "cat": "spot",
+   "lat": -8.69304,
+   "lon": 115.15842,
+   "desc": "호텔 앞에서 이어지는 해변 산책 구간",
+   "approx": 0,
+   "feat": "해변",
+   "wait": "",
+   "q": "Double Six Beach Seminyak",
+   "photos": [
+    "d6-1"
+   ]
+  },
+  {
+   "id": "petitenget",
+   "name": "Pura Petitenget",
+   "cat": "spot",
+   "lat": -8.68209,
+   "lon": 115.15267,
+   "desc": "해변 옆 사원 (사롱 착용)",
+   "approx": 0,
+   "feat": "사원",
+   "wait": "",
+   "q": "Pura Petitenget",
+   "photos": [
+    "petitenget-1"
+   ]
+  },
+  {
+   "id": "bintang",
+   "name": "Bintang Supermarket",
+   "cat": "spot",
+   "lat": -8.6945,
+   "lon": 115.16819,
+   "desc": "커피·간식·기념품 장보기",
+   "approx": 0,
+   "feat": "슈퍼마켓",
+   "wait": "",
+   "q": "Bintang Supermarket Seminyak"
+  },
+  {
+   "id": "dps",
+   "name": "응우라라이 공항 (DPS)",
+   "cat": "spot",
+   "lat": -8.74652,
+   "lon": 115.16737,
+   "desc": "호텔에서 차로 25~50분",
+   "approx": 0,
+   "feat": "공항",
+   "wait": "",
+   "q": "Ngurah Rai International Airport",
+   "photos": [
+    "dps-1"
+   ]
+  },
+  {
+   "id": "peppers",
+   "name": "Peppers Seminyak (Departure Pass)",
+   "cat": "spa",
+   "lat": -8.6805,
+   "lon": 115.1553,
+   "desc": "늦은 비행기 손님용 패스: 2코스 식사·수영장·사우나·샤워룸·공항 드롭 포함",
+   "approx": 1,
+   "feat": "12/27 대안 A",
+   "wait": "하루 전까지 예약, 최소 2인",
+   "q": "Peppers Seminyak",
+   "addr": "Jl. Pura Telaga Waja, Petitenget",
+   "menu": [
+    [
+     "Departure Pass 1인",
+     500000
+    ]
+   ],
+   "price_note": "++ 별도 · 최소 2인 · 하루 전 예약 · 6~12세 50%, 0~5세 무료 (공식)",
+   "reserve": "전화 +62 361 730 333 · thelaneway@peppersseminyak.com",
+   "facts": [
+    "2코스 식사 1회 · 공항 드롭 1회 · 수영장 · 사우나·아이스배스 · 수건·샤워룸",
+    "SPA@Peppers 20% 할인, The Laneway 음식 10% 할인"
+   ],
+   "src": [
+    "https://www.peppersseminyak.com/special-offers/departure-pass"
+   ],
+   "site": "https://www.peppersseminyak.com/special-offers/departure-pass",
+   "photos": [
+    "peppers-1"
+   ]
+  },
+  {
+   "id": "krisna",
+   "name": "Krisna Oleh-Oleh (Sunset Road)",
+   "cat": "spot",
+   "lat": -8.7027,
+   "lon": 115.1795,
+   "desc": "기념품·간식 대형 매장. 원본 노트의 쇼핑 후보",
+   "approx": 1,
+   "feat": "기념품",
+   "wait": "핀은 대략 위치",
+   "q": "Krisna Oleh-Oleh Sunset Road Kuta",
+   "addr": "Jl. Sunset Road No.88, Kuta",
+   "hours": "매일 08:00~22:00",
+   "src": [
+    "https://tripadvisor.com/Attraction_Review-g297697-d4590863-Reviews-Krisna_Sunset_Road-Kuta_Kuta_District_Bali.html"
+   ],
+   "site": "https://krisnabali.co.id/"
+  },
+  {
+   "id": "krisna2",
+   "name": "Krisna Oleh-Oleh (Tuban, 공항 앞)",
+   "cat": "spot",
+   "lat": -8.7421,
+   "lon": 115.1784,
+   "desc": "공항에서 약 2km. 공항 가는 길에 들르기 좋은 지점",
+   "approx": 0,
+   "feat": "기념품",
+   "wait": "08:00~23:00(Waze 정보)",
+   "q": "Krisna Oleh-Oleh Bypass Ngurah Rai Tuban",
+   "addr": "Jl. Bypass Ngurah Rai, Tuban",
+   "hours": "매일 08:00~23:00(Waze 정보)",
+   "src": [
+    "https://waze.com/live-map/directions/rs-siloam-hospital-sunset-road-818-kuta?to=place.w.75499185.754860775.25642412"
+   ],
+   "photos": [
+    "krisna-1"
+   ]
+  },
+  {
+   "id": "baruna",
+   "name": "Holiday Inn Resort Baruna (Pre-flight Day Pass)",
+   "cat": "spa",
+   "lat": -8.736748,
+   "lon": 115.1634693,
+   "desc": "공항 5분 거리 리조트의 출국 전 데이패스, 공항 드롭 포함",
+   "approx": 0,
+   "feat": "12/27 보조안",
+   "wait": "",
+   "q": "Holiday Inn Resort Baruna Bali",
+   "addr": "Jl. Wana Segara No.33, Tuban",
+   "menu": [
+    [
+     "애프터눈티 데이패스(시작가)",
+     800000
+    ],
+    [
+     "식사 데이패스",
+     850000
+    ],
+    [
+     "스파 데이패스(발리 마사지 60분 포함)",
+     950000
+    ]
+   ],
+   "price_note": "nett(세금 포함) 1인 · 공항 드롭 포함(공식)",
+   "src": [
+    "https://barunabali.holidayinnresorts.com/en/offers/bali-pre-flight-day-pass"
+   ]
+  }
+ ],
+ "xmas": [
+  {
+   "name": "Merah Putih",
+   "kind": "업스케일 로컬",
+   "status": "예약 화면에 자리 있음 (원본 11/21 확인)",
+   "txt": "원본: 저녁 18:15~18:45, 20:00~20:30(19시대 없음), 점심 12:00부터. 단품 주문. 메인 IDR 180,000++부터(약 1.3만 원+세금·봉사료). 12/5 재확인 못 함 — 예약 페이지에서 직접 확인",
+   "book": "https://merahputihbali.com/booking/",
+   "pid": "merah"
+  },
+  {
+   "name": "MAURI",
+   "kind": "이탈리안 파인다이닝",
+   "status": "예약 화면에 자리 있음 (원본 11/21 확인)",
+   "txt": "13:00~14:00, 18:00~19:00. 크리스마스 5코스 IDR 1,580K++(약 11.3만 원) / 6코스 1,880K++(약 13.5만 원) (공식 12/5 확인). 원본: 짧은 단품 메뉴도 가능(1인 IDR 800K 보증금, 코스는 50%)",
+   "book": "https://mauri-restaurant.com/offers/festive-season",
+   "pid": "mauri"
+  },
+  {
+   "name": "SugarSand (호텔 안 해변)",
+   "kind": "해변 멀티코스",
+   "status": "잔여석 미확인",
+   "txt": "12/25 18시부터 셰어링 멀티코스 IDR 1,350,000++(약 9.7만 원)/인 (호텔 공식). 호텔에 문의해 예약 — 이동 0분이라 가장 편함",
+   "book": "https://seminyak.hotelindigo.com/en/seminyak-festive",
+   "pid": "sugarsand"
+  },
+  {
+   "name": "Makase (호텔 안)",
+   "kind": "크리스마스 브런치 뷔페",
+   "status": "잔여석 미확인",
+   "txt": "12/25 12:30부터, IDR 1,199,000++(약 8.6만 원)/인 (원본 '약 9만 원' → 세금 전 약 8.6만 원). 12/24 같은 가격의 디너 뷔페도 있지만 도착이 22:25라 해당 없음",
+   "book": "https://seminyak.hotelindigo.com/en/seminyak-festive",
+   "pid": "makase"
+  },
+  {
+   "name": "Sangsaka",
+   "kind": "모던 로컬",
+   "status": "미확인",
+   "txt": "온라인 예약이 없어 WhatsApp(+62 812 3695 9895)으로 문의. 평소 17:30~23:00(Time Out 확인)",
+   "book": "https://wa.me/6281236959895",
+   "pid": "sangsaka"
+  },
+  {
+   "name": "KU DE TA",
+   "kind": "해변 앞",
+   "status": "공식 공지 있음(점심)",
+   "txt": "원본 '12/25 18시 디너 1.2M++(가이드 기사)' → 정정: 공식 페이지는 12/25 점심 12:00~16:00 성인 IDR 1,200,000++, 아동 300,000++. 디너 18~22시는 가이드 기사 기준이라 직접 확인",
+   "book": "https://megatix.co.id/white-label/KUDETA-Christmas2026-Lunch",
+   "pid": "kudeta"
+  }
+ ],
+ "option": {
+  "name": "선택 옵션: 울루와뚜 선셋 + 께짝 공연 (12/26 오후 대체)",
+  "pid": "uluwatu",
+  "txt": [
+   "12/26의 Potato Head·Seasalt 대신. 인디고에서 약 27km — 안 막히면 31분(OSRM), 실제 40분~1시간, 막히면 1시간 30분 안팎(가이드 기준). 기사 차량 편도 IDR 300,000~395,000",
+   "사원 입장 IDR 60,000/인, 께짝 18:00~19:00 IDR 150,000/인(baligasm 2026). 일몰 18:38이라 공연 중 해가 짐. 18시 공연은 일찍 매진되니 16:30 전 도착",
+   "귀가: 공연 후 19시 출발 → 스미냑 20:30~21:00. 저녁은 짐바란(Menega 등, 울루와뚜→짐바란 약 30분)에서 먹고 오면 정체를 피함",
+   "비 오면 취소(절벽 야외). 원숭이: 안경·모자·휴대폰 단단히"
+  ],
+  "why_not": "우붓 반나절은 왕복 2~3시간(편도 1~1.5시간, 기사 IDR 350,000~495,000)인데 12월 오후 스콜이 잦아 이번 3일 일정엔 울루와뚜 쪽을 대안으로 골랐어요.",
+  "src": [
+   "https://baligasm.com/blog/uluwatu-temple-kecak-dance",
+   "https://baligasm.com/destinations/routes/seminyak-to-uluwatu",
+   "https://baligasm.com/destinations/routes/seminyak-to-ubud"
+  ],
+  "photos": [
+   "uluwatu-1",
+   "kecak-1"
+  ],
+  "photos2": [
+   "ubud-1",
+   "tegallalang-1"
+  ]
+ },
+ "budget": {
+  "assume": [
+   "2인 1실(예약 확인서: 성인 2), 1인 기준으로 나눔",
+   "환율 1 IDR ≈ 0.0716원(2026-12-04, valutafx), 1 USD ≈ 1,318원(12/5 Trip.com 표시)",
+   "식당 ++ 는 보통 세금·봉사료 17~21% 별도",
+   "항공권 제외"
+  ],
+  "rows": [
+   [
+    "숙소 3박(확정, 2인 조식 포함)",
+    "USD 1,079.64 ÷ 2 ≈ USD 540",
+    "약 71만 원"
+   ],
+   [
+    "e-VoA 비자",
+    "IDR 500,000",
+    "약 3.6만 원"
+   ],
+   [
+    "Love Bali 관광세",
+    "IDR 150,000",
+    "약 1.1만 원"
+   ],
+   [
+    "식비 3일(조식 제외 점심·저녁·카페)",
+    "IDR 1.5~3.0M",
+    "약 11~21만 원"
+   ],
+   [
+    "크리스마스 디너(선택)",
+    "IDR 1.2~1.9M++",
+    "약 10~16만 원"
+   ],
+   [
+    "스파 2회(Spring 60분 + Bodyworks 70분)",
+    "IDR 0.7~1.3M",
+    "약 5~9만 원"
+   ],
+   [
+    "교통(공항 왕복 + 근거리 Grab)",
+    "IDR 0.3~0.6M",
+    "약 2~4만 원"
+   ],
+   [
+    "12/27 대안 A(Peppers)",
+    "IDR ~605,000",
+    "약 4.3만 원"
+   ]
+  ],
+  "total": "1인 합계 약 110~130만 원(숙소 포함, 크리스마스 디너 포함 시 상단). 12/27을 C안(1박 추가)으로 하면 1인 약 +24만 원."
+ },
+ "corrections": [
+  [
+   "Orca 페이지 · 일몰 '18:30 무렵'",
+   "12/25 18:37, 12/26·27 18:38",
+   "https://alpenglowapp.com/times/denpasar-02-id/2026/12"
+  ],
+  [
+   "Orca · Bodyworks '60분 IDR 650,000++부터'",
+   "공식 메뉴: 오일 마사지 70분+샤워 IDR 650,000++ (세금 15%+봉사료 5% 별도)",
+   "https://www.bodyworksbali.com/massages"
+  ],
+  [
+   "Orca · 12/26 Bodyworks '마사지 90분'",
+   "공식 마사지 메뉴에서 90분 단품은 못 찾음 → 70분(+샤워) 또는 110분 코스로 예약",
+   "https://www.bodyworksbali.com/massages"
+  ],
+  [
+   "Orca · KU DE TA '12/25 18시 크리스마스 디너 IDR 1.2M++'",
+   "공식: 12/25 크리스마스 점심 12~16시 성인 IDR 1.2M++(아동 300K++). 디너는 가이드 기사 기준",
+   "https://kudeta.com/event/christmas-day"
+  ],
+  [
+   "Orca · Makase 크리스마스 브런치 '약 9만 원'",
+   "IDR 1,199,000 ≈ 8.6만 원 + 세금·봉사료",
+   "https://seminyak.hotelindigo.com/en/seminyak-festive"
+  ],
+  [
+   "Orca · Spring Spa '10~19시'",
+   "지도 정보 09:00~21:00 — 방문 전 확인 필요",
+   "https://www.springspa.com/locations/bali/seminyak-village"
+  ],
+  [
+   "Orca · 체크리스트 '레이트 체크아웃 서면 문의'",
+   "레이트 체크아웃 불가 확정 → 12/27 대안 섹션으로 대체",
+   null
+  ],
+  [
+   "Orca · 12/27 '21:00 공항 도착' / 노트 '22:00 전후'",
+   "두 문서가 달랐음 → 20:30 출발·21:15~21:45 도착으로 통일(일요일 밤 정체 여유)",
+   "https://simplyindonesia.com/bali/bali-airport-to-seminyak/"
+  ],
+  [
+   "Orca · 지도 링크(구글 '임베드' 주소)",
+   "폰에서 구글 지도 앱이 바로 열리는 일반 검색 링크로 교체",
+   null
+  ],
+  [
+   "노트(실전 총정리) · 'e-CD 및 도착 전 입국 서류 확인'",
+   "e-CD는 2025-10-01부터 All Indonesia 한 장으로 통합(무료)",
+   "https://buzz-bali.com/en/guides/all-indonesia-arrival-card/"
+  ],
+  [
+   "노트(계획) · 숙소 1순위 Courtyard, Indigo는 '해변·가성비 후보'",
+   "Hotel Indigo(5성)로 확정. 다른 후보는 접어 둠",
+   null
+  ],
+  [
+   "노트(계획) · Krisna '이동 필요'",
+   "Sunset Road점(인디고에서 약 3.4km) 또는 공항 2km 앞 Tuban점 — 공항 가는 길에 들르기",
+   "https://tripadvisor.com/Attraction_Review-g297697-d4590863-Reviews-Krisna_Sunset_Road-Kuta_Kuta_District_Bali.html"
+  ],
+  [
+   "노트(계획) · 12/26 점심 Merah Putih",
+   "Orca 일정(12/25 저녁)을 따름. 12/27 A안 점심으로 다시 넣음",
+   null
+  ]
+ ],
+ "entry": [
+  [
+   "비자(VoA/e-VoA)",
+   "한국은 도착비자 대상. B1 관광 30일, IDR 500,000(이민국 공식 B1 페이지, 12/5 확인). 출발 전 evisa.imigrasi.go.id에서 e-VoA로 사 두면 공항 줄이 짧음. 여권 6개월 이상·귀국 항공권 필요. 8월에 e-VoA 750,000/현장 1,000,000 인상이 발표됐지만 11/4 기준 미시행 — 결제 화면 금액이 최종",
+   [
+    "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/B1",
+    "https://evisa.imigrasi.go.id/",
+    "https://simplyindonesia.com/indonesia/entry/visa-on-arrival-indonesia/"
+   ]
+  ],
+  [
+   "All Indonesia",
+   "입국·세관·건강 신고를 합친 무료 전자 신고. 도착 3일 전부터(12/21~) 작성, QR을 입국심사·세관에서 보여줌. 동반자 최대 10명 한 번에. 돈 받는 대행 사이트는 정부와 무관",
+   [
+    "https://allindonesia.imigrasi.go.id/",
+    "https://buzz-bali.com/en/guides/all-indonesia-arrival-card/"
+   ]
+  ],
+  [
+   "Love Bali 관광세",
+   "외국인 1인 IDR 150,000, 여행 중 1회, 카드 등 비현금 결제(공식 FAQ, 12/5 확인). 출발 전 웹/앱 결제 후 QR 저장",
+   [
+    "https://lovebali.baliprov.go.id/faq"
+   ]
+  ],
+  [
+   "공항↔스미냑",
+   "공항↔스미냑 12km: 아침·21시 이후 25~40분, 낮 30~50분, 15~19시 45~90분(Simply Indonesia 2026-11 확인 기사). 앱 차량 IDR 115~136k(2026-05 조회, 성수기·비 오면 오름)",
+   [
+    "https://simplyindonesia.com/bali/bali-airport-to-seminyak/"
+   ]
+  ]
+ ],
+ "sources": {
+  "indigo_faq": "https://seminyak.hotelindigo.com/en/contact",
+  "indigo_festive": "https://seminyak.hotelindigo.com/en/seminyak-festive",
+  "indigo_dining": "https://seminyak.hotelindigo.com/en/dining",
+  "sava_menu": "https://digital.ihg.com/is/content/ihg/hotel-indigo-bali-10833488052-original?fmt=pdf",
+  "sava": "https://seminyak.hotelindigo.com/en/wellness/sava-spa",
+  "lucciola": "https://lalucciolabali.com/",
+  "merah": "https://merahputihbali.com/restaurant/",
+  "merah_book": "https://merahputihbali.com/booking.html",
+  "merah_hc": "https://thehoneycombers.com/bali/merah-putih-restaurant-seminyak/",
+  "potato_faq": "https://seminyak.potatohead.co/faq",
+  "potato_rsv": "https://bali-bc-rsv.potatohead.co/",
+  "potato_hours": "https://baligasm.com/beach-clubs/potato-head-beach-club",
+  "potato_dome": "https://seminyak.potatohead.co/experience/cosmic-table-at-dome-dec-2026",
+  "bambu": "https://bambubali.com/",
+  "bambu_book": "https://bambu.resos.com/booking",
+  "nia_menu": "https://warungnia.com/Warung-Nia-Menu-New.pdf",
+  "mexicola": "https://motelmexicola.info/seminyak/",
+  "sister": "https://sisterfieldsbali.com",
+  "sister_dfd": "https://danielfooddiary.com/2025/09/16/sisterfields/",
+  "kynd": "https://www.kyndcommunity.com/pages/kyndcafe",
+  "kynd_menu": "https://cdn.shopify.com/s/files/1/0051/1685/4321/files/KYND_MENU___WEBSITE_MAY_2026.pdf?v=1778470614",
+  "bodyworks": "https://www.bodyworksbali.com/massages",
+  "village": "https://tripadvisor.com/Attraction_Review-g469404-d8803736-Reviews-Seminyak_Village-Seminyak_Kuta_District_Bali.html",
+  "krisna": "https://tripadvisor.com/Attraction_Review-g297697-d4590863-Reviews-Krisna_Sunset_Road-Kuta_Kuta_District_Bali.html",
+  "mauri_fest": "https://mauri-restaurant.com/offers/festive-season",
+  "mauri_rsv": "https://mauri-restaurant.com/product/reservation-form",
+  "kudeta": "https://kudeta.com/event/christmas-day",
+  "balipulse": "https://thebalipulse.com/guides/christmas-in-bali-2026",
+  "sangsaka": "https://timeout.com/bali/restaurants/sangsaka",
+  "seasalt": "https://chope.co/bali-restaurants/restaurant/sea-salt-seminyak?lang=en_US",
+  "menega": "https://accessiapass.com/en/blog/menega-cafe-jimbaran-seafood-bakar-tepi-pantai-dengan-sunset-tak-terlupakan",
+  "spring": "https://www.springspa.com/locations/bali/seminyak-village",
+  "spring_hc": "https://thehoneycombers.com/bali/best-seminyak-spas-bali/",
+  "peppers": "https://www.peppersseminyak.com/special-offers/departure-pass",
+  "baruna": "https://barunabali.holidayinnresorts.com/en/offers/bali-pre-flight-day-pass",
+  "concordia": "https://plazapremiumlounge.com/en-uk/find/asia/indonesia/denpasar-dps-1/denpasar-dps/concordia-lounge-international-terminal",
+  "lounge": "https://balifasttracks.com/guide/bali-airport-lounge-access",
+  "sunset": "https://alpenglowapp.com/times/denpasar-02-id/2026/12",
+  "grab": "https://simplyindonesia.com/bali/bali-airport-to-seminyak/",
+  "voa": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/B1",
+  "voa_news": "https://simplyindonesia.com/indonesia/entry/visa-on-arrival-indonesia/",
+  "evisa": "https://evisa.imigrasi.go.id/",
+  "allindo": "https://allindonesia.imigrasi.go.id/",
+  "allindo_guide": "https://buzz-bali.com/en/guides/all-indonesia-arrival-card/",
+  "lovebali": "https://lovebali.baliprov.go.id/faq",
+  "fx": "https://www.valutafx.com/history/idr-krw-2026-12-04",
+  "ubud": "https://baligasm.com/destinations/routes/seminyak-to-ubud",
+  "uluwatu": "https://baligasm.com/blog/uluwatu-temple-kecak-dance",
+  "uluwatu_route": "https://baligasm.com/destinations/routes/seminyak-to-uluwatu",
+  "weather": "https://www.indonesia.travel/in/en/general-information/weather-climate-seasons",
+  "daypass": "https://lastcallbali.com/blog/bali-hotel-day-pass-prices"
+ },
+ "photos": {
+  "indigo-1": {
+   "credit": "Hotel Indigo 공식 사이트",
+   "src": "https://storage.guirez.com/indigo-seminyak/seo-1.webp"
+  },
+  "indigo-2": {
+   "credit": "Hotel Indigo 공식 사이트(객실)",
+   "src": "https://storage.guirez.com/indigo-seminyak/seo-6.webp"
+  },
+  "sugarsand-1": {
+   "credit": "Hotel Indigo 공식 사이트(다이닝)",
+   "src": "https://storage.guirez.com/indigo-seminyak/seo-9.webp"
+  },
+  "merah-1": {
+   "credit": "Merah Putih 공식",
+   "src": "https://merahputihbali.com/wp-content/uploads/2023/10/fine-dining-merah-putih-restaurant-bali.webp"
+  },
+  "merah-2": {
+   "credit": "Merah Putih 공식",
+   "src": "https://merahputihbali.com/wp-content/uploads/2023/10/img1.jpg"
+  },
+  "potato-1": {
+   "credit": "Potato Head 공식",
+   "src": "https://cdn.potatohead.co/article_thumb3_6edf9dd7a1.jpg"
+  },
+  "bambu-1": {
+   "credit": "Bambu 공식",
+   "src": "https://bambubali.com/wp-content/uploads/2022/07/bambu-main.jpg"
+  },
+  "nia-1": {
+   "credit": "Warung Nia 공식",
+   "src": "https://warungnia.com/wp-content/uploads/2025/04/porkribs.jpg",
+   "cap": "Warung Nia 음식(공식 사진)"
+  },
+  "mexicola-1": {
+   "credit": "Motel Mexicola 공식",
+   "src": "https://motelmexicola.info/site/wp-content/uploads/2026/05/semiyak-feature.jpg"
+  },
+  "sister-1": {
+   "credit": "Sisterfields 공식",
+   "src": "https://cdn.prod.website-files.com/67c78c20764f04b090343e57/68018cb6dcdb09c69d6e1d06_2f9b7b34a044b001d8b1d48fac499960_8c20ff7bdec0d7d9958e4ffd9ceb7d63.webp"
+  },
+  "kynd-1": {
+   "credit": "KYND 공식",
+   "src": "https://www.kyndcommunity.com/cdn/shop/files/kynd_hero_e1.jpg?v=1769418938&width=1200"
+  },
+  "bodyworks-1": {
+   "credit": "Bodyworks 공식",
+   "src": "https://images.squarespace-cdn.com/content/v1/643a21360476a6182deeef55/1cdac978-b1d6-4ac9-bf1c-0e6e0f1736d2/BW_Banner_Home_2.jpg?format=1000w"
+  },
+  "bodyworks-2": {
+   "credit": "Bodyworks 공식",
+   "src": "https://images.squarespace-cdn.com/content/v1/643a21360476a6182deeef55/70187c7a-8840-4dab-a38c-a43b730b8bd1/0D3A2866.jpg?format=1000w"
+  },
+  "village-1": {
+   "credit": "Seminyak Village 공식",
+   "src": "https://seminyakvillage.com/wp-content/uploads/2026/03/compress1.webp"
+  },
+  "krisna-1": {
+   "credit": "Krisna 공식(Tuban점 사진)",
+   "src": "https://krisnabali.co.id/wp-content/uploads/2019/12/krisna-bypass-tuban-20.jpg",
+   "cap": "Krisna 매장 내부"
+  },
+  "peppers-1": {
+   "credit": "Peppers Seminyak 공식",
+   "src": "https://image-tc.galaxy.tf/wijpeg-en8zh1z52l4gt5grgtpt5n2z7/gfdd2632_standard.jpg?crop=0%2C0%2C2000%2C1500"
+  },
+  "mauri-1": {
+   "credit": "MAURI 공식",
+   "src": "https://mauri-restaurant.com/wp-content/uploads/2018/07/foto-depan.jpg"
+  },
+  "kudeta-1": {
+   "credit": "KU DE TA 공식",
+   "src": "https://kudeta.com/wp-content/uploads/2026/06/040V_KDT_Breakfast-Set_12-copy-1-1024x589.webp"
+  },
+  "lucciola-1": {
+   "credit": "La Lucciola 공식",
+   "src": "https://lalucciolabali.com/wp-content/uploads/2022/06/la-lucciola-main.jpg"
+  },
+  "lucciola-2": {
+   "credit": "La Lucciola 공식",
+   "src": "https://lalucciolabali.com/wp-content/uploads/2022/06/la-lucciola-s_2.jpg"
+  },
+  "petitenget-1": {
+   "src": "https://commons.wikimedia.org/wiki/File:Pura_Petitenget.jpg",
+   "credit": "antwerpenR · CC BY 2.0 · Wikimedia Commons",
+   "cap": "Pura Petitenget"
+  },
+  "beach-1": {
+   "src": "https://commons.wikimedia.org/wiki/File:Seminyak_Beach_at_sunset.jpg",
+   "credit": "Christophe95 · CC BY-SA 4.0 · Wikimedia Commons",
+   "cap": "스미냑 해변 석양"
+  },
+  "d6-1": {
+   "src": "https://commons.wikimedia.org/wiki/File:Double_Six_Beach.jpg",
+   "credit": "Peridone · CC BY-SA 4.0 · Wikimedia Commons",
+   "cap": "더블식스 해변"
+  },
+  "uluwatu-1": {
+   "src": "https://commons.wikimedia.org/wiki/File:Cliff_at_Uluwatu_temple,_Bali.jpg",
+   "credit": "Emma THERY · CC BY-SA 4.0 · Wikimedia Commons",
+   "cap": "울루와뚜 사원 절벽"
+  },
+  "kecak-1": {
+   "src": "https://commons.wikimedia.org/wiki/File:Kecak_Pura_Luhur_Uluwatu_2011.JPG",
+   "credit": "Midori · CC BY 3.0 · Wikimedia Commons",
+   "cap": "울루와뚜 께짝 공연"
+  },
+  "ubud-1": {
+   "src": "https://commons.wikimedia.org/wiki/File:Ubud_Palace,_Bali,_Indonesia,_20220822_0904_9820.jpg",
+   "credit": "Jakub Hałun · CC BY-SA 4.0 · Wikimedia Commons",
+   "cap": "우붓 왕궁"
+  },
+  "tegallalang-1": {
+   "src": "https://commons.wikimedia.org/wiki/File:Tegallalang_Rice_Terraces_Bali.jpg",
+   "credit": "Philip Nalangan · CC BY 4.0 · Wikimedia Commons",
+   "cap": "뜨갈랄랑 계단식 논(우붓)"
+  },
+  "jimbaran-1": {
+   "src": "https://commons.wikimedia.org/wiki/File:Jimbaran_Beach_candle_light_dinner_1.jpg",
+   "credit": "Okkisafire · CC BY-SA 4.0 · Wikimedia Commons",
+   "cap": "짐바란 해변 저녁(예시)"
+  },
+  "dps-1": {
+   "src": "https://commons.wikimedia.org/wiki/File:Ngurah_Rai_International_Airport_International_Terminal,_2026,_01.jpg",
+   "credit": "Chris Olszewski · CC BY-SA 4.0 · Wikimedia Commons",
+   "cap": "응우라라이 공항 국제선 터미널"
+  }
+ }
+}
