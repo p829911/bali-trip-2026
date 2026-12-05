@@ -238,7 +238,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-opt]');if(
 showOpt(store.get('opt')||D27.options.find(o=>o.rank==1).id);showTab(store.get('tab')||'d25');
 // option cards
 $('#optcards').innerHTML=D27.options.map(o=>`<div class="optcard ${o.rank==1?'pick':''}"><div><span class="chip ${o.rank==1?'one':''}">${o.rank==1?'1순위 추천':o.rank+'순위'}</span><span class="chip">${esc(o.id)}안</span></div><h3>${esc(o.name)}</h3><div class="small"><b>비용</b> ${esc(o.cost_txt)}</div><div class="small"><b>포함</b> ${esc(o.inc)}</div><ul>${o.pros.map(x=>`<li>👍 ${esc(x)}</li>`).join('')}${o.cons.map(x=>`<li>⚠️ ${esc(x)}</li>`).join('')}</ul>${srcs(o.src)}<button class="btn" data-opt="${o.id}">${esc(o.id)}안 타임라인 보기</button></div>`).join('')+
-`<div class="callout"><b>왜 E안이 1순위?</b> 1박 약 5만 원으로 인디고에서 걸어서 8분 거리에 '내 방'을 21시까지 쓸 수 있어 낮잠·샤워·짐 정리가 가장 편하고 가장 싸요. 12~14시 짐 맡기기만 WhatsApp으로 미리 확인하세요. 방이 없으면 A안(Peppers 패스, 식사·공항 드롭 포함), 인디고에서 계속 있고 싶으면 C안.</div>`;
+`<div class="callout"><b>✅ E안으로 예약 완료</b> Jepun BnB 12/27 1박(King Room with Balcony, Rp 700,000 현장 결제, 12/23까지 무료 취소). 남은 것: WhatsApp으로 12시 짐 맡기기 확인, 20:30 공항 차량 예약. 아래 A~D안은 참고용이에요.</div>`;
 $('#extra27').innerHTML=D27.extra.map(x=>`<div class="card"><b>${esc(x.name)}</b><div class="small" style="color:var(--text)">${esc(x.txt)}</div>${srcs(x.src)}</div>`).join('');
 // xmas
 $('#xmaslist').innerHTML=D.xmas.map(x=>`<div><b>${esc(x.name)}</b> <i>${esc(x.kind)}</i><p><strong>${esc(x.status)}</strong> · ${esc(x.txt)}</p><a class="btn book" href="${esc(x.book)}" target="_blank" rel="noopener">예약·안내</a><a class="btn ghost" href="#p-${x.pid}">장소 정보</a></div>`).join('');

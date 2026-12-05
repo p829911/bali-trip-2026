@@ -53,7 +53,7 @@
  "now": [
   [
    "c27",
-   "12/27 체크아웃 후 대안 예약 (1순위 E: Jepun BnB 12/27 1박 — WhatsApp으로 12시 짐 맡기기 확인, 20:30 공항 차량 따로 예약)",
+   "✅ 12/27 Jepun BnB 1박 예약 완료 — 남은 것: WhatsApp으로 12시 짐 맡기기 확인, 20:30 공항 차량 예약",
    "지금",
    "https://linktr.ee/jepunbnbbali",
    1
@@ -312,25 +312,25 @@
    "id": "d27",
    "label": "12/27 일",
    "title": "체크아웃 12:00 → 공항 (레이트 체크아웃 불가)",
-   "sub": "1순위 E안(Jepun BnB 1박) 기준 · 아래 버튼으로 다른 안 보기",
+   "sub": "✅ E안(Jepun BnB 1박) 예약 완료 기준 · 다른 안은 참고용",
    "sunset": "18:38",
    "options": [
     {
      "id": "E",
      "rank": 1,
-     "name": "Jepun BnB 12/27 1박 — 인디고 옆 길에서 밤까지 내 방",
+     "name": "✅ 예약 완료: Jepun BnB 12/27 1박 — 밤까지 내 방",
      "cost_idr": null,
-     "cost_txt": "1박 약 USD 38(약 5만 원, 2인·세금 포함 평균, 12/5 메타서치 기준) — 예약 화면에서 확정",
-     "inc": "객실(낮잠·샤워·짐 정리)·수영장 · 21시 출발까지 사용",
+     "cost_txt": "Rp 700,000(2인, 세금·서비스 포함) ≈ 5만 원 · 현장 결제 · 12/23까지 무료 취소",
+     "inc": "King Room with Balcony(킹베드·샤워·발코니)·수영장 · 20:30 출발까지 사용",
      "pros": [
       "가장 싸게 '내 방'을 확보 — Peppers 패스(2인 약 8.7만 원)보다 싸고 C안(인디고 1박 약 47만 원)의 1/9",
       "인디고와 같은 길, 걸어서 8분 — 짐 들고 이동이 쉽고 SugarSand·더블식스 해변 동선 그대로",
       "평점 높고(구글 4.7) 수영장 있음"
      ],
      "cons": [
-      "체크인 14:00 — 12~14시는 짐을 Jepun에 먼저 맡기거나 인디고에 맡겨야 함(WhatsApp으로 미리 확인)",
-      "8실 소형 B&B, 성수기라 매진 가능 · 취소 조건 확인",
-      "공항 셔틀 없음 → 20:30 Grab/차량 따로 예약, 조식 유료(인디고 조식 먹고 나오면 됨)"
+      "체크인 14:00 — 12~14시 짐은 Jepun에 맡겨도 되는지 WhatsApp으로 확인(안 되면 인디고에 맡김)",
+      "공항 셔틀 없음 → 20:30 Grab/예약 차량 따로",
+      "조식 없음(인디고 조식 후 이동)"
      ],
      "src": [
       "https://www.google.com/maps/place?q=place_id:ChIJb-1RMidH0i0RC3_PIfUNlaQ",
@@ -1644,24 +1644,25 @@
    "cat": "hotel",
    "lat": -8.6914619,
    "lon": 115.1607148,
-   "desc": "8실 소형 B&B · 인디고와 같은 Camplung Tanduk 길(No.3), 걸어서 약 8분 · 12/27 대안 E(1박 잡고 밤까지 방 사용)",
+   "desc": "✅ 12/27 1박 예약 완료(Booking.com) · King Room with Balcony · 인디고와 같은 길, 걸어서 약 8분",
    "approx": 0,
-   "feat": "12/27 대안 E",
-   "wait": "성수기·8실이라 빨리 예약",
+   "feat": "12/27 숙소(확정)",
+   "wait": "체크인 14:00부터 — 12시 짐 맡기기는 WhatsApp으로 확인",
    "q": "Jepun BnB Bali",
-   "addr": "Jl. Sarinande / Jl. Camplung Tanduk No.3, Seminyak 80361",
+   "addr": "3 Jalan Sarinande, Seminyak 80361 (Camplung Tanduk 3번지 쪽)",
    "hours": "체크인 14:00~24:00 · 체크아웃 12:00",
-   "price_note": "12/27 1박 약 USD 38(2인, 세금 포함 평균, Vio 메타서치 2026-12-05 조회) — 실제 요금·잔여 객실·취소 조건은 예약 화면에서 확인",
-   "reserve": "WhatsApp +62 811-3960-1791 · Agoda/Booking 등 예약 사이트",
+   "price_note": "Rp 700,000(세금 10%·서비스 5% 포함, 2인) ≈ 5만 원 · 선결제 없음, 숙소에서 IDR로 결제(Visa·Mastercard)",
+   "reserve": "예약 완료(Booking.com) · 숙소 WhatsApp +62 811-3960-1791",
    "facts": [
-    "구글 평점 4.7(40개), Vio 9.2(127개) — 친절·청결·넓은 방·수영장 평이 많음",
-    "수영장·풀바, 에어컨·금고·냉장고·전기포트, 24시간 리셉션",
-    "조식 유료, 공항 셔틀 없음(Grab 또는 사전 예약 차량)",
-    "인디고에서 걸어서 약 520m(OSRM 도보 약 8분) · 공항까지 약 10.5km, 안 막히면 15분"
+    "King Room with Balcony: 킹베드 1 + 소파베드, 개인 욕실·샤워, 발코니(가든·풀뷰), 에어컨, 금고, 미니바, 넷플릭스 TV",
+    "조식 불포함 — 인디고 조식 먹고 나오면 됨",
+    "무료 취소 12/23 23:59(현지 시각)까지, 12/24부터 취소·노쇼 시 Rp 700,000 전액 · 날짜 변경 불가",
+    "체크인 14:00부터 · 체크아웃 12/28 12:00(우리는 12/27 20:30 출발)",
+    "결제는 현장에서 IDR(Visa·Mastercard), 카드사 해외 수수료 가능",
+    "공항 셔틀 없음 → 20:30 Grab/차량 따로 · 무료 와이파이, 주차 근처 공영"
    ],
    "src": [
     "https://www.google.com/maps/place?q=place_id:ChIJb-1RMidH0i0RC3_PIfUNlaQ",
-    "https://www.vio.com/Hotel/23576493/da",
     "https://linktr.ee/jepunbnbbali"
    ],
    "site": "https://linktr.ee/jepunbnbbali",
@@ -1786,8 +1787,8 @@
     "약 2~4만 원"
    ],
    [
-    "12/27 대안 E(Jepun BnB 1박, 2인÷2)",
-    "USD ~19",
+    "12/27 Jepun BnB 1박(확정, 2인÷2)",
+    "Rp 350,000",
     "약 2.5만 원"
    ]
   ],
