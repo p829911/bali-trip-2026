@@ -137,14 +137,14 @@ footer a{color:inherit}
 <p class="small" style="color:#e9f0ec;margin:8px 0 0">사실 확인 2026-12-05 · 가격은 IDR, 원화는 1 IDR ≈ 0.0716원 어림값</p>
 </div><span class="credit" id="herocredit"></span></header>
 <nav class="top" id="topnav">
-<a href="#now">지금 할 일</a><a href="#plan">일정</a><a href="#d27sec">12/27 대안</a><a href="#xmas">크리스마스</a><a href="#map-sec">지도</a><a href="#stay">숙소</a><a href="#places">장소</a><a href="#option">옵션</a><a href="#budget">예산</a><a href="#prep">준비·팁</a><a href="#fix">정정</a>
+<a href="#now">지금 할 일</a><a href="#plan">일정</a><a href="#status">예약 현황</a><a href="#xmas">크리스마스</a><a href="#map-sec">지도</a><a href="#stay">숙소</a><a href="#places">장소</a><a href="#option">옵션</a><a href="#budget">예산</a><a href="#prep">준비·팁</a><a href="#fix">정정</a>
 </nav>
 <main>
 
-<section id="now"><div class="kick">D-19 · 12/5 기준</div><h2>지금 당장 할 일 <span class="prog" id="prog-now"></span></h2>
+<section id="now"><div class="kick">D-18 · 12/6 기준</div><h2>지금 당장 할 일 <span class="prog" id="prog-now"></span></h2>
 <p class="lead">급한 순서. 체크하면 이 폰에 저장돼요.</p>
 <div class="card"><ul class="check" id="nowlist"></ul></div>
-<div class="callout"><b>크리스마스 주간 + 주말</b> · 12/25(금)은 성탄절, 12/26·27은 주말. 인기 식당·스파는 당일 즉흥 예약이 거의 안 됩니다. 12/27은 레이트 체크아웃이 안 되니 아래 대안 중 하나를 꼭 정하세요.</div>
+<div class="callout"><b>크리스마스 주간 + 주말</b> · 12/25(금)은 성탄절, 12/26·27은 주말. 인기 식당·스파는 당일 즉흥 예약이 거의 안 됩니다. 12/27은 Jepun BnB 1박으로 해결했어요.</div>
 </section>
 
 <section id="plan"><div class="kick">itinerary</div><h2>날짜별 동선</h2>
@@ -153,13 +153,12 @@ footer a{color:inherit}
 <div id="daypanels"></div>
 </section>
 
-<section id="d27sec"><div class="kick">checkout 12:00 → flight 01:20</div><h2>12/27 체크아웃 후 대안 비교</h2>
-<p class="lead">레이트 체크아웃 불가. 12:00~20:30 사이 쉴 곳·샤워·짐을 해결하는 방법이에요. 일정 탭의 12/27에서 안별 타임라인을 볼 수 있어요.</p>
-<div id="optcards"></div>
-<h3 style="margin-top:16px">보조 선택지</h3><div id="extra27"></div>
+<section id="status"><div class="kick">bookings</div><h2>예약·진행 현황</h2>
+<p class="lead">✅ 완료 · ⏳ 답장/결정 대기 · ⬜ 아직. 예약번호·여권번호는 공개 페이지에 넣지 않아요.</p>
+<div class="card"><ul class="check" id="booklist" style="list-style:none;padding-left:0"></ul></div>
 </section>
 
-<section id="xmas"><div class="kick">12/25 dinner</div><h2>크리스마스 저녁 후보</h2>
+<section id="xmas"><div class="kick">12/25 dinner</div><h2>크리스마스 저녁 — ✅ MAURI 19:00 확정</h2>
 <p class="lead">원본(11/21 2인 기준 확인) 내용을 유지하고 12/5 공식 정보로 보강했어요. '자리 있음'은 그때 예약 화면 기준이라 확정은 예약 완료해야 해요.</p>
 <div class="card xmas" id="xmaslist"></div>
 </section>
@@ -232,14 +231,8 @@ panels.innerHTML=D.days.map(d=>{let body;
  return `<div class="tab-panel" data-panel="${d.id}" hidden><div class="dayhead"><div><h3>${esc(d.label)} · ${esc(d.title)}</h3><div class="small">${esc(d.sub)}</div></div>${d.sunset?`<span class="sun">일몰 ${d.sunset}</span>`:''}</div>${body}<div class="rain"><b>비 오면 (플랜 B)</b><ul>${d.rain.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></div><p class="small">${esc(d.note)}</p></div>`}).join('');
 function showTab(id){tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===id));panels.querySelectorAll('.tab-panel').forEach(p=>p.hidden=p.dataset.panel!==id);store.set('tab',id)}
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b){showTab(b.dataset.tab);if(window.showMap)showMap(b.dataset.tab)}});
-const D27=D.days.find(d=>d.options);
-function showOpt(id){const o=D27.options.find(x=>x.id===id);document.querySelectorAll('#optseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.opt===id));$('#optname').innerHTML=`<b>${esc(o.id)}안 · ${esc(o.name)}</b> — ${esc(o.cost_txt)}`;$('#opttl').innerHTML=optStops(o);store.set('opt',id)}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-opt]');if(b){showTab('d27');showOpt(b.dataset.opt);if(b.closest('#optcards'))document.getElementById('plan').scrollIntoView();if(window.showMap)showMap('d27')}});
-showOpt(store.get('opt')||D27.options.find(o=>o.rank==1).id);showTab(store.get('tab')||'d25');
-// option cards
-$('#optcards').innerHTML=D27.options.map(o=>`<div class="optcard ${o.rank==1?'pick':''}"><div><span class="chip ${o.rank==1?'one':''}">${o.rank==1?'1순위 추천':o.rank+'순위'}</span><span class="chip">${esc(o.id)}안</span></div><h3>${esc(o.name)}</h3><div class="small"><b>비용</b> ${esc(o.cost_txt)}</div><div class="small"><b>포함</b> ${esc(o.inc)}</div><ul>${o.pros.map(x=>`<li>👍 ${esc(x)}</li>`).join('')}${o.cons.map(x=>`<li>⚠️ ${esc(x)}</li>`).join('')}</ul>${srcs(o.src)}<button class="btn" data-opt="${o.id}">${esc(o.id)}안 타임라인 보기</button></div>`).join('')+
-`<div class="callout"><b>✅ E안으로 예약 완료</b> Jepun BnB 12/27 1박(King Room with Balcony, Rp 700,000 현장 결제, 12/23까지 무료 취소). 남은 것: WhatsApp으로 12시 짐 맡기기 확인, 20:30 공항 차량 예약. 아래 A~D안은 참고용이에요.</div>`;
-$('#extra27').innerHTML=D27.extra.map(x=>`<div class="card"><b>${esc(x.name)}</b><div class="small" style="color:var(--text)">${esc(x.txt)}</div>${srcs(x.src)}</div>`).join('');
+showTab(store.get('tab')||'d25');
+$('#booklist').innerHTML=(D.bookings||[]).map(([s,n,w,m])=>`<li style="margin:8px 0"><b>${s} ${esc(n)}</b> · ${esc(w)}${m?`<div class="small">${esc(m)}</div>`:''}</li>`).join('');
 // xmas
 $('#xmaslist').innerHTML=D.xmas.map(x=>`<div><b>${esc(x.name)}</b> <i>${esc(x.kind)}</i><p><strong>${esc(x.status)}</strong> · ${esc(x.txt)}</p><a class="btn book" href="${esc(x.book)}" target="_blank" rel="noopener">예약·안내</a><a class="btn ghost" href="#p-${x.pid}">장소 정보</a></div>`).join('');
 // hotel

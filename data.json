@@ -81,14 +81,14 @@
   ],
   [
    "cmerah",
-   "12/27 점심: Merah Putih 취소 → 로컬 맛집으로 대체(추천·예약 예정)",
+   "12/27 점심: Pak Malen 바비굴링(예약 불가·현장) — Merah Putih는 취소",
    "이번 주",
    "https://merahputihbali.com/booking/",
    1
   ],
   [
    "c26",
-   "12/26 저녁 Seasalt 예약 · Potato Head 좌석(원하면) 예약",
+   "12/26 저녁 Seasalt — 비싼 편, 유지 여부 결정 후 예약",
    "이번 주",
    "https://bali-bc-rsv.potatohead.co/",
    0
@@ -220,16 +220,16 @@
      "스파 무료 픽업"
     ],
     [
-     "17:00",
+     "17:15",
      "lucciola",
      "해변 자리에서 음료와 석양 (일몰 18:37)",
-     "걸어서 약 10분 (0.8km)"
+     "SUNDARI에서 걸어서/Grab 약 10분"
     ],
     [
-     "18:45",
-     "merah",
-     "크리스마스 저녁(예약)",
-     "차로 약 5.7km · 안 막히면 9분, 성수기·저녁엔 18~28분 잡기"
+     "19:00",
+     "mauri",
+     "✅ 크리스마스 저녁 MAURI 19:00 2인(예약 완료·Chope)",
+     "라 루치올라에서 걸어서 약 10분 또는 Grab 5분"
     ],
     [
      "21:00",
@@ -241,7 +241,7 @@
    "rain": [
     "오전: 인디고 무료 셔틀(11:00)로 Seminyak Village 직행, 몰 안 SUNDARI로 마사지 시간을 당기기",
     "점심 대안: Makase 크리스마스 브런치(12:30~, 호텔 안)",
-    "저녁: 예약한 식당은 그대로. La Lucciola 석양 대신 Merah Putih 바로 이동"
+    "저녁: 예약한 식당은 그대로. La Lucciola 석양 대신 MAURI 바로 이동"
    ],
    "note": "크리스마스 저녁은 아래 후보 중 예약되는 곳으로 바꾸면 됩니다. 호텔 안 SugarSand로 정하면 17시에 호텔로 돌아오세요. La Lucciola는 17시 선셋 좌석이 대기가 짧은 시간대(공식)."
   },
@@ -273,7 +273,7 @@
     [
      "12:30",
      "bodyworks",
-     "마사지(예약) — 공식 메뉴는 70분+샤워 또는 110분 코스",
+     "마사지 70분+샤워 2인(1명 강·1명 보통) — 12/6 WhatsApp 예약 요청, 답장 대기",
      "걸어서 약 10분 (0.9km)"
     ],
     [
@@ -311,381 +311,63 @@
   {
    "id": "d27",
    "label": "12/27 일",
-   "title": "체크아웃 12:00 → 공항 (레이트 체크아웃 불가)",
-   "sub": "✅ E안(Jepun BnB 1박) 예약 완료 기준 · 다른 안은 참고용",
+   "title": "체크아웃 12:00 → Jepun BnB → 공항",
+   "sub": "✅ Jepun BnB 1박(Rp 700,000 현장 결제, 12/23까지 무료 취소) · 인디고에서 걸어서 8분",
    "sunset": "18:38",
-   "options": [
-    {
-     "id": "E",
-     "rank": 1,
-     "name": "✅ 예약 완료: Jepun BnB 12/27 1박 — 밤까지 내 방",
-     "cost_idr": null,
-     "cost_txt": "Rp 700,000(2인, 세금·서비스 포함) ≈ 5만 원 · 현장 결제 · 12/23까지 무료 취소",
-     "inc": "King Room with Balcony(킹베드·샤워·발코니)·수영장 · 20:30 출발까지 사용",
-     "pros": [
-      "가장 싸게 '내 방'을 확보 — Peppers 패스(2인 약 8.7만 원)보다 싸고 C안(인디고 1박 약 47만 원)의 1/9",
-      "인디고와 같은 길, 걸어서 8분 — 짐 들고 이동이 쉽고 SugarSand·더블식스 해변 동선 그대로",
-      "평점 높고(구글 4.7) 수영장 있음"
-     ],
-     "cons": [
-      "체크인 14:00 — 12~14시 짐은 Jepun에 맡겨도 되는지 WhatsApp으로 확인(안 되면 인디고에 맡김)",
-      "공항 셔틀 없음 → 20:30 Grab/예약 차량 따로",
-      "조식 없음(인디고 조식 후 이동)"
-     ],
-     "src": [
-      "https://www.google.com/maps/place?q=place_id:ChIJb-1RMidH0i0RC3_PIfUNlaQ",
-      "https://www.vio.com/Hotel/23576493/da"
-     ],
-     "stops": [
-      [
-       "08:30",
-       "bfclub",
-       "인디고 조식(포함), 마지막 수영",
-       null
-      ],
-      [
-       "11:45",
-       "indigo",
-       "체크아웃 → 짐 끌고 Jepun으로",
-       "걸어서 약 8분(약 0.5km, 같은 Camplung Tanduk 길)"
-      ],
-      [
-       "12:00",
-       "jepun",
-       "짐 맡기기(체크인 전, 미리 WhatsApp 확인)",
-       null
-      ],
-      [
-       "12:30",
-       "mades",
-       "점심",
-       "걸어서 약 10분"
-      ],
-      [
-       "14:00",
-       "jepun",
-       "체크인 → 낮잠·수영·짐 정리",
-       null
-      ],
-      [
-       "17:30",
-       "sugarsand",
-       "인디고 해변 레스토랑 선셋 저녁 (일몰 18:38)",
-       "걸어서 약 8분"
-      ],
-      [
-       "19:30",
-       "jepun",
-       "샤워·환복",
-       null
-      ],
-      [
-       "20:30",
-       "dps",
-       "Grab/예약 차량 출발 → 21:00~21:30 도착 · KE434 01:20",
-       "차로 약 10.5km · 안 막히면 15분, 성수기·저녁엔 30~45분 잡기"
-      ]
-     ]
-    },
-    {
-     "id": "A",
-     "rank": 2,
-     "name": "Peppers 'Departure Pass' — 페티텐겟에서 끝까지",
-     "cost_idr": 500000,
-     "cost_txt": "1인 IDR 500,000++ (2인 약 IDR 1.21M = 약 8.7만 원, ++ 약 21% 가정)",
-     "inc": "2코스 식사·수영장·사우나·샤워룸·수건·공항 드롭 포함",
-     "pros": [
-      "가장 싸게 샤워+식사+공항 이동까지 한 번에(공항 차량 따로 예약 불필요)",
-      "Merah Putih·La Lucciola·Bodyworks가 걸어서 10~20분 — 원래 하려던 페티텐겟 동선 유지"
-     ],
-     "cons": [
-      "객실이 아니라 공용 시설(누워 쉴 방 없음)",
-      "최소 2인·하루 전 예약, 공항 드롭 시각·짐 보관을 이메일로 확인해야 함"
-     ],
-     "src": [
-      "https://www.peppersseminyak.com/special-offers/departure-pass"
-     ],
-     "stops": [
-      [
-       "08:30",
-       "bfclub",
-       "호텔 조식(포함), 마지막 수영",
-       null
-      ],
-      [
-       "12:00",
-       "indigo",
-       "체크아웃 → 짐 들고 Grab",
-       "차로 약 4.6km · 안 막히면 8분, 성수기·저녁엔 16~26분 잡기"
-      ],
-      [
-       "12:30",
-       "peppers",
-       "짐 맡기기(사전 확인), 수영장",
-       "걸어서 약 10분(0.5km 안팎, 핀 대략)"
-      ],
-      [
-       "13:00",
-       "merah",
-       "점심 · 나시 짬뿌르(점심 한정, 예약)",
-       "걸어서 약 15분(약 1km)"
-      ],
-      [
-       "14:45",
-       "bodyworks",
-       "마사지 70분+샤워 (또는 Peppers 스파 20% 할인)",
-       "걸어서 약 10분(약 0.6km)"
-      ],
-      [
-       "17:15",
-       "lucciola",
-       "해변 바에서 선셋 음료 (일몰 18:38)",
-       "걸어서 약 5분"
-      ],
-      [
-       "19:00",
-       "peppers",
-       "Laneway 2코스 저녁(패스 포함) → 샤워·환복",
-       "차로 약 13.7km · 안 막히면 18분, 성수기·저녁엔 36~54분 잡기"
-      ],
-      [
-       "20:30",
-       "dps",
-       "Peppers 공항 드롭(포함) → 21:15~21:45 도착 · KE434 01:20",
-       null
-      ]
-     ]
-    },
-    {
-     "id": "B",
-     "rank": 3,
-     "name": "원본안 보강: 인디고 짐 보관 + Sava Spa 샤워 + 짐바란 해산물",
-     "cost_idr": 1250000,
-     "cost_txt": "Sava 90분 1인 IDR 1,250,000 + 봉사료·세금 26.5% ≈ IDR 1.58M(약 11.3만 원) · 기사 차량 16:30~21:00 별도",
-     "inc": "스파 트리트먼트룸마다 샤워(공식) · 호텔 안에서 해결",
-     "pros": [
-      "원래 Orca 계획 그대로, 호텔 안이라 짐 이동이 적음",
-      "짐바란 모래사장 해산물+석양, 공항까지 15~20분"
-     ],
-     "cons": [
-      "스파 비용이 A안 패스보다 2인 약 14만 원 이상 비쌈",
-      "짐 보관은 호텔에 확인 필요, 16:30부터 차량 대절 필요"
-     ],
-     "src": [
-      "https://seminyak.hotelindigo.com/en/wellness/sava-spa",
-      "https://digital.ihg.com/is/content/ihg/hotel-indigo-bali-10833488052-original?fmt=pdf",
-      "https://accessiapass.com/en/blog/menega-cafe-jimbaran-seafood-bakar-tepi-pantai-dengan-sunset-tak-terlupakan"
-     ],
-     "stops": [
-      [
-       "08:30",
-       "bfclub",
-       "호텔 조식(포함), 수영",
-       null
-      ],
-      [
-       "12:00",
-       "indigo",
-       "체크아웃, 짐 보관(호텔 확인)",
-       "걸어서 약 15분 (1.3km)"
-      ],
-      [
-       "12:30",
-       "mades",
-       "점심 · 인도네시아 가정식",
-       "걸어서 약 5분 (0.5km)"
-      ],
-      [
-       "13:45",
-       "bintang",
-       "기념품·간식 장보기",
-       "차로 약 1.5km · 안 막히면 4분, 성수기·저녁엔 10~20분 잡기"
-      ],
-      [
-       "14:30",
-       "sava",
-       "호텔 스파 90분 + 샤워(예약)",
-       null
-      ],
-      [
-       "16:30",
-       "indigo",
-       "짐 싣고 기사 차량 출발",
-       "차로 약 15.0km · 안 막히면 16분, 성수기·저녁엔 32~48분 잡기"
-      ],
-      [
-       "17:30",
-       "menega",
-       "모래사장 해산물 구이와 석양 (일몰 18:38, 예약)",
-       "차로 약 8.4km · 안 막히면 14분, 성수기·저녁엔 28~42분 잡기"
-      ],
-      [
-       "20:45",
-       "dps",
-       "공항 도착 · KE434 01:20",
-       null
-      ]
-     ]
-    },
-    {
-     "id": "C",
-     "rank": 4,
-     "name": "인디고 12/27 1박 추가 — 방에서 21시까지",
-     "cost_idr": null,
-     "cost_txt": "참고: 지금 예약 단가 USD 1,079.64 ÷ 3박 ≈ 1박 USD 360(약 47만 원, 조식 포함). 12/27 실제 요금은 IHG 앱·Agoda에서 확인(12/5 Trip.com 조회 때 객실 목록이 안 떴음)",
-     "inc": "객실·샤워·수영장 그대로",
-     "pros": [
-      "가장 편함: 낮잠·짐 정리·샤워를 방에서",
-      "SugarSand 선셋 저녁 후 바로 출발"
-     ],
-     "cons": [
-      "가장 비쌈, 매진 가능성",
-      "기존 예약과 따로 결제·취소 조건"
-     ],
-     "src": [
-      "https://seminyak.hotelindigo.com/en/contact"
-     ],
-     "stops": [
-      [
-       "08:30",
-       "bfclub",
-       "호텔 조식(포함)",
-       null
-      ],
-      [
-       "10:00",
-       "d6",
-       "해변 산책·수영",
-       null
-      ],
-      [
-       "13:00",
-       "mades",
-       "점심",
-       "걸어서 약 5분 (0.5km)"
-      ],
-      [
-       "14:00",
-       "bintang",
-       "장보기",
-       null
-      ],
-      [
-       "15:30",
-       "indigo",
-       "방에서 휴식·짐 정리",
-       null
-      ],
-      [
-       "17:30",
-       "sugarsand",
-       "호텔 해변 레스토랑 선셋 저녁 (일몰 18:38)",
-       null
-      ],
-      [
-       "20:30",
-       "indigo",
-       "샤워 후 호텔 차량 출발",
-       "차로 약 10.7km · 안 막히면 16분, 성수기·저녁엔 32~48분 잡기"
-      ],
-      [
-       "21:15",
-       "dps",
-       "공항 도착",
-       null
-      ]
-     ]
-    },
-    {
-     "id": "D",
-     "rank": 5,
-     "name": "저예산: Potato Head 짐 보관·샤워 + 선셋",
-     "cost_idr": 0,
-     "cost_txt": "입장 무료(16:00~18:30 입장 시 IDR 200,000 커버, 음료로 차감) · 식음료비만",
-     "inc": "짐 보관·샤워·락커룸(공식 FAQ)",
-     "pros": [
-      "추가 비용 거의 없음",
-      "비치클럽 선셋으로 마무리"
-     ],
-     "cons": [
-      "일요일 성수기라 붐빔, 좌석·샤워 대기 가능",
-      "공항 차량은 따로(Grab)"
-     ],
-     "src": [
-      "https://seminyak.potatohead.co/faq"
-     ],
-     "stops": [
-      [
-       "08:30",
-       "bfclub",
-       "호텔 조식(포함)",
-       null
-      ],
-      [
-       "12:00",
-       "indigo",
-       "체크아웃 → 짐 들고 Grab",
-       "차로 약 4.9km · 안 막히면 9분, 성수기·저녁엔 18~28분 잡기"
-      ],
-      [
-       "12:30",
-       "potato",
-       "짐 맡기고 Kaum 또는 비치클럽 점심 — 16시 전 입장",
-       null
-      ],
-      [
-       "18:38",
-       "potato",
-       "선셋",
-       null
-      ],
-      [
-       "19:45",
-       "potato",
-       "샤워·환복",
-       "차로 약 13.5km · 안 막히면 19분, 성수기·저녁엔 38~57분 잡기"
-      ],
-      [
-       "20:30",
-       "dps",
-       "Grab으로 공항 → 21:15~21:45 도착",
-       null
-      ]
-     ]
-    }
-   ],
-   "extra": [
-    {
-     "name": "공항 라운지 (체크인·출국심사 뒤에만)",
-     "txt": "Concordia Lounge(국제선 3층) IDR 680,000부터, 05:00~01:00, 샤워(유료·가능할 때). Premier Lounge도 샤워 있음. 체크인 전엔 못 들어가므로 낮 공백 해결책은 아님 — 공항 도착 후 22~01시용 보조.",
-     "src": [
-      "https://plazapremiumlounge.com/en-uk/find/asia/indonesia/denpasar-dps-1/denpasar-dps/concordia-lounge-international-terminal",
-      "https://balifasttracks.com/guide/bali-airport-lounge-access"
-     ]
-    },
-    {
-     "name": "Holiday Inn Resort Baruna 출국 전 데이패스 (공항 5분)",
-     "txt": "1인 IDR 800,000~950,000 nett(스파 패스는 60분 발리 마사지 포함), 공항 드롭 포함. 스미냑에서 멀어 오후 일정이 공항 근처로 바뀜.",
-     "src": [
-      "https://barunabali.holidayinnresorts.com/en/offers/bali-pre-flight-day-pass"
-     ]
-    },
-    {
-     "name": "데이유즈 객실",
-     "txt": "dayuse.com 등에서 6시간 객실(예: Holiday Inn Express Baruna 6시간 데이유즈, 가격 미공개) — 공항 근처 위주. 스미냑 리조트 풀 데이패스는 Peppers IDR 302,500부터(DayPass 앱, 2026-11-17 기준 가이드).",
-     "src": [
-      "https://barunabali.holidayinnexpress.com/offers/dayuse",
-      "https://lastcallbali.com/blog/bali-hotel-day-pass-prices"
-     ]
-    }
-   ],
    "rain": [
-    "E안: 비 오면 해변 대신 Jepun 방·수영장에서 쉬고, 저녁은 인디고 Makase(실내)로",
-    "A안: 비 오면 수영장 대신 Peppers 실내·Bodyworks 시간을 늘리고, La Lucciola 대신 Laneway 저녁을 당김",
-    "B안: 짐바란은 해변 야외라 비 오면 SugarSand(호텔)로 바꾸고 21:00 전후 출발",
-    "D안: 비 오면 Kaum(실내)에서 대기"
+    "비 오면 해변 대신 Jepun 방·수영장에서 쉬고, 저녁은 인디고 Makase(실내)로"
    ],
-   "note": "원본(Orca) 12/27 동선은 B안으로 보존. 원본의 '21:00 공항 도착 목표'는 유지하되, 일요일 밤 성수기 정체를 감안해 20:30 전후 출발을 권장."
+   "note": "일요일 밤 성수기 정체를 감안해 20:30 출발. Jepun은 조식 없음(인디고 조식 후 이동).",
+   "stops": [
+    [
+     "08:30",
+     "bfclub",
+     "인디고 조식(포함), 마지막 수영",
+     null
+    ],
+    [
+     "11:45",
+     "indigo",
+     "체크아웃 → 짐 끌고 Jepun으로",
+     "걸어서 약 8분(약 0.5km, 같은 Camplung Tanduk 길)"
+    ],
+    [
+     "12:00",
+     "jepun",
+     "짐 맡기기 ✅ Jepun 확인 완료(방 준비되면 바로 입실)",
+     null
+    ],
+    [
+     "12:30",
+     "malen",
+     "점심 · 바비굴링 Pak Malen (대안: Warung Taman Bambu 나시짬뿌르, 걸어서 12분)",
+     "Grab 약 5분 / 걸어서 약 15분"
+    ],
+    [
+     "14:00",
+     "jepun",
+     "체크인 → 낮잠·수영·짐 정리",
+     null
+    ],
+    [
+     "17:30",
+     "sugarsand",
+     "인디고 해변 레스토랑 선셋 저녁 (일몰 18:38)",
+     "걸어서 약 8분"
+    ],
+    [
+     "19:30",
+     "jepun",
+     "샤워·환복",
+     null
+    ],
+    [
+     "20:30",
+     "dps",
+     "✅ Grab 예약 완료 · 20:30 출발 → 21:00~21:30 공항 · KE434 01:20",
+     "차로 약 10.5km · 안 막히면 15분, 성수기·저녁엔 30~45분 잡기"
+    ]
+   ]
   }
  ],
  "places": [
@@ -1406,11 +1088,12 @@
    "cat": "spa",
    "lat": -8.67176,
    "lon": 115.16339,
-   "desc": "조용한 부티크 스파",
+   "desc": "구글 4.9(7,671). 고급 데이 스파, 세기·부위 개별 선택. 90분 IDR 650,000(세금 포함) · 스미냑 무료 픽업(2시간 전 요청)",
    "approx": 0,
    "feat": "데이 스파",
    "wait": "하루 인원이 적어 예약 필요",
-   "q": "Sundari Day Spa Seminyak"
+   "q": "Sundari Day Spa Seminyak",
+   "reserve": "WhatsApp +62 811 365 563"
   },
   {
    "id": "potato",
@@ -1647,7 +1330,7 @@
    "desc": "✅ 12/27 1박 예약 완료(Booking.com) · King Room with Balcony · 인디고와 같은 길, 걸어서 약 8분",
    "approx": 0,
    "feat": "12/27 숙소(확정)",
-   "wait": "체크인 14:00부터 — 12시 짐 맡기기는 WhatsApp으로 확인",
+   "wait": "12시 짐 보관 OK(WhatsApp 확인 완료) · 방 준비되면 바로 입실",
    "q": "Jepun BnB Bali",
    "addr": "3 Jalan Sarinande, Seminyak 80361 (Camplung Tanduk 3번지 쪽)",
    "hours": "체크인 14:00~24:00 · 체크아웃 12:00",
@@ -1667,6 +1350,22 @@
    ],
    "site": "https://linktr.ee/jepunbnbbali",
    "photos": []
+  },
+  {
+   "id": "malen",
+   "name": "Warung Babi Guling Pak Malen",
+   "cat": "eat",
+   "lat": -8.685,
+   "lon": 115.16871,
+   "approx": 1,
+   "desc": "현지인 줄 서는 바비굴링(발리식 통돼지) 맛집. 구글 4.4(9,733). 1인 Rp 5~7.5만",
+   "feat": "바비굴링 — 큰 사이즈(Spesial)로, 맵기 선택",
+   "wait": "예약 안 받음. 점심 피크 웨이팅 → 11:30~12:00 또는 13:30 이후",
+   "q": "Warung Babi Guling Pak Malen",
+   "addr": "Jl. Sunset Road No.554, Seminyak",
+   "src": [
+    "https://www.google.com/maps/search/Warung+Babi+Guling+Pak+Malen"
+   ]
   }
  ],
  "xmas": [
@@ -2075,5 +1774,85 @@
    "credit": "Chris Olszewski · CC BY-SA 4.0 · Wikimedia Commons",
    "cap": "응우라라이 공항 국제선 터미널"
   }
- }
+ },
+ "bookings": [
+  [
+   "✅",
+   "항공 KE431/KE434",
+   "12/24 출발 · 12/28 01:20 귀국",
+   "전자항공권 2인 Drive 보관"
+  ],
+  [
+   "✅",
+   "e-VoA 비자 2인",
+   "2인 발급 완료(12/5)",
+   "12/5 발급, PDF Drive"
+  ],
+  [
+   "✅",
+   "Love Bali 관광세 2인",
+   "IDR 154,500 × 2 결제",
+   "QR 바우처 Drive"
+  ],
+  [
+   "✅",
+   "Hotel Indigo 12/24~27 (3박)",
+   "Agoda 나중에 결제 · 약 USD 1,080",
+   "공항 픽업 + 23시 이후 늦은 체크인 요청 완료"
+  ],
+  [
+   "✅",
+   "MAURI 크리스마스 디너",
+   "12/25 19:00 · 2인",
+   "Chope 예약"
+  ],
+  [
+   "✅",
+   "Jepun BnB 12/27 (1박)",
+   "Rp 700,000 현장 결제",
+   "12시 짐 보관 OK"
+  ],
+  [
+   "✅",
+   "12/27 공항 Grab",
+   "20:30 Jepun → 공항",
+   "사전 예약 완료"
+  ],
+  [
+   "⏳",
+   "SUNDARI 마사지",
+   "12/25 15:00 · 90분 2인 (강/보통)",
+   "WhatsApp 요청 · 14:40 Warung Nia 무료 픽업 요청 · 답장 대기"
+  ],
+  [
+   "⏳",
+   "Bodyworks 마사지",
+   "12/26 12:30 · 70분+샤워 2인 (강/보통)",
+   "WhatsApp 요청 · 답장 대기"
+  ],
+  [
+   "⏳",
+   "12/26 저녁 Seasalt",
+   "19:00 해산물",
+   "비싼 편 — 유지 여부 결정"
+  ],
+  [
+   "⬜",
+   "여행자 보험",
+   "의료·응급이송·지연·수하물",
+   ""
+  ],
+  [
+   "⬜",
+   "All Indonesia 도착 신고 2인",
+   "12/21(월)부터",
+   "무료 · QR 저장"
+  ],
+  [
+   "✅",
+   "통신",
+   "로밍 사용",
+   "eSIM 안 씀"
+  ]
+ ]
 }
