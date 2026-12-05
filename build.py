@@ -84,6 +84,7 @@ def orca_sections(src):
         if not m:
             raise SystemExit(f"orca section missing: {sid}")
         s = m.group(1)
+        s = re.sub(r'<div class="kicker">.*?</div>', "", s, flags=re.S)  # numbered eyebrow labels → dropped (headings carry themselves)
         s = re.sub(r'<img[^>]*>', "", s)  # hotlinked external photos → dropped (embedded photos used instead)
         s = re.sub(r'<div class="caption">.*?</div>', "", s, flags=re.S)
         s = re.sub(r"<h2>", "<h3>", s).replace("</h2>", "</h3>")
