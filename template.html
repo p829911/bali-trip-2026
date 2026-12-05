@@ -235,10 +235,10 @@ tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b){showT
 const D27=D.days.find(d=>d.options);
 function showOpt(id){const o=D27.options.find(x=>x.id===id);document.querySelectorAll('#optseg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.opt===id));$('#optname').innerHTML=`<b>${esc(o.id)}안 · ${esc(o.name)}</b> — ${esc(o.cost_txt)}`;$('#opttl').innerHTML=optStops(o);store.set('opt',id)}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-opt]');if(b){showTab('d27');showOpt(b.dataset.opt);if(b.closest('#optcards'))document.getElementById('plan').scrollIntoView();if(window.showMap)showMap('d27')}});
-showOpt(store.get('opt')||'A');showTab(store.get('tab')||'d25');
+showOpt(store.get('opt')||D27.options.find(o=>o.rank==1).id);showTab(store.get('tab')||'d25');
 // option cards
 $('#optcards').innerHTML=D27.options.map(o=>`<div class="optcard ${o.rank==1?'pick':''}"><div><span class="chip ${o.rank==1?'one':''}">${o.rank==1?'1순위 추천':o.rank+'순위'}</span><span class="chip">${esc(o.id)}안</span></div><h3>${esc(o.name)}</h3><div class="small"><b>비용</b> ${esc(o.cost_txt)}</div><div class="small"><b>포함</b> ${esc(o.inc)}</div><ul>${o.pros.map(x=>`<li>👍 ${esc(x)}</li>`).join('')}${o.cons.map(x=>`<li>⚠️ ${esc(x)}</li>`).join('')}</ul>${srcs(o.src)}<button class="btn" data-opt="${o.id}">${esc(o.id)}안 타임라인 보기</button></div>`).join('')+
-`<div class="callout"><b>왜 A안이 1순위?</b> 2인 약 8.7만 원으로 샤워·식사·수영장·공항 드롭까지 해결돼 가장 싸고, Merah Putih·La Lucciola·Bodyworks가 걸어서 닿아 '스미냑 석양으로 마무리'라는 원래 계획을 지킬 수 있어요. 방에서 쉬는 게 중요하면 C안(1박 추가), 원래 Orca 동선(호텔 스파+짐바란)을 원하면 B안.</div>`;
+`<div class="callout"><b>왜 E안이 1순위?</b> 1박 약 5만 원으로 인디고에서 걸어서 8분 거리에 '내 방'을 21시까지 쓸 수 있어 낮잠·샤워·짐 정리가 가장 편하고 가장 싸요. 12~14시 짐 맡기기만 WhatsApp으로 미리 확인하세요. 방이 없으면 A안(Peppers 패스, 식사·공항 드롭 포함), 인디고에서 계속 있고 싶으면 C안.</div>`;
 $('#extra27').innerHTML=D27.extra.map(x=>`<div class="card"><b>${esc(x.name)}</b><div class="small" style="color:var(--text)">${esc(x.txt)}</div>${srcs(x.src)}</div>`).join('');
 // xmas
 $('#xmaslist').innerHTML=D.xmas.map(x=>`<div><b>${esc(x.name)}</b> <i>${esc(x.kind)}</i><p><strong>${esc(x.status)}</strong> · ${esc(x.txt)}</p><a class="btn book" href="${esc(x.book)}" target="_blank" rel="noopener">예약·안내</a><a class="btn ghost" href="#p-${x.pid}">장소 정보</a></div>`).join('');
@@ -281,7 +281,7 @@ if(window.L){const map=L.map('map',{scrollWheelZoom:false,tap:true}).setView([H.
  const pins=L.layerGroup().addTo(map),route=L.layerGroup().addTo(map);
  const pop=p=>`<b>${esc(p.name)}</b><br>${esc(p.desc)}<br>호텔에서 ${dist(p)}${p.approx?' · 핀 대략':''}<br><a href="${gm(p)}" target="_blank" rel="noopener">구글 지도 ↗</a>`;
  const num=n=>L.divIcon({className:'',iconSize:[26,26],html:`<div style="width:26px;height:26px;border-radius:50%;background:#173d38;color:#fff;font:700 13px/26px sans-serif;text-align:center;border:2px solid #fff;box-shadow:0 1px 4px #0006">${n}</div>`});
- const stopsOf=id=>{const d=D.days.find(x=>x.id===id);if(!d)return null;if(d.options){const o=d.options.find(x=>x.id===(store.get('opt')||'A'));return o.stops}return d.stops};
+ const stopsOf=id=>{const d=D.days.find(x=>x.id===id);if(!d)return null;if(d.options){const o=d.options.find(x=>x.id===(store.get('opt')||d.options.find(o=>o.rank==1).id));return o.stops}return d.stops};
  window.showMap=function(day){pins.clearLayers();route.clearLayers();document.querySelectorAll('#mapbar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.day===day));
   const st=stopsOf(day),ids=st?st.map(s=>s[1]):[],on=st?new Set(ids):null;
   for(const p of D.places){if(FAR.has(p.id)&&!(on&&on.has(p.id)))continue;const hot=p.cat==='hotel';
