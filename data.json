@@ -53,7 +53,7 @@
  "now": [
   [
    "c27",
-   "✅ 12/27 Jepun BnB 1박 예약 완료 — 12시 짐 보관 OK(방 준비되면 바로 입실). 남은 것: 20:30 공항 차량은 우리가 Grab 사전예약(평소 IDR 10~20만)",
+   "✅ 12/27 Jepun BnB 1박 예약 완료 — 12시 짐 보관 OK(방 준비되면 바로 입실). 20:30 공항 Grab 예약 완료",
    "지금",
    "https://linktr.ee/jepunbnbbali",
    1
@@ -74,14 +74,14 @@
   ],
   [
    "cspa",
-   "12/25 Spring Spa · 12/26 Bodyworks 예약 (Bodyworks는 WhatsApp 문자)",
+   "12/25 15:00 SUNDARI 90분(1명 강·1명 보통, 무료 픽업) · 12/26 12:30 Bodyworks 70분+샤워 — 12/6 WhatsApp 예약 요청, 답장 대기",
    "이번 주",
    "https://www.bodyworksbali.com/massages",
    1
   ],
   [
    "cmerah",
-   "Merah Putih 예약 (12/27 점심, 좌석 2시간) — 12/25 저녁은 MAURI로 확정",
+   "12/27 점심: Merah Putih 취소 → 로컬 맛집으로 대체(추천·예약 예정)",
    "이번 주",
    "https://merahputihbali.com/booking/",
    1
@@ -102,7 +102,7 @@
   ],
   [
    "cesim",
-   "eSIM 구매 (공항에서 SIM 사느라 머물지 않기)",
+   "✅ 통신: eSIM 대신 로밍 사용",
    "이번 주",
    null,
    0
@@ -215,9 +215,9 @@
     ],
     [
      "15:00",
-     "spring",
-     "마사지 90분(예약)",
-     "걸어서 약 15분 (1.2km)"
+     "sundari",
+     "마사지 90분(예약 문의 중) — 14:40 Warung Nia 무료 픽업 요청",
+     "스파 무료 픽업"
     ],
     [
      "17:00",
@@ -239,7 +239,7 @@
     ]
    ],
    "rain": [
-    "오전: 인디고 무료 셔틀(11:00)로 Seminyak Village 직행, 몰 안 Spring Spa로 마사지 시간을 당기기",
+    "오전: 인디고 무료 셔틀(11:00)로 Seminyak Village 직행, 몰 안 SUNDARI로 마사지 시간을 당기기",
     "점심 대안: Makase 크리스마스 브런치(12:30~, 호텔 안)",
     "저녁: 예약한 식당은 그대로. La Lucciola 석양 대신 Merah Putih 바로 이동"
    ],
