@@ -1,0 +1,392 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hero//bali-trip-2026//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:발리 여행 12/24–28
+X-WR-TIMEZONE:Asia/Makassar
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:a0a86f01bd2d9e98@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261224T072000Z
+DTEND:20261224T142500Z
+SUMMARY:✈️ KE431 인천 T2 → 발리 DPS
+DESCRIPTION:16:20 인천 출발 → 22:25 발리 도착(현지)\n출발 3
+ 시간 전 공항 도착 · 여권·e-VoA·All Indonesia QR
+LOCATION:Incheon International Airport Terminal 2
+URL:https://p829911.github.io/bali-trip-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:3b946d115cb4002c@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261227T172000Z
+DTEND:20261228T002000Z
+SUMMARY:✈️ KE434 발리 DPS → 인천 T2
+DESCRIPTION:01:20 발리 출발 → 09:20 인천 도착
+LOCATION:I Gusti Ngurah Rai International Airport
+URL:https://p829911.github.io/bali-trip-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:stay-indigo@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261227
+SUMMARY:🏨 Hotel Indigo Seminyak (3박)
+LOCATION:Jl. Camplung Tanduk No.10\, Seminyak 80361
+URL:https://p829911.github.io/bali-trip-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:stay-jepun@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🏡 Jepun BnB (1박 · 짐 보관)
+URL:https://p829911.github.io/bali-trip-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:11015f89debbdbab@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261224T142500Z
+DTEND:20261224T153000Z
+SUMMARY:응우라라이 공항 (DPS)
+DESCRIPTION:도착\, 입국(VoA)·수하물·세관. All Indonesia QR 제
+ 시\n이동: 공항↔스미냑 12km: 아침·21시 이후 25~40분\, 낮 
+ 30~50분\, 15~19시 45~90분(Simply Indonesia 2026-11 확인 기사). 앱 
+ 차량 IDR 115~136k(2026-05 조회\, 성수기·비 오면 오름)
+LOCATION:응우라라이 공항 (DPS)
+GEO:-8.74652;115.16737
+URL:https://p829911.github.io/bali-trip-2026/#d24
+END:VEVENT
+BEGIN:VEVENT
+UID:835ca8c9f32320a7@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261224T153000Z
+DTEND:20261224T163000Z
+SUMMARY:Hotel Indigo Bali Seminyak Beach
+DESCRIPTION:미리 예약한 픽업 차량으로 이동\, 체크인(대표
+ 자 사진 신분증) 후 휴식\n체크인 15:00 · 체크아웃 12:00
+LOCATION:Hotel Indigo Bali Seminyak Beach\, Jl. Camplung Tanduk No.10\, Se
+ minyak 80361
+GEO:-8.6954;115.162
+URL:https://p829911.github.io/bali-trip-2026/#d24
+END:VEVENT
+BEGIN:VEVENT
+UID:b7b18b11e1be6c1c@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261225T003000Z
+DTEND:20261225T020000Z
+SUMMARY:Breakfast Club (호텔 조식)
+DESCRIPTION:호텔 조식(포함)\n매일 07:00~15:00(공식 다이닝 FAQ
+ )
+LOCATION:Breakfast Club (호텔 조식)
+GEO:-8.6956;115.1612
+URL:https://p829911.github.io/bali-trip-2026/#d25
+END:VEVENT
+BEGIN:VEVENT
+UID:a44995d56cb3e972@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261225T020000Z
+DTEND:20261225T030000Z
+SUMMARY:Double Six Beach
+DESCRIPTION:해변을 따라 북쪽으로 산책\n이동: 해변길로 걸
+ 어서 북쪽(약 1.5km)
+LOCATION:Double Six Beach
+GEO:-8.69304;115.15842
+URL:https://p829911.github.io/bali-trip-2026/#d25
+END:VEVENT
+BEGIN:VEVENT
+UID:ed3b1b28f7eb0a0c@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261225T030000Z
+DTEND:20261225T034500Z
+SUMMARY:Kim Soo
+DESCRIPTION:카페에서 쉬기
+LOCATION:Kim Soo
+GEO:-8.6831;115.1534
+URL:https://p829911.github.io/bali-trip-2026/#d25
+END:VEVENT
+BEGIN:VEVENT
+UID:ffebf4c66ffc41df@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261225T034500Z
+DTEND:20261225T043000Z
+SUMMARY:Seminyak Village
+DESCRIPTION:쇼핑 짧게(마사지 뒤 시간 남으면 다시)\n이동: 
+ 걸어서 약 5분 (0.5km)\n매일 10:00~22:00
+LOCATION:Seminyak Village\, Jl. Kayu Jati No.8
+GEO:-8.68325;115.15687
+URL:https://p829911.github.io/bali-trip-2026/#d25
+END:VEVENT
+BEGIN:VEVENT
+UID:ba083df060806c5c@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261225T043000Z
+DTEND:20261225T060000Z
+SUMMARY:Warung Nia
+DESCRIPTION:점심 · 폭립과 사테 (13:35엔 출발)\n이동: 걸어
+ 서 약 15분 (1.3km)
+LOCATION:Warung Nia\, Jl. Kayu Aya\, 스미냑 플리마켓 안
+GEO:-8.68611;115.1566
+URL:https://p829911.github.io/bali-trip-2026/#d25
+END:VEVENT
+BEGIN:VEVENT
+UID:827148ea8e2ac306@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261225T060000Z
+DTEND:20261225T091500Z
+SUMMARY:Sundari Day Spa
+DESCRIPTION:✅ 마사지 90분 2인 확정(결제 완료) — 15분 전(1
+ 3:45) 도착해 문진표 작성\, 늦으면 시간 단축\n이동: Grab 
+ 약 5분 또는 걸어서 약 15분
+LOCATION:Sundari Day Spa
+GEO:-8.67176;115.16339
+URL:https://p829911.github.io/bali-trip-2026/#d25
+END:VEVENT
+BEGIN:VEVENT
+UID:a62a53b8fb96cfb9@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261225T091500Z
+DTEND:20261225T110000Z
+SUMMARY:La Lucciola
+DESCRIPTION:해변 자리에서 음료와 석양 (일몰 18:37)\n이동: 1
+ 5:30 마사지 끝 → 쉬거나 쇼핑 후 걸어서/Grab 약 10분\n조
+ 식 09:00~ · 점심 12:00~ · 저녁 17:00~ 매일
+LOCATION:La Lucciola\, Jl. Kayu Aya\, Petitenget Beach (Pura Petitenget 
+ 옆)
+GEO:-8.68286;115.15202
+URL:https://p829911.github.io/bali-trip-2026/#d25
+END:VEVENT
+BEGIN:VEVENT
+UID:32356ee8d3d4cf43@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261225T110000Z
+DTEND:20261225T130000Z
+SUMMARY:MAURI
+DESCRIPTION:✅ 크리스마스 저녁 MAURI 19:00 2인(예약 완료·Cho
+ pe)\n이동: 라 루치올라에서 걸어서 약 10분 또는 Grab 5분\n
+ 월~목 저녁 18:30~23:00(공식\, 다른 요일은 예약 페이지 확
+ 인)
+LOCATION:MAURI\, Jl. Petitenget No.100
+GEO:-8.6775;115.1552
+URL:https://p829911.github.io/bali-trip-2026/#d25
+END:VEVENT
+BEGIN:VEVENT
+UID:d0af366156513383@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261225T130000Z
+DTEND:20261225T140000Z
+SUMMARY:Hotel Indigo Bali Seminyak Beach
+DESCRIPTION:차량으로 복귀\n체크인 15:00 · 체크아웃 12:00
+LOCATION:Hotel Indigo Bali Seminyak Beach\, Jl. Camplung Tanduk No.10\, Se
+ minyak 80361
+GEO:-8.6954;115.162
+URL:https://p829911.github.io/bali-trip-2026/#d25
+END:VEVENT
+BEGIN:VEVENT
+UID:9e96ee933a6f6122@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261226T010000Z
+DTEND:20261226T023000Z
+SUMMARY:Sisterfields
+DESCRIPTION:브런치(호텔 조식은 건너뛰거나 가볍게)\n이동:
+  걸어서 약 5분\n매일 07:00~21:00
+LOCATION:Sisterfields\, Jl. Kayu Cendana No.7 (Seminyak Village 맞은편)
+GEO:-8.68295;115.15756
+URL:https://p829911.github.io/bali-trip-2026/#d26
+END:VEVENT
+BEGIN:VEVENT
+UID:46af02ca4c9a8d36@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261226T023000Z
+DTEND:20261226T031500Z
+SUMMARY:Revolver Espresso
+DESCRIPTION:커피\n이동: 차로 약 1.7km · 안 막히면 3분\, 성
+ 수기·저녁엔 10~20분 잡기
+LOCATION:Revolver Espresso
+GEO:-8.68445;115.15797
+URL:https://p829911.github.io/bali-trip-2026/#d26
+END:VEVENT
+BEGIN:VEVENT
+UID:97db20ea94b20799@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261226T031500Z
+DTEND:20261226T043000Z
+SUMMARY:Seminyak Square
+DESCRIPTION:Kayu Aya 거리 쇼핑\n이동: 차로 약 5~10분(1.3km 안
+ 팎)
+LOCATION:Seminyak Square
+GEO:-8.68359;115.15652
+URL:https://p829911.github.io/bali-trip-2026/#d26
+END:VEVENT
+BEGIN:VEVENT
+UID:b95a28cffb8a8985@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261226T043000Z
+DTEND:20261226T063000Z
+SUMMARY:Bodyworks Spa
+DESCRIPTION:✅ 마사지 2인 확정(Tension Release 강 / Full Body 보
+ 통\, 더블룸·샤워) — 10분 전 도착\, 15분 넘게 늦으면 취
+ 소\n이동: 걸어서 약 10분 (0.9km)\n매일 09:00~22:00
+LOCATION:Bodyworks Spa\, Jl. Lebak Sari No.3\, Petitenget
+GEO:-8.6847;115.156
+URL:https://p829911.github.io/bali-trip-2026/#d26
+END:VEVENT
+BEGIN:VEVENT
+UID:1587a9bfb8aadd25@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261226T063000Z
+DTEND:20261226T073000Z
+SUMMARY:Sea Circus
+DESCRIPTION:가벼운 점심 또는 음료\n이동: 걸어서 약 10분 (0
+ .9km)
+LOCATION:Sea Circus
+GEO:-8.68272;115.15346
+URL:https://p829911.github.io/bali-trip-2026/#d26
+END:VEVENT
+BEGIN:VEVENT
+UID:d587c2a240e0dfb5@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261226T073000Z
+DTEND:20261226T110000Z
+SUMMARY:Potato Head Beach Club
+DESCRIPTION:비치클럽에서 석양까지 — 16시 전에 들어가면 
+ 커버차지 없음 (일몰 18:38)\n이동: 걸어서 약 10분 (0.7km)\n
+ 비치클럽 일~목 10:00~24:00\, 금·토 10:00~02:00(가이드 기준\,
+  행사일 변동)
+LOCATION:Potato Head Beach Club\, Jl. Petitenget No.51B\, Seminyak
+GEO:-8.67941;115.14996
+URL:https://p829911.github.io/bali-trip-2026/#d26
+END:VEVENT
+BEGIN:VEVENT
+UID:1f45f86297a51f9f@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261226T110000Z
+DTEND:20261226T130000Z
+SUMMARY:Seasalt (Alila Seminyak)
+DESCRIPTION:✅ Seasalt 19:00 2인 예약 완료(TableCheck) · 해변석 
+ 요청 · 20분 지나면 자리 해제 · 리조트 캐주얼(민소매·
+ 수영복 X)\n이동: 차로 약 6.3km · 안 막히면 10분\, 성수기
+ ·저녁엔 20~30분 잡기\n매일 12:00~23:00(Chope)\, 일요일 12~15
+ 시 해산물 브런치
+LOCATION:Seasalt (Alila Seminyak)\, Alila Seminyak\, Jl. Taman Ganesha No.
+ 9
+GEO:-8.68083;115.15159
+URL:https://p829911.github.io/bali-trip-2026/#d26
+END:VEVENT
+BEGIN:VEVENT
+UID:4492c562a44a5486@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261226T130000Z
+DTEND:20261226T140000Z
+SUMMARY:Hotel Indigo Bali Seminyak Beach
+DESCRIPTION:차량으로 복귀\n체크인 15:00 · 체크아웃 12:00
+LOCATION:Hotel Indigo Bali Seminyak Beach\, Jl. Camplung Tanduk No.10\, Se
+ minyak 80361
+GEO:-8.6954;115.162
+URL:https://p829911.github.io/bali-trip-2026/#d26
+END:VEVENT
+BEGIN:VEVENT
+UID:6d47eb3cd7663795@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261227T003000Z
+DTEND:20261227T034500Z
+SUMMARY:Breakfast Club (호텔 조식)
+DESCRIPTION:인디고 조식(포함)\, 마지막 수영\n매일 07:00~15:0
+ 0(공식 다이닝 FAQ)
+LOCATION:Breakfast Club (호텔 조식)
+GEO:-8.6956;115.1612
+URL:https://p829911.github.io/bali-trip-2026/#d27
+END:VEVENT
+BEGIN:VEVENT
+UID:814314610fd3990f@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261227T034500Z
+DTEND:20261227T040000Z
+SUMMARY:Hotel Indigo Bali Seminyak Beach
+DESCRIPTION:체크아웃 → 짐 끌고 Jepun으로\n이동: 걸어서 약
+  8분(약 0.5km\, 같은 Camplung Tanduk 길)\n체크인 15:00 · 체크
+ 아웃 12:00
+LOCATION:Hotel Indigo Bali Seminyak Beach\, Jl. Camplung Tanduk No.10\, Se
+ minyak 80361
+GEO:-8.6954;115.162
+URL:https://p829911.github.io/bali-trip-2026/#d27
+END:VEVENT
+BEGIN:VEVENT
+UID:eb35086335943306@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261227T040000Z
+DTEND:20261227T043000Z
+SUMMARY:Jepun BnB Bali
+DESCRIPTION:짐 맡기기 ✅ Jepun 확인 완료(방 준비되면 바로 
+ 입실)\n체크인 14:00~24:00 · 체크아웃 12:00
+LOCATION:Jepun BnB Bali\, 3 Jalan Sarinande\, Seminyak 80361 (Camplung Tan
+ duk 3번지 쪽)
+GEO:-8.6914619;115.1607148
+URL:https://p829911.github.io/bali-trip-2026/#d27
+END:VEVENT
+BEGIN:VEVENT
+UID:d9a0c84684168726@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261227T043000Z
+DTEND:20261227T060000Z
+SUMMARY:Warung Babi Guling Pak Malen
+DESCRIPTION:점심 · 바비굴링 Pak Malen (대안: Warung Taman Bambu 
+ 나시짬뿌르\, 걸어서 12분)\n이동: Grab 약 5분 / 걸어서 약 
+ 15분
+LOCATION:Warung Babi Guling Pak Malen\, Jl. Sunset Road No.554\, Seminyak
+GEO:-8.685;115.16871
+URL:https://p829911.github.io/bali-trip-2026/#d27
+END:VEVENT
+BEGIN:VEVENT
+UID:2eadf246c9b5c013@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261227T060000Z
+DTEND:20261227T093000Z
+SUMMARY:Jepun BnB Bali
+DESCRIPTION:체크인 → 낮잠·수영·짐 정리\n체크인 14:00~24:0
+ 0 · 체크아웃 12:00
+LOCATION:Jepun BnB Bali\, 3 Jalan Sarinande\, Seminyak 80361 (Camplung Tan
+ duk 3번지 쪽)
+GEO:-8.6914619;115.1607148
+URL:https://p829911.github.io/bali-trip-2026/#d27
+END:VEVENT
+BEGIN:VEVENT
+UID:2d0c057b954a497e@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261227T093000Z
+DTEND:20261227T113000Z
+SUMMARY:SugarSand (호텔 안 해변)
+DESCRIPTION:인디고 해변 레스토랑 선셋 저녁 (일몰 18:38)\n
+ 이동: 걸어서 약 8분
+LOCATION:SugarSand (호텔 안 해변)
+GEO:-8.6958;115.1608
+URL:https://p829911.github.io/bali-trip-2026/#d27
+END:VEVENT
+BEGIN:VEVENT
+UID:c2fb232213e7eb36@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261227T113000Z
+DTEND:20261227T123000Z
+SUMMARY:Jepun BnB Bali
+DESCRIPTION:샤워·환복\n체크인 14:00~24:00 · 체크아웃 12:00
+LOCATION:Jepun BnB Bali\, 3 Jalan Sarinande\, Seminyak 80361 (Camplung Tan
+ duk 3번지 쪽)
+GEO:-8.6914619;115.1607148
+URL:https://p829911.github.io/bali-trip-2026/#d27
+END:VEVENT
+BEGIN:VEVENT
+UID:5f9bcfb82532a300@bali-trip-2026
+DTSTAMP:20261220T054034Z
+DTSTART:20261227T123000Z
+DTEND:20261227T133000Z
+SUMMARY:응우라라이 공항 (DPS)
+DESCRIPTION:✅ Grab 예약 완료 · 20:30 출발 → 21:00~21:30 공항 
+ · KE434 01:20\n이동: 차로 약 10.5km · 안 막히면 15분\, 성수
+ 기·저녁엔 30~45분 잡기
+LOCATION:응우라라이 공항 (DPS)
+GEO:-8.74652;115.16737
+URL:https://p829911.github.io/bali-trip-2026/#d27
+END:VEVENT
+END:VCALENDAR

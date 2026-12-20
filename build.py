@@ -112,6 +112,8 @@ def main():
           .replace("__PREP__", md2html(prep_md)).replace("__PLAN__", md2html(plan_md))
           .replace("__ORCA__", orca_sections(ORCA.read_text(encoding="utf-8"))))
     (ROOT / "index.html").write_text(t, encoding="utf-8")
+    import ics
+    print("bali.ics events", ics.build())
     print(f"index.html {len(t)/1e6:.2f} MB · images {len(imgs)} · places {len(data['places'])} · pack {len(data['pack'])}")
 
 
