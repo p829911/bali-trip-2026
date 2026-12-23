@@ -312,7 +312,7 @@ footer a{color:inherit}
   <p class="hero-sub">Hotel Indigo Seminyak Beach에서 보내는 크리스마스. 2026년 12월 24일 목요일부터 28일 새벽까지, 두 사람.</p>
   <ol class="legs" id="legs"></ol>
   <p class="hero-foot"><a href="webcal://p829911.github.io/bali-trip-2026/bali.ics">📅 일정 캘린더 구독</a> · <a href="bali.ics" download>.ics 받기</a></p>
-  <p class="hero-foot">사실 확인 2026-12-05. 가격은 IDR, 원화는 1 IDR ≈ 0.0716원 어림값.</p>
+  <p class="hero-foot">사실 확인 2026-12-05, 예약·입국·항공 최종 점검 2026-12-23(최종본). 가격은 IDR, 원화는 1 IDR ≈ 0.0716원 어림값.</p>
  </div>
 </div>
 </header>
@@ -386,7 +386,7 @@ footer a{color:inherit}
 
 </div>
 </main>
-<footer><div class="wrap"><b>발리 2026.12</b> 개인 여행 계획, 검색 차단(noindex).<br>원본: Orca 아티팩트 '발리 여행 · 호텔 인디고 기준' + 노트 2개. 사실 확인 2026-12-05.<br>항공·입국·관광세·영업시간·가격은 바뀔 수 있어요. 출발 직전 공식 링크로 다시 확인하세요.</div></footer>
+<footer><div class="wrap"><b>발리 2026.12</b> 개인 여행 계획, 검색 차단(noindex).<br>원본: Orca 아티팩트 '발리 여행 · 호텔 인디고 기준' + 노트 2개. 사실 확인 2026-12-05, 예약·입국·항공 최종 점검 2026-12-23(최종본).<br>항공·입국·관광세·영업시간·가격은 바뀔 수 있어요. 출발 직전 공식 링크로 다시 확인하세요.</div></footer>
 
 <script id="data" type="application/json">__DATA__</script>
 <script id="imgs" type="application/json">__IMGS__</script>
@@ -447,7 +447,7 @@ $('#xmaslist').innerHTML=D.xmas.map(x=>`<div class="xi"><h3>${esc(x.name)}<span 
 
 // hotel
 {const h=D.hotel;$('#hotel').innerHTML=`<div class="stay"><div><div class="gal">${h.photos.map(fig).join('')}</div></div><div><span class="tag ok">확정, 3박, 2인 조식</span><h3>${esc(h.name)}</h3><p class="small">${esc(h.addr)}</p><ul class="facts">${h.booking.map(b=>`<li>${esc(b)}</li>`).join('')}</ul><div class="xm"><b>호텔 크리스마스</b> ${esc(by.indigo.xmas)}</div><ul class="facts">${by.indigo.facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul><div class="acts">${btn(gm(by.indigo),'구글 지도')}${btn('https://seminyak.hotelindigo.com/','공식 사이트')}${btn('https://seminyak.hotelindigo.com/en/dining','호텔 다이닝')}</div>${srcs(h.src)}
-<h4>호텔에 미리 물어볼 것</h4><ul>${h.ask.map(a=>`<li>${esc(a)}</li>`).join('')}</ul><h4>호텔 안 시설</h4><p>${esc(h.inhouse)}</p><h4>호텔 기준 거리 감각</h4><p>${esc(h.dist)}</p>
+<h4>호텔 확인 사항</h4><ul>${h.ask.map(a=>`<li>${esc(a)}</li>`).join('')}</ul><h4>호텔 안 시설</h4><p>${esc(h.inhouse)}</p><h4>호텔 기준 거리 감각</h4><p>${esc(h.dist)}</p>
 <details class="fold"><summary>예전 숙소 후보</summary><div class="fb"><ul class="small">${h.others.map(o=>`<li>${esc(o)}</li>`).join('')}</ul></div></details></div></div>`}
 
 // places
