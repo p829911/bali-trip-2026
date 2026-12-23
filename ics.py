@@ -66,14 +66,17 @@ def build():
     for day in d["days"]:
         mm, dd = map(int, day["label"].split()[0].split("/"))
         stops = day["stops"]
+        times, off = [], 0   # 시각이 앞 일정보다 이르면 자정을 넘긴 것 → 다음 날
+        for s in stops:
+            h, m = map(int, s[0].split(":"))
+            t = datetime(YEAR, mm, dd, h, m, tzinfo=WITA) + timedelta(days=off)
+            if times and t < times[-1]:
+                off += 1
+                t += timedelta(days=1)
+            times.append(t)
         for i, (hm, pid, text, move) in enumerate(stops):
-            h, m = map(int, hm.split(":"))
-            start = datetime(YEAR, mm, dd, h, m, tzinfo=WITA)
-            if i + 1 < len(stops):
-                nh, nm = map(int, stops[i + 1][0].split(":"))
-                end = datetime(YEAR, mm, dd, nh, nm, tzinfo=WITA)
-            else:
-                end = start + timedelta(hours=1)
+            start = times[i]
+            end = times[i + 1] if i + 1 < len(stops) else start + timedelta(hours=1)
             if end <= start:
                 end = start + timedelta(minutes=30)
             p = places.get(pid, {})
