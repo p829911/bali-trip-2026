@@ -124,8 +124,8 @@ h3{font-size:1.15rem;line-height:1.35;letter-spacing:-.01em;margin:0 0 4px;font-
 .cmp .ac{font-weight:700;display:block}
 .cmp .ev{display:block;font-size:.82rem;color:var(--muted);margin-top:3px}
 .cmp .rs{display:inline-block;font-size:.78rem;font-weight:700;border-radius:6px;padding:1px 7px;margin-top:6px;white-space:nowrap}
-.rs.same{background:var(--ok-bg);color:var(--ok)}.rs.changed{background:var(--wait-bg);color:var(--wait)}.rs.new{background:var(--sea);color:var(--sea-text)}.rs.skip{background:var(--hib-bg);color:var(--hib)}.rs.unk{border:1px solid var(--line);color:var(--muted)}
-.cmp tr.skip .pl{text-decoration:line-through}
+.rs.r-same{background:var(--ok-bg);color:var(--ok)}.rs.r-changed{background:var(--wait-bg);color:var(--wait)}.rs.r-new{background:var(--sea);color:var(--sea-text)}.rs.r-skip{background:var(--hib-bg);color:var(--hib)}.rs.r-unk{border:1px solid var(--line);color:var(--muted)}
+.cmp tr.r-skip .pl{text-decoration:line-through}
 
 /* ---------- bookings ---------- */
 .tally{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 14px;font-size:.92rem}
@@ -654,7 +654,7 @@ const baliNow=()=>{const n=new Date(Date.now()+8*3600e3);return new Date(Date.UT
 // plan vs actual
 {const L={same:'계획대로',changed:'바뀜',new:'새로 감',skip:'안 감',unk:'기록 없음'},all=D.recap.flatMap(d=>d.rows);
  $('#rsum').innerHTML=Object.entries(L).map(([k,l])=>`<span><b class="num">${all.filter(r=>r[0]===k).length}</b>${l}</span>`).join('');
- $('#recapbody').innerHTML=D.recap.map(d=>`<div class="rday"><h3>${esc(d.label)}, ${esc(d.title)}</h3><p>${esc(d.sum)}</p><table class="cmp"><thead><tr><th scope="col">원래 계획</th><th scope="col">실제</th></tr></thead><tbody>${d.rows.map(([s,pt,p,at,a,e])=>`<tr class="${s}"><td>${p?`<time>${esc(pt)}</time><span class="pl">${esc(p)}</span>`:'<span class="pl">계획에 없음</span>'}</td><td>${at?`<time>${esc(at)}</time>`:''}${a?`<span class="ac">${esc(a)}</span>`:''}<span class="rs ${s}">${L[s]}</span>${e?`<span class="ev">${esc(e)}</span>`:''}</td></tr>`).join('')}</tbody></table></div>`).join('')}
+ $('#recapbody').innerHTML=D.recap.map(d=>`<div class="rday"><h3>${esc(d.label)}, ${esc(d.title)}</h3><p>${esc(d.sum)}</p><table class="cmp"><thead><tr><th scope="col">원래 계획</th><th scope="col">실제</th></tr></thead><tbody>${d.rows.map(([s,pt,p,at,a,e])=>`<tr class="r-${s}"><td>${p?`<time>${esc(pt)}</time><span class="pl">${esc(p)}</span>`:'<span class="pl">계획에 없음</span>'}</td><td>${at?`<time>${esc(at)}</time>`:''}${a?`<span class="ac">${esc(a)}</span>`:''}<span class="rs r-${s}">${L[s]}</span>${e?`<span class="ev">${esc(e)}</span>`:''}</td></tr>`).join('')}</tbody></table></div>`).join('')}
 
 // checklist helper (localStorage keys unchanged: bali26:now, bali26:pack)
 function checklist(el,items,key,progEl){const st=store.get(key)||{};
