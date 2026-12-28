@@ -127,6 +127,19 @@ h3{font-size:1.15rem;line-height:1.35;letter-spacing:-.01em;margin:0 0 4px;font-
 .rs.r-same{background:var(--ok-bg);color:var(--ok)}.rs.r-changed{background:var(--wait-bg);color:var(--wait)}.rs.r-new{background:var(--sea);color:var(--sea-text)}.rs.r-skip{background:var(--hib-bg);color:var(--hib)}.rs.r-unk{border:1px solid var(--line);color:var(--muted)}
 .cmp tr.r-skip .pl{text-decoration:line-through}
 
+/* ---------- spend ---------- */
+.stot{margin:0 0 4px;font-size:clamp(2rem,9vw,2.9rem);font-weight:800;letter-spacing:-.035em;line-height:1.1;font-variant-numeric:tabular-nums}
+.ssub{margin:0 0 18px;font-size:.95rem;color:var(--muted)}
+.sp{max-width:720px;margin-bottom:18px}
+.sp details{border-bottom:1px solid var(--line)}
+.sp summary{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:12px 0;min-height:48px;align-items:baseline}
+.sp summary b:last-of-type{font-variant-numeric:tabular-nums;white-space:nowrap}
+.sp .bar{grid-column:1/-1;height:6px;border-radius:3px;background:var(--line-2)}
+.sp .bar i{display:block;height:100%;border-radius:3px;background:var(--ink)}
+.sp ul{list-style:none;margin:0;padding:0 0 12px}
+.sp li{display:flex;justify-content:space-between;gap:14px;padding:4px 0;font-size:.92rem;color:var(--muted)}
+.sp li span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+
 /* ---------- bookings ---------- */
 .tally{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 14px;font-size:.92rem}
 .tally b{font-size:1.25rem;margin-right:3px}
@@ -334,7 +347,7 @@ footer a{color:inherit}
 </div>
 </header>
 <nav class="top" id="topnav" aria-label="섹션"><div class="in">
-<a href="#recap">계획과 실제</a><a href="#map-sec">실제 지도</a><a href="#status">예약 결과</a><a href="#plan">원래 계획</a><a href="#xmas">크리스마스</a><a href="#stay">숙소</a><a href="#places">장소</a><a href="#option">옵션</a><a href="#budget">예산</a><a href="#prep">준비·팁</a><a href="#fix">정정</a>
+<a href="#recap">계획과 실제</a><a href="#map-sec">실제 지도</a><a href="#budget">쓴 돈</a><a href="#status">예약 결과</a><a href="#plan">원래 계획</a><a href="#xmas">크리스마스</a><a href="#stay">숙소</a><a href="#places">장소</a><a href="#option">옵션</a><a href="#prep">준비·팁</a><a href="#fix">정정</a>
 </div></nav>
 <main id="main">
 <div class="wrap">
@@ -352,6 +365,13 @@ footer a{color:inherit}
  <div class="seg" id="mapbar"></div><div id="map"></div>
  <div class="legend"><span><i class="dot" style="background:#0e3b43"></i>숙소</span><span><i class="dot" style="background:#d09a1f"></i>브런치</span><span><i class="dot" style="background:#3f8f6b"></i>점심·식사</span><span><i class="dot" style="background:#c03a4f"></i>저녁</span><span><i class="dot" style="background:#7a5a3a"></i>카페</span><span><i class="dot" style="background:#1f9bb5"></i>해변 해산물</span><span><i class="dot" style="background:#8e5aa8"></i>스파·데이패스</span><span><i class="dot" style="background:#3b6fb5"></i>쇼핑·해변·기타</span></div>
  <p class="small">선은 순서대로 이은 직선이에요. 일부 핀(호텔 안 식당, MAURI, Bodyworks, Kaiana, Re Massage, Rayjin 등)은 대략 위치라 구글 지도 링크로 확인하세요.</p>
+</section>
+
+<section id="budget">
+ <h2>실제로 쓴 돈</h2>
+ <p class="lead">두 사람 합계예요. 항목을 누르면 자세한 내역이 나와요.</p>
+ <div id="spendbody"></div>
+ <details class="fold"><summary>출발 전 1인 예산</summary><div class="fb"><div id="budgetbody"></div></div></details>
 </section>
 
 <section id="status">
@@ -385,7 +405,6 @@ footer a{color:inherit}
 
 <section id="option" class="opt"><h2 id="opttitle"></h2><div id="optbody"></div></section>
 
-<section id="budget"><h2>1인 예산 어림</h2><div id="budgetbody"></div></section>
 
 <section id="prep">
  <h2>준비·팁</h2>
@@ -439,6 +458,10 @@ function checklist(el,items,key,progEl){const st=store.get(key)||{};
  el.innerHTML=items.map(it=>`<li class="${st[it.id]?'done':''}"><label for="${key}-${it.id}"><input type="checkbox" id="${key}-${it.id}" data-id="${it.id}" ${st[it.id]?'checked':''}><span class="txt">${it.html}</span></label>${it.link||''}</li>`).join('');
  const prog=()=>{const n=items.filter(i=>st[i.id]).length;if(progEl)progEl.textContent=`${n}/${items.length}`};prog();
  el.addEventListener('change',e=>{const c=e.target;if(!c.dataset.id)return;st[c.dataset.id]=c.checked;c.closest('li').classList.toggle('done',c.checked);store.set(key,st);prog()})}
+
+// spend
+{const s=D.spend,f=n=>n.toLocaleString('ko-KR')+'원',m=n=>'약 '+Math.round(n/1e4).toLocaleString('ko-KR')+'만 원',rows=s.cats.map(([c,v])=>[c,v,v.reduce((a,x)=>a+x[1],0),v.some(x=>x[2])]),mx=Math.max(...rows.map(r=>r[2]));
+ $('#spendbody').innerHTML=`<p class="stot">${m(s.total)}</p><p class="ssub">1인 ${m(s.one)}. 쇼핑을 빼면 두 사람 ${m(s.noshop)}.</p><div class="sp">${rows.map(([c,v,n,ap])=>`<details><summary><b>${esc(c)}</b><b>${ap?'약 ':''}${f(n)}</b><span class="bar"><i style="width:${(n/mx*100).toFixed(1)}%"></i></span></summary><ul>${v.map(x=>`<li><span>${esc(x[0])}</span><span>${x[2]?'약 ':''}${f(x[1])}</span></li>`).join('')}</ul></details>`).join('')}</div><p class="note-hl">${esc(s.vs)}</p><div class="assume"><ul>${s.notes.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`}
 
 // bookings
 {const S={'✅':['ok','완료'],'⏳':['wait','대기'],'✖':['todo','취소']},bk=D.bookings||[];
