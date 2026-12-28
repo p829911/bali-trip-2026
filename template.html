@@ -109,6 +109,24 @@ h3{font-size:1.15rem;line-height:1.35;letter-spacing:-.01em;margin:0 0 4px;font-
 .note-hl{border-left:3px solid var(--hib);padding:4px 0 4px 14px;margin:20px 0 0;font-size:.95rem;max-width:44rem}
 .note-hl b{color:var(--hib)}
 
+/* ---------- plan vs actual ---------- */
+.rsum{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0 0 6px;font-size:.92rem}
+.rsum b{font-size:1.35rem;margin-right:4px}
+.rday{margin:34px 0 0;max-width:860px}
+.rday h3{font-size:clamp(1.25rem,4.4vw,1.55rem);letter-spacing:-.025em;font-weight:800}
+.rday>p{margin:2px 0 12px;font-size:.93rem;color:var(--muted);max-width:40rem}
+.cmp{width:100%;border-collapse:collapse;table-layout:fixed}
+.cmp th{text-align:left;font-size:.85rem;font-weight:700;color:var(--muted);padding:0 12px 8px 0;border-bottom:2px solid var(--text)}
+.cmp td{width:50%;vertical-align:top;padding:12px 12px 13px 0;border-bottom:1px solid var(--line);font-size:.95rem;line-height:1.45}
+.cmp td+td,.cmp th+th{padding-left:12px;padding-right:0}
+.cmp time{display:block;font-size:.85rem;font-weight:700;color:var(--muted)}
+.cmp .pl{color:var(--muted)}
+.cmp .ac{font-weight:700;display:block}
+.cmp .ev{display:block;font-size:.82rem;color:var(--muted);margin-top:3px}
+.cmp .rs{display:inline-block;font-size:.78rem;font-weight:700;border-radius:6px;padding:1px 7px;margin-top:6px;white-space:nowrap}
+.rs.same{background:var(--ok-bg);color:var(--ok)}.rs.changed{background:var(--wait-bg);color:var(--wait)}.rs.new{background:var(--sea);color:var(--sea-text)}.rs.skip{background:var(--hib-bg);color:var(--hib)}.rs.unk{border:1px solid var(--line);color:var(--muted)}
+.cmp tr.skip .pl{text-decoration:line-through}
+
 /* ---------- bookings ---------- */
 .tally{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 14px;font-size:.92rem}
 .tally b{font-size:1.25rem;margin-right:3px}
@@ -282,7 +300,7 @@ footer a{color:inherit}
  .tp-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:start}
  .tp-side{position:sticky;top:140px}
  .tp-side .planb{margin-top:14px}
- section#now,section#status{max-width:none}
+ section#status{max-width:none}
  .two{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
  .two section{padding-top:44px}
 }
@@ -309,61 +327,59 @@ footer a{color:inherit}
  <figure class="hero-photo" id="herophoto"></figure>
  <div class="hero-body">
   <h1>발리 스미냑,<br>3박 5일</h1>
-  <p class="hero-sub">Hotel Indigo Seminyak Beach에서 보내는 크리스마스. 2026년 12월 24일 목요일부터 28일 새벽까지, 두 사람.</p>
+  <p class="hero-sub">Hotel Indigo Seminyak Beach에서 보내는 크리스마스. 2026년 12월 24일 목요일부터 28일 새벽까지, 두 사람이 계획한 일정과 실제로 다닌 곳을 나란히 정리했어요.</p>
   <ol class="legs" id="legs"></ol>
-  <p class="hero-foot"><a href="webcal://p829911.github.io/bali-trip-2026/bali.ics">📅 일정 캘린더 구독</a> · <a href="bali.ics" download>.ics 받기</a></p>
-  <p class="hero-foot">사실 확인 2026-12-05, 예약·입국·항공 최종 점검 2026-12-23(최종본). 가격은 IDR, 원화는 1 IDR ≈ 0.0716원 어림값.</p>
+  <p class="hero-foot">2026-12-28 여행을 마치고 정리. 시각은 모두 발리 현지 시각이에요.</p>
  </div>
 </div>
 </header>
 <nav class="top" id="topnav" aria-label="섹션"><div class="in">
-<a href="#now">지금 할 일</a><a href="#status">예약 현황</a><a href="#plan">일정</a><a href="#xmas">크리스마스</a><a href="#map-sec">지도</a><a href="#stay">숙소</a><a href="#places">장소</a><a href="#option">옵션</a><a href="#budget">예산</a><a href="#prep">준비·팁</a><a href="#fix">정정</a>
+<a href="#recap">계획과 실제</a><a href="#map-sec">실제 지도</a><a href="#status">예약 결과</a><a href="#plan">원래 계획</a><a href="#xmas">크리스마스</a><a href="#stay">숙소</a><a href="#places">장소</a><a href="#option">옵션</a><a href="#budget">예산</a><a href="#prep">준비·팁</a><a href="#fix">정정</a>
 </div></nav>
 <main id="main">
 <div class="wrap">
 
-<div class="two">
-<section id="now">
- <div class="sec-head"><h2>지금 할 일</h2><span class="count num" id="prog-now"></span></div>
- <p class="lead"><span id="dday">출발 전</span> 급한 순서예요. 체크하면 이 폰에 저장돼요.</p>
- <div class="panel"><ul class="check" id="nowlist"></ul></div>
- <p class="note-hl"><b>크리스마스 주간과 주말이 겹쳐요.</b> 12/25(금)은 성탄절, 12/26·27은 주말. 인기 식당·스파는 당일 즉흥 예약이 거의 안 됩니다. 12/27은 Jepun BnB 1박으로 해결했어요.</p>
+<section id="recap">
+ <h2>계획과 실제</h2>
+ <p class="lead">왼쪽이 출발 전날 확정한 계획, 오른쪽이 실제예요. 카드 문자, Grab 영수증, 예약 메일, 여행 중 대화로 맞췄고, 확인할 수 없는 건 '기록 없음'으로 뒀어요.</p>
+ <div class="rsum" id="rsum"></div>
+ <div id="recapbody"></div>
+</section>
+
+<section id="map-sec">
+ <h2>실제로 다닌 길</h2>
+ <p class="lead">날짜를 누르면 그날 실제로 간 곳이 순서대로 보여요. 확인된 곳만 이었어요. 핀을 누르면 구글 지도 링크가 나와요.</p>
+ <div class="seg" id="mapbar"></div><div id="map"></div>
+ <div class="legend"><span><i class="dot" style="background:#0e3b43"></i>숙소</span><span><i class="dot" style="background:#d09a1f"></i>브런치</span><span><i class="dot" style="background:#3f8f6b"></i>점심·식사</span><span><i class="dot" style="background:#c03a4f"></i>저녁</span><span><i class="dot" style="background:#7a5a3a"></i>카페</span><span><i class="dot" style="background:#1f9bb5"></i>해변 해산물</span><span><i class="dot" style="background:#8e5aa8"></i>스파·데이패스</span><span><i class="dot" style="background:#3b6fb5"></i>쇼핑·해변·기타</span></div>
+ <p class="small">선은 순서대로 이은 직선이에요. 일부 핀(호텔 안 식당, MAURI, Bodyworks, Kaiana, Re Massage, Rayjin 등)은 대략 위치라 구글 지도 링크로 확인하세요.</p>
 </section>
 
 <section id="status">
- <h2>예약 현황</h2>
+ <h2>예약 결과</h2>
  <p class="lead">예약번호·여권번호는 공개 페이지에 넣지 않아요.</p>
  <div class="tally" id="tally"></div>
  <div class="panel"><ul class="blist" id="booklist"></ul></div>
 </section>
-</div>
 
 <section id="plan">
- <h2>날짜별 동선</h2>
- <p class="lead">이동시간은 OSRM 도로 거리 기준 '안 막힐 때' 값에 성수기 정체 여유(2~3배)를 붙인 어림값이에요.</p>
+ <h2>원래 계획</h2>
+ <p class="lead">12/23에 확정한 일정 그대로예요. 실제와 다른 부분은 위 비교표에 있어요. 이동시간은 OSRM 도로 거리 기준 '안 막힐 때' 값에 성수기 정체 여유(2~3배)를 붙인 어림값이에요.</p>
  <div class="daytabs" role="tablist" aria-label="날짜" id="daytabs"></div>
  <div id="daypanels"></div>
 </section>
 
 <section id="xmas">
  <h2>크리스마스 저녁은 MAURI 19:00</h2>
- <p class="lead">MAURI로 예약을 마쳤어요. 아래는 원본(11/21, 2인 기준 확인)의 후보를 12/5 공식 정보로 보강한 목록이에요. '자리 있음'은 그때 예약 화면 기준이에요.</p>
+ <p class="lead">MAURI에서 먹었어요. 아래는 원본(11/21, 2인 기준 확인)의 후보를 12/5 공식 정보로 보강한 목록이에요. '자리 있음'은 그때 예약 화면 기준이에요.</p>
  <div class="xlist" id="xmaslist"></div>
 </section>
 
-<section id="map-sec">
- <h2>동선 지도</h2>
- <p class="lead">날짜를 누르면 그날 동선만 번호 순서로 보여요. 핀을 누르면 구글 지도 링크가 나와요.</p>
- <div class="seg" id="mapbar"></div><div id="map"></div>
- <div class="legend"><span><i class="dot" style="background:#0e3b43"></i>숙소</span><span><i class="dot" style="background:#d09a1f"></i>브런치</span><span><i class="dot" style="background:#3f8f6b"></i>점심·식사</span><span><i class="dot" style="background:#c03a4f"></i>저녁</span><span><i class="dot" style="background:#7a5a3a"></i>카페</span><span><i class="dot" style="background:#1f9bb5"></i>해변 해산물</span><span><i class="dot" style="background:#8e5aa8"></i>스파·데이패스</span><span><i class="dot" style="background:#3b6fb5"></i>쇼핑·해변·기타</span></div>
- <p class="small">선은 순서대로 이은 직선이에요. 일부 핀(호텔 안 식당, MAURI, Bodyworks, Peppers, Krisna Sunset Road)은 대략 위치라 구글 지도 링크로 확인하세요.</p>
-</section>
 
 <section id="stay"><h2>확정 숙소</h2><div id="hotel"></div></section>
 
 <section id="places">
  <h2>장소별 정보</h2>
- <p class="lead">원본 장소 43곳 + 새로 넣은 4곳. 거리는 호텔에서의 직선거리. 가격은 찾은 값만 출처·기준일과 함께 넣고, 못 찾으면 비워 뒀어요.</p>
+ <p class="lead">원본 장소 43곳 + 새로 넣은 8곳. 거리는 호텔에서의 직선거리. 가격은 찾은 값만 출처·기준일과 함께 넣고, 못 찾으면 비워 뒀어요.</p>
  <div class="filters" id="filters" aria-label="종류"></div><div id="placelist"></div>
 </section>
 
@@ -386,7 +402,7 @@ footer a{color:inherit}
 
 </div>
 </main>
-<footer><div class="wrap"><b>발리 2026.12</b> 개인 여행 계획, 검색 차단(noindex).<br>원본: Orca 아티팩트 '발리 여행 · 호텔 인디고 기준' + 노트 2개. 사실 확인 2026-12-05, 예약·입국·항공 최종 점검 2026-12-23(최종본).<br>항공·입국·관광세·영업시간·가격은 바뀔 수 있어요. 출발 직전 공식 링크로 다시 확인하세요.</div></footer>
+<footer><div class="wrap"><b>발리 2026.12</b> 개인 여행 기록, 검색 차단(noindex).<br>원본: Orca 아티팩트 '발리 여행 · 호텔 인디고 기준' + 노트 2개. 여행 전 사실 확인 2026-12-05, 실제 일정 정리 2026-12-28.<br>영업시간과 가격은 여행 전에 확인한 값이라 지금은 다를 수 있어요.</div></footer>
 
 <script id="data" type="application/json">__DATA__</script>
 <script id="imgs" type="application/json">__IMGS__</script>
@@ -411,23 +427,24 @@ const btn=(href,label,cls='')=>`<a class="btn ${cls}" href="${esc(href)}" ${ext}
 if(IM['beach-1']){const c=D.photos['beach-1']||{};$('#herophoto').innerHTML=`<img src="${IM['beach-1']}" alt="스미냑 해변의 해 질 녘" width="1200" height="900" fetchpriority="high"><figcaption>사진 <a href="${esc(c.src)}" ${ext}>${esc(c.credit)}</a></figcaption>`}else $('#herophoto').remove();
 $('#legs').innerHTML=(D.meta.flights||[]).map(([dir,code,route])=>`<li><span class="dir">${esc(dir)}</span><span class="code num">${esc(code)}</span><span class="route num">${esc(route)}</span></li>`).join('');
 
-// countdown (Bali time, UTC+8)
 const baliNow=()=>{const n=new Date(Date.now()+8*3600e3);return new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate()))};
-{const t=baliNow(),dep=Date.UTC(2026,11,24),n=Math.round((dep-t)/864e5),m=t.getUTCMonth()+1,d=t.getUTCDate();
- $('#dday').textContent=n>0?`출발까지 ${n}일(${m}/${d} 기준).`:n>-5?'여행 중이에요.':'여행이 끝났어요.'}
+
+// plan vs actual
+{const L={same:'계획대로',changed:'바뀜',new:'새로 감',skip:'안 감',unk:'기록 없음'},all=D.recap.flatMap(d=>d.rows);
+ $('#rsum').innerHTML=Object.entries(L).map(([k,l])=>`<span><b class="num">${all.filter(r=>r[0]===k).length}</b>${l}</span>`).join('');
+ $('#recapbody').innerHTML=D.recap.map(d=>`<div class="rday"><h3>${esc(d.label)}, ${esc(d.title)}</h3><p>${esc(d.sum)}</p><table class="cmp"><thead><tr><th scope="col">원래 계획</th><th scope="col">실제</th></tr></thead><tbody>${d.rows.map(([s,pt,p,at,a,e])=>`<tr class="${s}"><td>${p?`<time>${esc(pt)}</time><span class="pl">${esc(p)}</span>`:'<span class="pl">계획에 없음</span>'}</td><td>${at?`<time>${esc(at)}</time>`:''}${a?`<span class="ac">${esc(a)}</span>`:''}<span class="rs ${s}">${L[s]}</span>${e?`<span class="ev">${esc(e)}</span>`:''}</td></tr>`).join('')}</tbody></table></div>`).join('')}
 
 // checklist helper (localStorage keys unchanged: bali26:now, bali26:pack)
 function checklist(el,items,key,progEl){const st=store.get(key)||{};
  el.innerHTML=items.map(it=>`<li class="${st[it.id]?'done':''}"><label for="${key}-${it.id}"><input type="checkbox" id="${key}-${it.id}" data-id="${it.id}" ${st[it.id]?'checked':''}><span class="txt">${it.html}</span></label>${it.link||''}</li>`).join('');
  const prog=()=>{const n=items.filter(i=>st[i.id]).length;if(progEl)progEl.textContent=`${n}/${items.length}`};prog();
  el.addEventListener('change',e=>{const c=e.target;if(!c.dataset.id)return;st[c.dataset.id]=c.checked;c.closest('li').classList.toggle('done',c.checked);store.set(key,st);prog()})}
-checklist($('#nowlist'),D.now.map(([id,t,w,l,u])=>({id,html:`<span class="when ${u?'u':''}">${esc(w)}</span>${esc(t)}`,link:l?`<a class="go" href="${esc(l)}" ${l[0]=='#'?'':ext}>${l[0]=='#'?'보기':'열기'}</a>`:''})),'now',$('#prog-now'));
 
 // bookings
-{const S={'✅':['ok','완료'],'⏳':['wait','대기'],'⬜':['todo','아직']},bk=D.bookings||[];
+{const S={'✅':['ok','완료'],'⏳':['wait','대기'],'✖':['todo','취소']},bk=D.bookings||[];
  $('#booklist').innerHTML=bk.map(([s,n,w,m])=>{const [c,l]=S[s]||['todo',s];return `<li><span class="st ${c}">${l}</span><span class="bn">${esc(n)}</span><span class="bw num">${esc(w)}</span>${m?`<span class="bm">${esc(m)}</span>`:''}</li>`}).join('');
  const cnt=k=>bk.filter(b=>b[0]===k).length;
- $('#tally').innerHTML=`<span><b class="num">${cnt('✅')}</b>완료</span><span><b class="num">${cnt('⏳')}</b>답장·결정 대기</span><span><b class="num">${cnt('⬜')}</b>아직</span>`}
+ $('#tally').innerHTML=`<span><b class="num">${cnt('✅')}</b>완료</span><span><b class="num">${cnt('✖')}</b>취소</span>`}
 
 // timeline
 function stopsHTML(stops){return '<ol class="tl">'+stops.map(([t,id,txt,mvt])=>{const p=by[id]||{};const ph=(p.photos||[])[0];
@@ -438,7 +455,7 @@ tabs.innerHTML=D.days.map(d=>{const m=String(d.label).match(/(\d+)\/(\d+)\s*(\S*
 panels.innerHTML=D.days.map(d=>{const body=stopsHTML(d.stops||[]);
  return `<div class="tab-panel" role="tabpanel" id="panel-${d.id}" aria-labelledby="tab-${d.id}" data-panel="${d.id}" hidden><div class="dayhead"><h3>${esc(d.label)}, ${esc(d.title)}</h3><div class="meta"><span>${esc(d.sub)}</span>${d.sunset?`<span class="sun num">일몰 ${esc(d.sunset)}</span>`:''}</div></div><div class="tp-grid">${body}<aside class="tp-side"><div class="planb"><h4>비 오면</h4><ul>${(d.rain||[]).map(r=>`<li>${esc(r)}</li>`).join('')}</ul></div><p class="daynote">${esc(d.note)}</p></aside></div></div>`}).join('');
 function showTab(id,focus){tabs.querySelectorAll('button').forEach(b=>{const on=b.dataset.tab===id;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;if(on&&focus)b.focus()});panels.querySelectorAll('.tab-panel').forEach(p=>p.hidden=p.dataset.panel!==id);store.set('tab',id)}
-tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b){showTab(b.dataset.tab);if(window.showMap)showMap(b.dataset.tab)}});
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b){showTab(b.dataset.tab)}});
 tabs.addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight'].includes(e.key))return;const ids=D.days.map(d=>d.id),i=ids.indexOf(document.activeElement.dataset.tab);if(i<0)return;e.preventDefault();showTab(ids[(i+(e.key==='ArrowRight'?1:ids.length-1))%ids.length],true)});
 {const s=store.get('tab');showTab(todayId||(D.days.some(d=>d.id===s)?s:'d25'))}
 
@@ -493,15 +510,15 @@ if(window.L){const map=L.map('map',{scrollWheelZoom:false,tap:true}).setView([H.
  const pins=L.layerGroup().addTo(map),route=L.layerGroup().addTo(map);
  const pop=p=>`<b>${esc(p.name)}</b><br>${esc(p.desc)}<br>호텔에서 ${dist(p)}${p.approx?', 핀 대략':''}<br><a href="${gm(p)}" ${ext}>구글 지도에서 열기</a>`;
  const num=n=>L.divIcon({className:'',iconSize:[26,26],html:`<div style="width:26px;height:26px;border-radius:50%;background:#0e2a2f;color:#fff;font:700 13px/26px sans-serif;text-align:center;border:2px solid #fff;box-shadow:0 1px 4px #0006">${n}</div>`});
- const stopsOf=id=>{const d=D.days.find(x=>x.id===id);return d?d.stops:null};
+ const stopsOf=id=>{const d=D.recap.find(x=>x.id===id);return d?d.route.map(i=>['',i]):null};
  window.showMap=function(day){pins.clearLayers();route.clearLayers();document.querySelectorAll('#mapbar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.day===day));
   const st=stopsOf(day),ids=st?st.map(s=>s[1]):[],on=st?new Set(ids):null;
   for(const p of D.places){if(FAR.has(p.id)&&!(on&&on.has(p.id)))continue;const hot=p.cat==='hotel';
    L.circleMarker([p.lat,p.lon],{radius:hot?10:6,color:'#fff',weight:2,fillColor:C[p.cat]||'#3b6fb5',fillOpacity:on&&!on.has(p.id)?.2:1,opacity:on&&!on.has(p.id)?.3:1}).bindPopup(pop(p)).bindTooltip(p.name).addTo(pins)}
   if(st){const pts=ids.map(i=>[by[i].lat,by[i].lon]);L.polyline(pts,{color:'#a8213f',weight:3,dashArray:'6 7'}).addTo(route);const seen=new Set();ids.forEach((i,n)=>{if(seen.has(i))return;seen.add(i);L.marker(pts[n],{icon:num(n+1)}).bindPopup(pop(by[i])).addTo(route)});map.fitBounds(pts,{padding:[30,30],maxZoom:16})}
   else map.fitBounds(D.places.filter(p=>!FAR.has(p.id)).map(p=>[p.lat,p.lon]),{padding:[20,20]})};
- $('#mapbar').innerHTML=[['all','전체']].concat(D.days.map(d=>[d.id,d.label])).map(b=>`<button data-day="${b[0]}" aria-pressed="false">${b[1]}</button>`).join('');
- $('#mapbar').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showMap(b.dataset.day)});showMap('all');
+ $('#mapbar').innerHTML=[['all','전체']].concat(D.recap.map(d=>[d.id,d.label])).map(b=>`<button data-day="${b[0]}" aria-pressed="false">${b[1]}</button>`).join('');
+ $('#mapbar').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showMap(b.dataset.day)});showMap('d26');
 }else $('#map').outerHTML='<p class="note-hl">지도를 불러오지 못했어요(인터넷 필요). 각 장소의 구글 지도 버튼을 이용하세요.</p>';
 </script>
 </body></html>
